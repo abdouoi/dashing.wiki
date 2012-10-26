@@ -10,7 +10,12 @@ end
 ```
 
 # Authenticating with Google Apps
-Here is a sample `config.ru` file.  
+
+Make sure to add the following to your Gemfile.
+```
+gem 'omniauth-google-apps'
+```
+Here is a sample `config.ru` file that enables Google Apps auth.  
 
 ```ruby
 require 'openid/store/filesystem'
