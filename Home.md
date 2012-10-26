@@ -4,5 +4,5 @@ Welcome to the Dashing wiki.
 Visit http://shopify.github.com/dashing/
 
 ### How To's
-* How To: Add authentication (coming soon)  
+* [[How To: Add authentication]] 
 * [[How To: Deploy to Heroku]]
