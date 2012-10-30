@@ -1,6 +1,6 @@
 Welcome to the Dashing wiki.
 
-So you might be asking yourself: _'Why using Dashing when there are plenty of cloud based dashboards out there?'_   
+So you might be asking yourself: _'Why use Dashing when there are plenty of cloud based dashboards out there?'_   
 Good question! There are tons of options out there, such as [Geckoboard](http://www.geckoboard.com), [Dashku](http://www.dashku.com), and [Ducksboard](http://www.ducksboard.com). However, each have their own limitations.
 
 At Shopify, we needed our dashboards to:
