@@ -6,4 +6,4 @@ Visit [the homepage](http://shopify.github.com/dashing/)
 ### How To's
 * [[How To: Add authentication]] 
 * [[How To: Deploy to Heroku]]
-* [[How To: Run on a different port, or with in production]]
+* [[How To: Run on a different port, or in production]]
