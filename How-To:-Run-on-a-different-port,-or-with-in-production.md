@@ -1,0 +1,6 @@
+Dashing runs on [Thin](http://code.macournoyer.com/thin/) behind the scenes. That means that any config for running thin works.
+Example:
+
+```
+  dashing start -p 5000 -e production
+```
