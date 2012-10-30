@@ -1,5 +1,13 @@
 Welcome to the Dashing wiki.
 
+So you might be asking yourself, _'Why using Dashing when there are plenty of cloud based dashboards?'_   
+Good question! There are tons of options out there, such as [Geckoboard](http://www.geckoboard.com), [Dashku](http://www.dashku.com), and [Ducksboard](http://www.ducksboard.com). However, each have their own limitations.
+
+At Shopify, we needed our dashboards to:
+* **Use our own authentication (Google Apps)**. Many online platforms give you public URLs to your dashboards. We wanted to avoid having those urls leaked.
+* **Be completely customizable**. We didn't want to be limited by the widgets that are available on other platforms. We also wanted all of our code to be in version control, and editable in whatever IDE we want.
+* **Keep instances of the same widget in sync**. Many online dashboards give unique ids for every widget instance you create. This means that if you want to update 3 identical widgets showing 'daily sales', you'll need to use the API to push the value to all 3 instances. With Dashing, identical widgets all have the same id, meaning less duplication, and complete synchrony across all dashboards.
+
 ### Getting Started
 Visit [the homepage](http://shopify.github.com/dashing/)
 
