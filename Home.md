@@ -14,3 +14,4 @@ Visit [the homepage](http://shopify.github.com/dashing/)
 * [[How To: Deploy to Heroku]]
 * [[How To: Run on a different port, or in production]]
 * [[How To: Debug incoming widget data]]
+* [[How To: Change the default dashboard]]
