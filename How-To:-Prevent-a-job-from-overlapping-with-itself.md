@@ -6,7 +6,7 @@ SCHEDULER.every '2s' do
   puts "Ok I'm done"
 end
 ```
-will print:
+will print (not necessarily in the same order):
 ```
 Going to bed...zzz....
 Going to bed...zzz....
@@ -15,6 +15,7 @@ Going to bed...zzz....
 Ok I'm done
 Going to bed...zzz....
 Ok I'm done
+......
 
 ```
 
