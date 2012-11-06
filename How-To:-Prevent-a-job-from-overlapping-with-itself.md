@@ -6,6 +6,19 @@ SCHEDULER.every '2s' do
   puts "Ok I'm done"
 end
 ```
+will print:
+```shell
+Going to bed...zzz....
+Going to bed...zzz....
+Going to bed...zzz....
+Going to bed...zzz....
+Ok I'm done
+Going to bed...zzz....
+Ok I'm done
+
+```
+
+This
 
 You can avoid this behaviour by passing the `allow_overlapping: false` argument to the SCHEDULER.
 ```ruby
