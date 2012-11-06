@@ -19,8 +19,6 @@ Ok I'm done
 
 ```
 
-This
-
 You can avoid this behaviour by passing the `allow_overlapping: false` argument to the SCHEDULER.
 ```ruby
 SCHEDULER.every '2s', allow_overlapping: false do
