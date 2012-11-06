@@ -8,7 +8,7 @@ end
 ```
 
 You can avoid this behaviour by passing the `allow_overlapping: false` argument to the SCHEDULER.
-```
+```ruby
 SCHEDULER.every '2s', allow_overlapping: false do
   puts "Going to bed...zzz...."
   sleep(6)
