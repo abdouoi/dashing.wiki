@@ -28,7 +28,7 @@ configure do
   helpers do
 
     def protected!
-      redirect '/auth/g' unless session[:user_id]?
+      redirect '/auth/g' unless session[:user_id]
     end
 
   end
@@ -52,3 +52,9 @@ configure do
   end
 end
 ```
+
+map Sinatra::Application.assets_prefix do
+  run Sinatra::Application.sprockets
+end
+
+run Sinatra::Application
