@@ -9,7 +9,7 @@ helpers do
 end
 ```
 
-# Authenticating with HTTP Basic Auth
+# <a id="httpbasic"></a>Authenticating with HTTP Basic Auth
 
 Add the following to your `config.ru` file
 
