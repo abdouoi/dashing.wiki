@@ -9,6 +9,28 @@ helpers do
 end
 ```
 
+# Authenticating with HTTP Basic Auth
+
+Add the following to your `config.ru` file
+
+```ruby
+helpers do
+
+  def protected!
+    unless authorized?
+      response['WWW-Authenticate'] = %(Basic realm="Restricted Area")
+      throw(:halt, [401, "Not authorized\n"])
+    end
+  end
+
+  def authorized?
+    @auth ||=  Rack::Auth::Basic::Request.new(request.env)
+    @auth.provided? && @auth.basic? && @auth.credentials && @auth.credentials == ['admin', 'admin']
+  end
+
+end
+```
+
 # Authenticating with Google Apps
 
 Make sure to add the following to your Gemfile.
