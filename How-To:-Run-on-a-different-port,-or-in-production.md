@@ -4,3 +4,9 @@ Example:
 ```
   dashing start -p 5000 -e production
 ```
+
+## Run in the background
+
+```
+  dashing start -d
+```
