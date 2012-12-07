@@ -3,6 +3,7 @@ Since Dashing is simply a Sinatra Rack app under the hood, deploying is a breeze
 ###Create a git repo for your project, and add your files.
 
 ```
+bundle install
 git init
 git add .
 git commit -m "My beautiful dashboard"
