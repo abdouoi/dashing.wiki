@@ -6,6 +6,6 @@ Please keep the list in alphabetical order.
 
 | Name       | Description |     Link     |
 |:-----------|------------:|:------------:|
-|            |        This |              |
+|     [Weather](https://gist.github.com/davefp/4990174)       | Fetches weather info from Yahoo |              |
 
 ### How to contribute
