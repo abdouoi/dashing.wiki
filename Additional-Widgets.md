@@ -2,9 +2,9 @@ This is a list of user submitted Dashing widgets. Each one contains a link to ho
 
 _These widgets are maintained by their authors. If you have any issues with them, please contact their author._
 
-| Name       | Description |     Link     |
-|:-----------|------------:|:------------:|
-|     [Weather](https://gist.github.com/davefp/4990174)       | Fetches weather info from Yahoo |              |
+| Name       | Description |     Author     |
+|------------|-------------|--------------|
+|     [Weather](https://gist.github.com/davefp/4990174)       | Fetches weather info from Yahoo |  [David Underwood](https://github.com/davefp)          |
 
 ## How to contribute
 
