@@ -6,4 +6,8 @@ _These widgets are maintained by their authors. If you have any issues with them
 |:-----------|------------:|:------------:|
 |     [Weather](https://gist.github.com/davefp/4990174)       | Fetches weather info from Yahoo |              |
 
-### How to contribute
+## How to contribute
+
+The easiest way to share a widget is to [create a gist](https://gist.github.com/) with the required files. Be sure to include a README with some instructions on how to use it. Bonus points for including pictures or a link to a live demo.
+
+When you're ready, add your widget and a short description for it to the table above. Please keep the list in alphabetical order.
