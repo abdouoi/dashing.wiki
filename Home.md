@@ -6,10 +6,13 @@ At Shopify, we needed our dashboards to:
 * **Be completely customizable**. We didn't want to be limited by the widgets that are available on other platforms. We also wanted all of our code to be in version control, and editable in whatever IDE we want.
 * **Keep instances of the same widget in sync**. Many online dashboards give unique ids for every widget instance you create. This means that if you want to update 3 identical widgets showing 'daily sales', you'll need to use the API to push the value to all 3 instances. With Dashing, identical widgets all have the same id, meaning less duplication, and complete synchrony across all dashboards.
 
-### Getting Started
+## [Getting Started](http://shopify.github.com/dashing/)
 Visit [the homepage](http://shopify.github.com/dashing/)
 
-### How To's
+## [Additional Widgets](https://github.com/Shopify/dashing/wiki/Additional-Widgets)
+Here's [a list of awesome widgets](https://github.com/Shopify/dashing/wiki/Additional-Widgets) you can include in your dashboards. Feel free to add your own!
+
+## How To's
 * [[How To: Add authentication]] 
 * [[How To: Deploy to Heroku]]
 * [[How To: Run on a different port, or in production]]
