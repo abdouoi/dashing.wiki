@@ -4,7 +4,7 @@ _These widgets are maintained by their authors. If you have any issues with them
 
 | Name       | Description |     Author     |
 |------------|-------------|--------------|
-|     [Weather](https://gist.github.com/davefp/4990174)       | Fetches weather info from Yahoo |  [David Underwood](https://github.com/davefp)          |
+| [Weather](https://gist.github.com/davefp/4990174) | Fetches weather info from Yahoo |  [David Underwood](https://github.com/davefp) |
 
 ## How to contribute
 
