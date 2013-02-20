@@ -4,7 +4,9 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 
 | Name       | Description |     Author     |
 |------------|-------------|--------------|
+| [Disqus](http://blog.seanja.com/2012/11/dashing-widget-for-disqus-comment-count/) | Display Comment Count from Disqus | [SeanJA](https://github.com/seanja) |
 | [Weather](https://gist.github.com/davefp/4990174) | Displays weather info from Yahoo |  [David Underwood](https://github.com/davefp) |
+
 
 ## How to contribute
 
