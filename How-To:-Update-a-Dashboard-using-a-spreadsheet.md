@@ -1,1 +1,1 @@
-https://github.com/Shopify/dashing/issues/78#issuecomment-14940695
+Check out this thread over here: https://github.com/Shopify/dashing/issues/78#issuecomment-14940695
