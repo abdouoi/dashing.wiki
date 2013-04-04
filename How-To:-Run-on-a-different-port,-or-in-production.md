@@ -10,3 +10,11 @@ Example:
 ```
   dashing start -d
 ```
+
+## Service scripts
+
+Scripts to run dashing as a service.
+
+| Platform   |     Author     |
+|------------|----------------|
+| [Debian/Ubuntu](https://gist.github.com/gregology/5313326) | [Gregology](https://github.com/gregology) |
