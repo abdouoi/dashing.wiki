@@ -16,6 +16,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Google Play Market](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/google_play.rb) | Google Play Market application score and voter count| [ephigenia](https://github.com/Ephigenia) |
 | [Instagram by Location](https://gist.github.com/mjamieson/5278790) | Displays Instagram Photos based on location | [mjamieson](https://github.com/mjamieson) |
 | [Instagram User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/instagram_user.rb) | Instagram User’s info: followers, following, photos| [ephigenia](https://github.com/Ephigenia) |
+| [Jenkins Build](https://gist.github.com/steintore/5322589) | Displays Jenkins build progress | [steintore](https://github.com/steintore) |
 | [Klout Score](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/klout_score.rb) | Klout Score | [ephigenia](https://github.com/Ephigenia) |
 | [LastFM](https://github.com/craigcoles/lastfm-widget) | Display the most recently played or currently playing track | [Craig Coles](https://github.com/craigcoles/) |
 | [Load Averages](https://gist.github.com/gregology/5196609) | Load Averages for *nix servers | [Gregology](https://github.com/gregology) |
