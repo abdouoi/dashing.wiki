@@ -23,6 +23,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Load Averages](https://gist.github.com/gregology/5196609) | Load Averages for *nix servers | [Gregology](https://github.com/gregology) |
 | [Newrelic](https://gist.github.com/assimovt/5181244) | Newrelic metrics | [assimovt](https://github.com/assimovt) |
 | [News](https://gist.github.com/iainjmitchell/5271830) | Displays the latest BBC News top stories | [Iain Mitchell](https://github.com/iainjmitchell) |
+| [Nike+](https://github.com/danillotuhumury/nikeplus-dashing-widget) | Displays data of your last Nike+ activity | [danillotuhumury](https://github.com/danillotuhumury) |
 | [PageViews](https://gist.github.com/SeanJA/4992004) | Display the Pageviews From GA | [SeanJA](https://github.com/seanja) |
 | [Remember The Milk](https://github.com/kevintuhumury/dashing-rememberthemilk) | Display your overdue tasks (or configure it to do something else) | [kevintuhumury](https://github.com/kevintuhumury) |
 | [Semaphore CI](https://github.com/rastasheep/semaphore-dashing) | Display build status of project on [Semaphore CI](https://semaphoreapp.com) | [rastasheep](https://github.com/rastasheep) |
