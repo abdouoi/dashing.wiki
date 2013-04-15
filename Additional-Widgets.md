@@ -6,6 +6,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 
 | Name       | Description |     Author     |
 |------------|-------------|--------------|
+| [Bitbucket Users Followers](https://gist.github.com/jeroenbegyn/5385092) | Users followers from Bitbucket | [jeroenbegyn](https://github.com/jeroenbegyn) |
 | [Countdown](https://gist.github.com/ruleb/5353056) | Countdown widget | [Ruleb](https://github.com/ruleb) |
 | [Disqus](http://blog.seanja.com/2012/11/dashing-widget-for-disqus-comment-count/) | Display Comment Count from Disqus | [SeanJA](https://github.com/seanja) |
 | [FB link stats](https://gist.github.com/gregology/5196740) | Details of facebook link shares | [Gregology](https://github.com/gregology) |
