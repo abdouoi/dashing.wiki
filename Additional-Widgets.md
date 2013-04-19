@@ -28,6 +28,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Nike+](https://github.com/danillotuhumury/nikeplus-dashing-widget) | Displays data of your last Nike+ activity | [danillotuhumury](https://github.com/danillotuhumury) |
 | [PageViews](https://gist.github.com/SeanJA/4992004) | Display the Pageviews From GA | [SeanJA](https://github.com/seanja) |
 | [Remember The Milk](https://github.com/kevintuhumury/dashing-rememberthemilk) | Display your overdue tasks (or configure it to do something else) | [kevintuhumury](https://github.com/kevintuhumury) |
+| [RSS Feeds](https://gist.github.com/toddq/5422482) | Display multiple RSS news feeds. | [toddq](https://github.com/toddq) |
 | [Semaphore CI](https://github.com/rastasheep/semaphore-dashing) | Display build status of project on [Semaphore CI](https://semaphoreapp.com) | [rastasheep](https://github.com/rastasheep) |
 | [Slideshare User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/slideshare_user.rb) | Slideshare User Info (Followers, Number of Slides)| [ephigenia](https://github.com/Ephigenia) |
 | [Sonar](https://gist.github.com/EHadoux/5196209) | Display Sonar metrics | [EHadoux](https://github.com/ehadoux) |
