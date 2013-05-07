@@ -19,4 +19,4 @@ Here's [a list of awesome widgets](https://github.com/Shopify/dashing/wiki/Addit
 * [[How To: Debug incoming widget data]]
 * [[How To: Change the default dashboard]]
 * [[How To: Prevent a job from overlapping with itself]]
-* [How To: Share you widgets](https://github.com/Shopify/dashing/wiki/Additional-Widgets)
+* [How To: Share your widgets](https://github.com/Shopify/dashing/wiki/Additional-Widgets)
