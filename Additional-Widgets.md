@@ -28,6 +28,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Load Averages](https://gist.github.com/gregology/5196609) | Load Averages for *nix servers | [Gregology](https://github.com/gregology) |
 | [Newrelic](https://gist.github.com/assimovt/5181244) | Newrelic metrics | [assimovt](https://github.com/assimovt) |
 | [News](https://gist.github.com/iainjmitchell/5271830) | Displays the latest BBC News top stories | [Iain Mitchell](https://github.com/iainjmitchell) |
+| [New York Subway](https://github.com/excepttheweasel/dashing-mta) | Displays the New York subway status from the MTA | [John Barker](https://github.com/excepttheweasel) |
 | [Nike+](https://github.com/danillotuhumury/nikeplus-dashing-widget) | Displays data of your last Nike+ activity | [danillotuhumury](https://github.com/danillotuhumury) |
 | [PageViews](https://gist.github.com/SeanJA/4992004) | Display the Pageviews From GA | [SeanJA](https://github.com/seanja) |
 | [RandomAww](https://gist.github.com/chelsea/5641535) | Display a random cute picture | [chelsea](https://github.com/chelsea) |
