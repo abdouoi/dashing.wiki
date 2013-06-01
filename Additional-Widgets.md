@@ -32,6 +32,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Nike+](https://github.com/danillotuhumury/nikeplus-dashing-widget) | Displays data of your last Nike+ activity | [danillotuhumury](https://github.com/danillotuhumury) |
 | [PageViews](https://gist.github.com/SeanJA/4992004) | Display the Pageviews From GA | [SeanJA](https://github.com/seanja) |
 | [Pingdom](https://gist.github.com/james/5670035) | Displays a list of Pingdom statuses | [james](https://github.com/james) |
+| [Pivotal Tracker](https://gist.github.com/dirkkelly/5690677) | Pivotal Tracker Story Statuses | [dirkkelly](https://github.com/dirkkelly) |
 | [RandomAww](https://gist.github.com/chelsea/5641535) | Display a random cute picture | [chelsea](https://github.com/chelsea) |
 | [Remember The Milk](https://github.com/kevintuhumury/dashing-rememberthemilk) | Display your overdue tasks (or configure it to do something else) | [kevintuhumury](https://github.com/kevintuhumury) |
 | [RSS Feeds](https://gist.github.com/toddq/5422482) | Display multiple RSS news feeds. | [toddq](https://github.com/toddq) |
@@ -52,7 +53,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Yahoo Stock Quote](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/yahoo_stockquote.rb) | Yahoo Stock Quote | [ephigenia](https://github.com/Ephigenia) |
 | [Yahoo Weather](https://github.com/danillotuhumury/klimato-dashing-widget) | Displays weather information using Climacons. | [danillotuhumury](https://github.com/danillotuhumury) |
 | [Youtube Video Stats](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/youtube_video.rb) | Youtube Video Stats | [ephigenia](https://github.com/Ephigenia) |
-| [Pivotal Tracker](https://gist.github.com/dirkkelly/5690677) | Pivotal Tracker Story Statuses | [dirkkelly](https://github.com/dirkkelly) |
 
 
 ## How to contribute
