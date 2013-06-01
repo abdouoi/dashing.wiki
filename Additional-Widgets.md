@@ -52,6 +52,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Yahoo Stock Quote](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/yahoo_stockquote.rb) | Yahoo Stock Quote | [ephigenia](https://github.com/Ephigenia) |
 | [Yahoo Weather](https://github.com/danillotuhumury/klimato-dashing-widget) | Displays weather information using Climacons. | [danillotuhumury](https://github.com/danillotuhumury) |
 | [Youtube Video Stats](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/youtube_video.rb) | Youtube Video Stats | [ephigenia](https://github.com/Ephigenia) |
+| [Pivotal Tracker](https://gist.github.com/dirkkelly/5690677) | Pivotal Tracker Story Statuses | [dirkkelly](https://github.com/dirkkelly) |
 
 
 ## How to contribute
