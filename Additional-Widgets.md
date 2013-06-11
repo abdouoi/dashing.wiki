@@ -14,6 +14,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [FB link stats](https://gist.github.com/gregology/5196740) | Details of facebook link shares | [Gregology](https://github.com/gregology) |
 | [FB page stats](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/facebook.rb) | Details of facebook page stats | [ephigenia](https://github.com/Ephigenia) |
 | [Forecast.io Weather](https://gist.github.com/mjamieson/5274790) | Displays weather from forecast.io | [mjamieson](https://github.com/mjamieson) |
+| [Forecast.io w/ Climacons](https://github.com/ysim/verbinski) | Displays extensive weather information from forecast.io with Climacons | [ysim](https://github.com/ysim) |
 | [Forecast.io w/ Skycons](https://gist.github.com/toddq/5422352) | Displays weather from forecast.io with Skycons | [toddq](https://github.com/toddq) |
 | [Foursquare Venue Checkins](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/foursquare_venue.rb) | Checkins on a foursquare venue | [ephigenia](https://github.com/Ephigenia) |
 | [Fikket participants](https://gist.github.com/joren/5525808) | Amount of participants for a Fikket event | [joren](https://github.com/joren) |
