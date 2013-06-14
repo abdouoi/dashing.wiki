@@ -20,6 +20,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Fikket participants](https://gist.github.com/joren/5525808) | Amount of participants for a Fikket event | [joren](https://github.com/joren) |
 | [GitHub Repositories List](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/github_user_repos.rb) | User or Organisation Repositories Watchers/Forks | [ephigenia](https://github.com/Ephigenia) |
 | [GitHub User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/github_userinfo.rb) | User Info from GitHub | [ephigenia](https://github.com/Ephigenia) |
+| [Google Calendar] (https://gist.github.com/designoid/5781087) | Google Calendar events widget with custom calendar colors | [designoid](https://github.com/designoid)
 | [Google Play Market](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/google_play.rb) | Google Play Market application score and voter count| [ephigenia](https://github.com/Ephigenia) |
 | [Instagram by Location](https://gist.github.com/mjamieson/5278790) | Displays Instagram Photos based on location | [mjamieson](https://github.com/mjamieson) |
 | [Instagram User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/instagram_user.rb) | Instagram User’s info: followers, following, photos| [ephigenia](https://github.com/Ephigenia) |
