@@ -19,6 +19,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Foursquare Venue Checkins](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/foursquare_venue.rb) | Checkins on a foursquare venue | [ephigenia](https://github.com/Ephigenia) |
 | [Fikket participants](https://gist.github.com/joren/5525808) | Amount of participants for a Fikket event | [joren](https://github.com/joren) |
 | [GitHub Repositories List](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/github_user_repos.rb) | User or Organisation Repositories Watchers/Forks | [ephigenia](https://github.com/Ephigenia) |
+| [GitHub Status](https://gist.github.com/iainjmitchell/5840161) | Displays the current status of GitHub | [Iain Mitchell](https://github.com/iainjmitchell)/[Ben Flowers](https://github.com/benoj) |
 | [GitHub User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/github_userinfo.rb) | User Info from GitHub | [ephigenia](https://github.com/Ephigenia) |
 | [Google Calendar] (https://gist.github.com/designoid/5781087) | Google Calendar events widget with custom calendar colors | [designoid](https://github.com/designoid)
 | [Google Play Market](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/google_play.rb) | Google Play Market application score and voter count| [ephigenia](https://github.com/Ephigenia) |
