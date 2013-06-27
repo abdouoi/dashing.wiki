@@ -7,17 +7,17 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | Name       | Description |     Author     |
 |------------|-------------|--------------|
 | [Bitbucket User Followers](https://gist.github.com/jeroenbegyn/5385092) | Users followers from Bitbucket | [jeroenbegyn](https://github.com/jeroenbegyn) |
+| [CircleCI](https://gist.github.com/PeterHamilton/5494978) | Circle CI Project Build Status | [Pete Hamilton](https://github.com/peterhamilton) |
+| [CircleCI (List)](https://gist.github.com/PeterHamilton/5494590) | Circle CI Project Build Statuses | [Pete Hamilton](https://github.com/peterhamilton) |
 | [Countdown](https://gist.github.com/ruleb/5353056) | Countdown widget | [Ruleb](https://github.com/ruleb) |
-| [CircleCI](https://gist.github.com/PeterHamilton/5494978) | Circle CI Project Build Status | [Pete Hamilton](https://github.com/peterhamilton)
-| [CircleCI (List)](https://gist.github.com/PeterHamilton/5494590) | Circle CI Project Build Statuses | [Pete Hamilton](https://github.com/peterhamilton)
 | [Disqus](http://blog.seanja.com/2012/11/dashing-widget-for-disqus-comment-count/) | Display Comment Count from Disqus | [SeanJA](https://github.com/seanja) |
 | [FB link stats](https://gist.github.com/gregology/5196740) | Details of facebook link shares | [Gregology](https://github.com/gregology) |
 | [FB page stats](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/facebook.rb) | Details of facebook page stats | [ephigenia](https://github.com/Ephigenia) |
+| [Fikket participants](https://gist.github.com/joren/5525808) | Amount of participants for a Fikket event | [joren](https://github.com/joren) |
 | [Forecast.io Weather](https://gist.github.com/mjamieson/5274790) | Displays weather from forecast.io | [mjamieson](https://github.com/mjamieson) |
 | [Forecast.io w/ Climacons](https://github.com/ysim/verbinski) | Displays extensive weather information from forecast.io with Climacons | [ysim](https://github.com/ysim) |
 | [Forecast.io w/ Skycons](https://gist.github.com/toddq/5422352) | Displays weather from forecast.io with Skycons | [toddq](https://github.com/toddq) |
 | [Foursquare Venue Checkins](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/foursquare_venue.rb) | Checkins on a foursquare venue | [ephigenia](https://github.com/Ephigenia) |
-| [Fikket participants](https://gist.github.com/joren/5525808) | Amount of participants for a Fikket event | [joren](https://github.com/joren) |
 | [GitHub Repositories List](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/github_user_repos.rb) | User or Organisation Repositories Watchers/Forks | [ephigenia](https://github.com/Ephigenia) |
 | [GitHub Status](https://gist.github.com/iainjmitchell/5840161) | Displays the current status of GitHub | [Iain Mitchell](https://github.com/iainjmitchell)/[Ben Flowers](https://github.com/benoj) |
 | [GitHub User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/github_userinfo.rb) | User Info from GitHub | [ephigenia](https://github.com/Ephigenia) |
@@ -40,8 +40,8 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Reddit](https://gist.github.com/kevinquillen/5695037) | Display top 5 posts/score/comment count per subreddit(s) of your choosing | [kevinquillen](https://gist.github.com/kevinquillen/5695037)
 | [Remember The Milk](https://github.com/kevintuhumury/dashing-rememberthemilk) | Display your overdue tasks (or configure it to do something else) | [kevintuhumury](https://github.com/kevintuhumury) |
 | [RSS Feeds](https://gist.github.com/toddq/5422482) | Display multiple RSS news feeds. | [toddq](https://github.com/toddq) |
-| [Server Density](https://gist.github.com/johnwards/5697369) | Display current server density alerts | [johnwards](https://github.com/johnwards) |
 | [Semaphore CI](https://github.com/rastasheep/semaphore-dashing) | Display build status of project on [Semaphore CI](https://semaphoreapp.com) | [rastasheep](https://github.com/rastasheep) |
+| [Server Density](https://gist.github.com/johnwards/5697369) | Display current server density alerts | [johnwards](https://github.com/johnwards) |
 | [Slideshare User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/slideshare_user.rb) | Slideshare User Info (Followers, Number of Slides)| [ephigenia](https://github.com/Ephigenia) |
 | [SNMP Interface Bandwidth](https://gist.github.com/radzima/5541229) | Display bandwidth utilization over time | [RAdzima](https://github.com/radzima) |
 | [Sonar](https://gist.github.com/EHadoux/5196209) | Display Sonar metrics | [EHadoux](https://github.com/ehadoux) |
@@ -51,8 +51,8 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Time Since Last](https://gist.github.com/hannesfostie/5420959) | Tracks time past since the last occurrence of an event | [hannesfostie](https://github.com/hannesfostie) |
 | [Traffic from TomTom](https://gist.github.com/sighmin/5628306) | Ranks drivings times of routes using dynamic traffic data | [sighmin](https://github.com/sighmin) |
 | [Travis CI](https://github.com/zendesk/dashing_travisci) | Display Travis CI build status | [Zendesk](https://github.com/zendesk) |
-| [Twitter User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/twitter_user.rb) | Twitter Followers/Following/Tweet Count | [ephigenia](https://github.com/Ephigenia) |
 | [Twitter Search](https://gist.github.com/jeroenbegyn/5419267) | Twitter Search with v1.1 API | [jeroenbegyn](https://github.com/jeroenbegyn) |
+| [Twitter User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/twitter_user.rb) | Twitter Followers/Following/Tweet Count | [ephigenia](https://github.com/Ephigenia) |
 | [Vimeo User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/vimeo_userinfo.rb) | Vimeo User contacts, albums, likes etc.| [ephigenia](https://github.com/Ephigenia) |
 | [Vimeo User Videos](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/vimeo_uservideos.rb) | List Vimeo user’s videos by likes, comments or sum| [ephigenia](https://github.com/Ephigenia) |
 | [Weather](https://gist.github.com/davefp/4990174) | Displays weather info from Yahoo |  [David Underwood](https://github.com/davefp) |
