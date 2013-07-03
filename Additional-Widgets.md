@@ -47,7 +47,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Sonar](https://gist.github.com/EHadoux/5196209) | Display Sonar metrics | [EHadoux](https://github.com/ehadoux) |
 | [Soundcloud Listens](https://gist.github.com/pezholio/5460036) | Display Soundcloud listens. | [pezholio](https://github.com/pezholio) |
 | [Startup quote](https://gist.github.com/assimovt/5177583) | Daily wisdom about startups | [assimovt](https://github.com/assimovt) |
-| [Stash Pull Requests](https://gist.github.com/warmfusion/5922440) | Display open pull requests for projects or specific repositories from [Stash](http://www.atlassian.com/software/stash/overview) | [warmfusion](https://github.com/warmfusion) |
+| [Stash Pull Requests](https://gist.github.com/warmfusion/5923565) | Display open pull requests for projects or specific repositories from [Stash](http://www.atlassian.com/software/stash/overview) | [warmfusion](https://github.com/warmfusion) |
 | [Subway Info] (https://gist.github.com/parthibanloganathan/5873710) | Subway information like train arrival time, station, etc. for New York and other cities. | [parthibanloganathan] (https://github.com/parthibanloganathan)
 | [Time Since Last](https://gist.github.com/hannesfostie/5420959) | Tracks time past since the last occurrence of an event | [hannesfostie](https://github.com/hannesfostie) |
 | [Traffic from TomTom](https://gist.github.com/sighmin/5628306) | Ranks drivings times of routes using dynamic traffic data | [sighmin](https://github.com/sighmin) |
