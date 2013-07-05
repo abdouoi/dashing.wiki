@@ -23,6 +23,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [GitHub User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/github_userinfo.rb) | User Info from GitHub | [ephigenia](https://github.com/Ephigenia) |
 | [Google Calendar] (https://gist.github.com/designoid/5781087) | Google Calendar events widget with custom calendar colors | [designoid](https://github.com/designoid)
 | [Google Play Market](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/google_play.rb) | Google Play Market application score and voter count| [ephigenia](https://github.com/Ephigenia) |
+| [Graphite Graphs](https://gist.github.com/josno/5934555) | Displays Graphite graph images and auto-resizes and refreshes them | [josno](https://github.com/josno) |
 | [Instagram by Location](https://gist.github.com/mjamieson/5278790) | Displays Instagram Photos based on location | [mjamieson](https://github.com/mjamieson) |
 | [Instagram User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/instagram_user.rb) | Instagram User’s info: followers, following, photos| [ephigenia](https://github.com/Ephigenia) |
 | [Jenkins Build](https://gist.github.com/steintore/5322589) | Displays Jenkins build progress | [steintore](https://github.com/steintore) |
