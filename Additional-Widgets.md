@@ -58,6 +58,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Twitter User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/twitter_user.rb) | Twitter Followers/Following/Tweet Count | [ephigenia](https://github.com/Ephigenia) |
 | [Vimeo User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/vimeo_userinfo.rb) | Vimeo User contacts, albums, likes etc.| [ephigenia](https://github.com/Ephigenia) |
 | [Vimeo User Videos](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/vimeo_uservideos.rb) | List Vimeo user’s videos by likes, comments or sum| [ephigenia](https://github.com/Ephigenia) |
+| [Visitor Count](https://gist.github.com/mtowers/5986576) | Google Analytics visitor count (OAuth2) | [Matt Towers](https://github.com/mtowers)
 | [Weather](https://gist.github.com/davefp/4990174) | Displays weather info from Yahoo |  [David Underwood](https://github.com/davefp) |
 | [Yahoo Stock Quote](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/yahoo_stockquote.rb) | Yahoo Stock Quote | [ephigenia](https://github.com/Ephigenia) |
 | [Yahoo Weather](https://github.com/danillotuhumury/klimato-dashing-widget) | Displays weather information using Climacons. | [danillotuhumury](https://github.com/danillotuhumury) |
