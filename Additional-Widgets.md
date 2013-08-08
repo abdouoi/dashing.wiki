@@ -19,6 +19,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Forecast.io Weather](https://gist.github.com/mjamieson/5274790) | Displays weather from forecast.io | [mjamieson](https://github.com/mjamieson) |
 | [Forecast.io w/ Climacons](https://github.com/ysim/verbinski) | Displays extensive weather information from forecast.io with Climacons | [ysim](https://github.com/ysim) |
 | [Forecast.io w/ Skycons](https://gist.github.com/toddq/5422352) | Displays weather from forecast.io with Skycons | [toddq](https://github.com/toddq) |
+| [Foursquare Widget] (https://gist.github.com/parthibanloganathan/6186456) | Checkins with images for a Foursquare venue | [parthibanloganathan](https://github.com/parthibanloganathan) |
 | [Foursquare Venue Checkins](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/foursquare_venue.rb) | Checkins on a foursquare venue | [ephigenia](https://github.com/Ephigenia) |
 | [GitHub Repositories List](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/github_user_repos.rb) | User or Organisation Repositories Watchers/Forks | [ephigenia](https://github.com/Ephigenia) |
 | [GitHub Status](https://gist.github.com/iainjmitchell/5840161) | Displays the current status of GitHub | [Iain Mitchell](https://github.com/iainjmitchell)/[Ben Flowers](https://github.com/benoj) |
