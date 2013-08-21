@@ -15,6 +15,7 @@ Here's [a list of awesome widgets](https://github.com/Shopify/dashing/wiki/Addit
 ## How To's
 * [[How To: Add authentication]] 
 * [[How To: Deploy to Heroku]]
+* [[How To: Send HTML data to your widgets]]
 * [[How To: Run on a different port, or in production]]
 * [[How To: Debug incoming widget data]]
 * [[How To: Change the default dashboard]]
