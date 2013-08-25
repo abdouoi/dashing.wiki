@@ -31,6 +31,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Graphite Graphs](https://gist.github.com/josno/5934555) | Displays Graphite graph images and auto-resizes and refreshes them | [josno](https://github.com/josno) |
 | [Havag Info](https://gist.github.com/Terminal21/6099738) | Displays departure times of trams and buses in Halle (Saale), Germany | [Terminal.21](http://www.terminal21.de) |
 | [Heroku Dynos](https://gist.github.com/robotmay/5999634) | Displays number of active Heroku dynos | [robotmay](https://github.com/robotmay) |
+| [Hotness](https://gist.github.com/rowanu/6246149) | Changes the widget's colour depending on the value displayed | [DashboardDude](http://dashboarddude.com/) |
 | [Instagram by Location](https://gist.github.com/mjamieson/5278790) | Displays Instagram Photos based on location | [mjamieson](https://github.com/mjamieson) |
 | [Instagram User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/instagram_user.rb) | Instagram User’s info: followers, following, photos| [ephigenia](https://github.com/Ephigenia) |
 | [Jenkins Build](https://gist.github.com/steintore/5322589) | Displays Jenkins build progress | [steintore](https://github.com/steintore) |
