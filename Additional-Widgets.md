@@ -58,6 +58,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [RSS Feeds](https://gist.github.com/toddq/5422482) | Display multiple RSS news feeds. | [toddq](https://github.com/toddq) |
 | [Semaphore CI](https://github.com/rastasheep/semaphore-dashing) | Display build status of project on [Semaphore CI](https://semaphoreapp.com) | [rastasheep](https://github.com/rastasheep) |
 | [Server Density](https://gist.github.com/johnwards/5697369) | Display current server density alerts | [johnwards](https://github.com/johnwards) |
+| [Server Status](https://gist.github.com/willjohnson/6313986) | Display status of servers | [Will Johnson](https://github.com/willjohnson) |
 | [Slideshare User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/slideshare_user.rb) | Slideshare User Info (Followers, Number of Slides)| [ephigenia](https://github.com/Ephigenia) |
 | [SirPortly tickets](https://gist.github.com/joren/6318472) | Show open tickets for a SirPortly department | [joren](http://github.com/joren)
 | [SNMP Interface Bandwidth](https://gist.github.com/radzima/5541229) | Display bandwidth utilization over time | [RAdzima](https://github.com/radzima) |
