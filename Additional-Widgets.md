@@ -87,6 +87,11 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Youtube Video Stats](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/youtube_video.rb) | Youtube Video Stats | [ephigenia](https://github.com/Ephigenia) |
 | [Pie chart](https://gist.github.com/stevenleeg/6273841) | Show awesome pie charts with ease | [stevenleeg](https://github.com/stevenleeg) |
 
+## Other Third Party Tools
+
+| Name       | Description |     Author     |
+|------------|-------------|--------------|
+| [dashing-chef](https://github.com/benbria/dashing-chef) | Deploy dashing dashboards with Chef | [Benbria](https://github.com/benbria) |
 
 ## How to contribute
 
