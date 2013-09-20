@@ -42,7 +42,7 @@ Go in `/widgets/alert/alert.scss` and add a background colour to the widget:
 }
 ```
 
-In `dashboards/ops.erb`, change the `data-view="response_time"` on line 4 to `data-id="response_time"`.  
+In `dashboards/ops.erb`, change the `data-id="my_widget"` on line 4 to `data-id="response_time"`.  
 
 You can cURL the API to update the widget
 ```
@@ -56,12 +56,6 @@ Let's make the font bigger in `/widgets/alert/alert.scss`
   font-size: 65px;
   font-weight: bold;
 }
-```
-
-Add a header to the `alert.html` to show Response Time: 
-```
-<h1>Response Time</h1>
-<div data-bind="value"></div>
 ```
 
 Add a header to the `alert.html` to show Response Time: 
@@ -105,12 +99,14 @@ end
 
 Restart the server, and watch the widget update!
 
-Let's make our widget animate! Add this to the bottom of `alert.coffee`:  
-```@accessor 'value', Dashing.AnimatedValue```
+Let's make our widget animate! Add this to the bottom of `alert.coffee`:   
+```
+@accessor 'value', Dashing.AnimatedValue
+```
 
 ## Le Part 5
 
-Duplicate the widget code from `ops.erb` that is between the <li></li>, so that you have 2 of the same widget on the dashboard.
+Duplicate the widget code from `ops.erb` so that you have 2 of the same widget on the dashboard.
 ```html
 <div class="gridster">
   <ul>
@@ -130,11 +126,11 @@ Change the `response_time` to `response_time_1` and `response_time_2`:
 <div class="gridster">
   <ul>
     <li data-row="1" data-col="1" data-sizex="1" data-sizey="1">
-      <div data-id="response_time1" data-view="Alert" data-addclass-danger="isTooHigh"></div>
+      <div data-id="response_time_1" data-view="Alert" data-addclass-danger="isTooHigh"></div>
     </li>
 
     <li data-row="1" data-col="1" data-sizex="1" data-sizey="1">
-      <div data-id="response_time2" data-view="Alert" data-addclass-danger="isTooHigh"></div>
+      <div data-id="response_time_2" data-view="Alert" data-addclass-danger="isTooHigh"></div>
     </li>
   </ul>
 </div>
@@ -156,7 +152,7 @@ Let's make the title of the widget configurable inside `alert.html`
 <div data-bind="value"></div>
 ```
 
-Now in our `dashboards/ops.erb`, we can add the value of that the title should have:
+Now in our `dashboards/ops.erb`, we can add the value that the title should have:
 ```
 <div class="gridster">
   <ul>
@@ -197,15 +193,16 @@ Now just for fun, move the widgets around, and "save the layout"
 ## Le Part 6
 
 Let's commit what we've done.  
-`$ git init`
-`$ git add .`
-`$ git commit -m "my first dashboard"`
+* `$ git init`
+* `$ git add .`
+* `$ git commit -m "my first dashboard"`
+
 
 And let's put it on heroku!  
-`$ heroku create`  
-`$ git push heroku master`  
+* `$ heroku create`  
+* `$ git push heroku master`  
 
-While you wait, check out some of the awesome widgets that are available: https://github.com/Shopify/dashing/wiki/Additional-Widgets
+While you wait for the deploy, check out some of the awesome widgets that are available: https://github.com/Shopify/dashing/wiki/Additional-Widgets
 
 Also, check out the Dashing Widget challenge, where you could win some sweet cash:  
 http://dashing.challengepost.com/
