@@ -96,6 +96,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | Name       | Description |     Author     |
 |------------|-------------|--------------|
 | [dashing-chef](https://github.com/benbria/dashing-chef) | Deploy dashing dashboards with Chef | [Benbria](https://github.com/benbria) |
+| [Flying Widgets](https://gist.github.com/jwalton/6670630) | Cycle through dashboards with stylish CSS3 transitions | [Benbria](https://github.com/benbria) |
 | [sinatra-cyclist](https://github.com/vrish88/sinatra_cyclist) | Cycle through multiple dashboards | [vrish88](https://github.com/vrish88/) |
 
 ## How to contribute
