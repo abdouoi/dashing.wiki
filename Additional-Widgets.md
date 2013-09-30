@@ -22,7 +22,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Fikket participants](https://gist.github.com/joren/5525808) | Amount of participants for a Fikket event | [joren](https://github.com/joren) |
 | [Fitbit](https://github.com/kevintuhumury/dashing-fitbit) | Displays your steps, calories, distance, battery level and more from Fitbit.com | [kevintuhumury](https://github.com/kevintuhumury) |
 | [Forecast.io Weather](https://gist.github.com/mjamieson/5274790) | Displays weather from forecast.io | [mjamieson](https://github.com/mjamieson) |
-| [Forecast.io w/ Climacons](https://github.com/ysim/verbinski) | Displays extensive weather information from forecast.io with Climacons | [ysim](https://github.com/ysim) |
+| [Forecast.io w/ Climacons](https://gist.github.com/ysim/6768311) | Displays extensive weather information from forecast.io with Climacons | [ysim](https://github.com/ysim) |
 | [Forecast.io w/ Skycons](https://gist.github.com/toddq/5422352) | Displays weather from forecast.io with Skycons | [toddq](https://github.com/toddq) |
 | [Foursquare Widget] (https://gist.github.com/parthibanloganathan/6186456) | Checkins with images for a Foursquare venue | [parthibanloganathan](https://github.com/parthibanloganathan) |
 | [Foursquare Venue Checkins](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/foursquare_venue.rb) | Checkins on a foursquare venue | [ephigenia](https://github.com/Ephigenia) |
