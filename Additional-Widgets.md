@@ -14,6 +14,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [CircleCI (List)](https://gist.github.com/petehamilton/5494590) | Circle CI Project Build Statuses | [Pete Hamilton](https://github.com/petehamilton) |
 | [CircleCI: Forecast](https://github.com/mtchavez/dashing-circleci) | Circle CI Project Status Forecast| [Chavez](https://github.com/mtchavez) |
 | [Cloudability](https://gist.github.com/ColbyAley/6181160) | Cloudability monthly spend | [Colby Aley](https://github.com/ColbyAley) |
+| [Code Climate](https://gist.github.com/dgehrett/6828656) | Code Climate GPA | [dgehrett](https://gist.github.com/dgehrett) |
 | [Countdown](https://gist.github.com/ruleb/5353056) | Countdown widget | [Ruleb](https://github.com/ruleb) |
 | [Disqus](http://blog.seanja.com/2012/11/dashing-widget-for-disqus-comment-count/) | Display Comment Count from Disqus | [SeanJA](https://github.com/seanja) |
 | [EC2 CloudWatch](https://gist.github.com/jwalton/6614087) | CloudWatch stats in Dashing | [Benbria](https://github.com/benbria) |
@@ -39,6 +40,8 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Graphite Graphs](https://gist.github.com/josno/5934555) | Displays Graphite graph images and auto-resizes and refreshes them | [josno](https://github.com/josno) |
 | [Havag Info](https://gist.github.com/Terminal21/6099738) | Displays departure times of trams and buses in Halle (Saale), Germany | [Terminal.21](http://www.terminal21.de) |
 | [Heroku Dynos](https://gist.github.com/robotmay/5999634) | Displays number of active Heroku dynos | [robotmay](https://github.com/robotmay) |
+| [Heroku Status](https://gist.github.com/bhankus/6828887) | Shows Heroku status | [bhankus](https://gist.github.com/bhankus) |
+| [Honeybadger Errors](https://gist.github.com/bhankus/6828496) | Displays top Honeybadger errors | [bhankus](https://gist.github.com/bhankus) |
 | [Hotness](https://gist.github.com/rowanu/6246149) | Changes the widget's colour depending on the value displayed | [DashboardDude](http://dashboarddude.com/) |
 | [Instagram by Location](https://gist.github.com/mjamieson/5278790) | Displays Instagram Photos based on location | [mjamieson](https://github.com/mjamieson) |
 | [Instagram User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/instagram_user.rb) | Instagram User’s info: followers, following, photos| [ephigenia](https://github.com/Ephigenia) |
@@ -48,6 +51,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [LastFM](https://github.com/craigcoles/lastfm-widget) | Display the most recently played or currently playing track | [Craig Coles](https://github.com/craigcoles/) |
 | [Load Averages](https://gist.github.com/gregology/5196609) | Load Averages for *nix servers | [Gregology](https://github.com/gregology) |
 | [Loggly](https://gist.github.com/benoj/5965001) | Graph log data from loggly | [Ben Flowers](https://github.com/benoj) |
+| [Mandrill Mail](https://gist.github.com/dgehrett/6828656) | Mail stats from Mandrill | [dgehrett](https://gist.github.com/dgehrett) |
 | [MixPanel Event Total](https://gist.github.com/ilyakatz/6175747) | Display total number of events from MixPanel  | [Ilya Katz](https://github.com/ilyakatz) |
 | [Nest](https://github.com/Eric-Gonzalez/nest-dashing-widget) | Nest thermostat data | [Eric Gonzalez] (https://github.com/Eric-Gonzalez) |
 | [Newrelic](https://gist.github.com/assimovt/5181244) | Newrelic metrics | [assimovt](https://github.com/assimovt) |
