@@ -53,6 +53,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Loggly](https://gist.github.com/benoj/5965001) | Graph log data from loggly | [Ben Flowers](https://github.com/benoj) |
 | [Mandrill Mail](https://gist.github.com/dgehrett/6828656) | Mail stats from Mandrill | [dgehrett](https://gist.github.com/dgehrett) |
 | [MixPanel Event Total](https://gist.github.com/ilyakatz/6175747) | Display total number of events from MixPanel  | [Ilya Katz](https://github.com/ilyakatz) |
+| [Nagios](https://github.com/aelse/dashing-nagios) | Nagios warning and error counts | [Alexander Else] (https://github.com/aelse) |
 | [Nest](https://github.com/Eric-Gonzalez/nest-dashing-widget) | Nest thermostat data | [Eric Gonzalez] (https://github.com/Eric-Gonzalez) |
 | [Newrelic](https://gist.github.com/assimovt/5181244) | Newrelic metrics | [assimovt](https://github.com/assimovt) |
 | [News](https://gist.github.com/iainjmitchell/5271830) | Displays the latest BBC News top stories | [Iain Mitchell](https://github.com/iainjmitchell) |
