@@ -64,6 +64,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [OC Transpo](https://gist.github.com/jwalton/6654439) | Display arrival times for OC Transpo Buses | [Benbria](https://github.com/benbria) |
 | [PageViews](https://gist.github.com/SeanJA/4992004) | Display the Pageviews From GA | [SeanJA](https://github.com/seanja) |
 | [Pingdom](https://gist.github.com/james/5670035) | Displays a list of Pingdom statuses | [james](https://github.com/james) |
+| [Pingdom Uptime](https://github.com/pydubreucq/dashing-pingdom-uptime) | Displays the mean of all or part uptime probes | [pydubreucq](https://github.com/pydubreucq) |
 | [Pivotal Tracker](https://gist.github.com/dirkkelly/5690677) | Pivotal Tracker Story Statuses | [dirkkelly](https://github.com/dirkkelly) |
 | [Pivotal Tracker Burndown](https://gist.github.com/6194375) | Pivotal Tracker current iteration's burndown | [gaelrottier](https://github.com/gaelrottier) |
 | [Pivotal Tracker Iteration](https://gist.github.com/marcus/6015881) | Pivotal Tracker Iteration Stats | [marcus](https://github.com/marcus) |
