@@ -15,6 +15,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [CircleCI: Forecast](https://github.com/mtchavez/dashing-circleci) | Circle CI Project Status Forecast| [Chavez](https://github.com/mtchavez) |
 | [Cloudability](https://gist.github.com/ColbyAley/6181160) | Cloudability monthly spend | [Colby Aley](https://github.com/ColbyAley) |
 | [Code Climate](https://gist.github.com/dgehrett/6829168) | Code Climate GPA | [dgehrett](https://gist.github.com/dgehrett) |
+| [Coderwall Rank](https://gist.github.com/mathias/7293278) | Show your team's Coderwall rank | [mathias](https://github.com/mathias) |
 | [Countdown](https://gist.github.com/ruleb/5353056) | Countdown widget | [Ruleb](https://github.com/ruleb) |
 | [Daily Dilbert](https://gist.github.com/7025094) | Daily Dilbert strip retrieved from http://www.dilbert.com/fast | [Brunas](https://github.com/Brunas) |
 | [Disqus](http://blog.seanja.com/2012/11/dashing-widget-for-disqus-comment-count/) | Display Comment Count from Disqus | [SeanJA](https://github.com/seanja) |
