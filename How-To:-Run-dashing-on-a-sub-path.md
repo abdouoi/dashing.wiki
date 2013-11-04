@@ -1,0 +1,40 @@
+Dashing runs on root by default. With some small changes we can make it run on a sub path.
+
+In the top of your `application.coffee`, add the view prefix Dashing should use:
+```coffeescript
+Batman.config.viewPrefix = '<sub path>/views'
+```
+
+Your template in `layout.erb` must also be aware of the new path. Add the sub path in the following places.
+```html
+<script type="text/javascript" src="/<sub path>/assets/application.js"></script>
+<link rel="stylesheet" href="/<sub path>/assets/application.css">
+
+<link rel="icon" href="/<sub path>/assets/favicon.ico">
+```
+
+In `config.ru` you add the sub path as your new assets prefix.
+```ruby
+...
+set :assets_prefix, '/<sub path>/assets'
+map Sinatra::Application.assets_prefix do
+  run Sinatra::Application.sprockets
+end
+...
+```
+
+To start the application you can use [Rack:URLMap](http://rack.rubyforge.org/doc/Rack/URLMap.html)
+```ruby
+run Rack::URLMap.new('/<sub path>' => Sinatra::Application)
+```
+The app will now be running on `http://localhost:3030/<sub path>/<dashboard>`
+
+When setting a default dashboard, remember to include the sub path.
+```ruby
+set :default_dashboard, '<sub path>/<dashboard>'
+```
+
+
+
+
+
