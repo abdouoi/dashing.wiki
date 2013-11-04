@@ -19,6 +19,7 @@ Here's [a list of awesome widgets](https://github.com/Shopify/dashing/wiki/Addit
 * [[How To: Run on a different port, or in production]]
 * [[How To: Debug incoming widget data]]
 * [[How To: Change the default dashboard]]
+* [[How To: Run dashing on a sub path]]
 * [[How To: Prevent a job from overlapping with itself]]
 * [How To: Share your widgets](https://github.com/Shopify/dashing/wiki/Additional-Widgets)
 * [[How To: Send Mysql data to your widgets]]
