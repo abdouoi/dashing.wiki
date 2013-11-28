@@ -99,6 +99,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Visitor Count](https://gist.github.com/mtowers/5986576) | Google Analytics visitor count (OAuth2) | [Matt Towers](https://github.com/mtowers)
 | [Visitor Count (multiple sites)](https://gist.github.com/willjohnson/6232286) | Google Analytics visitor count (OAuth2) fork to support multiple sites | [Will Johnson](https://github.com/willjohnson)
 | [Weather](https://gist.github.com/davefp/4990174) | Displays weather info from Yahoo |  [David Underwood](https://github.com/davefp) |
+| [World Clock](https://gist.github.com/weilu/7688343) | Displays time at multiple locations |  [Wei Lu](https://github.com/weilu) |
 | [Yahoo Stock Quote](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/yahoo_stockquote.rb) | Yahoo Stock Quote | [ephigenia](https://github.com/Ephigenia) |
 | [Yahoo Weather](https://github.com/danillotuhumury/klimato-dashing-widget) | Displays weather information using Climacons. | [danillotuhumury](https://github.com/danillotuhumury) |
 | [Youtube Video Stats](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/youtube_video.rb) | Youtube Video Stats | [ephigenia](https://github.com/Ephigenia) |
