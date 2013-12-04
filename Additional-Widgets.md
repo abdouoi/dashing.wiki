@@ -11,6 +11,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [B-Cycle Bikes Available](https://gist.github.com/stephenyeargin/7678371) | Get bikes and docks available for B-cycle (bike sharing service) | [Stephen](https://github.com/stephenyeargin) |
 | [Badge Overflow: User Profile](https://gist.github.com/stephsharp/6484136) | Displays Stack Overflow profile info, including reputation and number of awarded badges | [Adam](https://github.com/sharplet) & [Stephanie Sharp](https://github.com/stephsharp) |
 | [Bitbucket User Followers](https://gist.github.com/jeroenbegyn/5385092) | Users followers from Bitbucket | [jeroenbegyn](https://github.com/jeroenbegyn) |
+| [Capital Bikeshare](https://gist.github.com/dbryant4/7794245) | Get bikes and docks available for Capital Bikeshare (Cabi) | [Derrick Bryant](https://github.com/dbryant4) |
 | [CircleCI](https://gist.github.com/petehamilton/5494978) | Circle CI Project Build Status | [Pete Hamilton](https://github.com/petehamilton) |
 | [CircleCI (List)](https://gist.github.com/petehamilton/5494590) | Circle CI Project Build Statuses | [Pete Hamilton](https://github.com/petehamilton) |
 | [CircleCI: Forecast](https://github.com/mtchavez/dashing-circleci) | Circle CI Project Status Forecast| [Chavez](https://github.com/mtchavez) |
