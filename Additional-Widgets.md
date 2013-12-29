@@ -110,6 +110,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Youtube Video Stats](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/youtube_video.rb) | Youtube Video Stats | [ephigenia](https://github.com/Ephigenia) |
 | [Pie chart](https://gist.github.com/stevenleeg/6273841) | Show awesome pie charts with ease | [stevenleeg](https://github.com/stevenleeg) |
 | [Zabbix Trigger](https://gist.github.com/chojayr/7401426) | Show number of zabbix triggers | [chojayr](https://github.com/chojayr) |
+| [FullPie chart](https://gist.github.com/mattia72/8168893) | Show awesome pie charts with ease | [mattia72](https://github.com/mattia72) |
 
 
 ## Other Third Party Tools
