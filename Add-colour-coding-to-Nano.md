@@ -17,3 +17,5 @@ and change the syntax setting to
 syntax "erb" "\.erb$"
 ```
 Quit saving your changes (Ctrl+X) and your erb files will now appear with html colouring.
+
+You can find a large collection of nano colouring files (including Coffeescript) at https://github.com/serialhex/nano-highlight
