@@ -57,6 +57,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Klout Score](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/klout_score.rb) | Klout Score | [ephigenia](https://github.com/Ephigenia) |
 | [KVB next trains](https://gist.github.com/bascht/6081707) | Show the next KVB Trains from a station next to you | [bascht](https://github.com/bascht) |
 | [LastFM](https://github.com/craigcoles/lastfm-widget) | Display the most recently played or currently playing track | [Craig Coles](https://github.com/craigcoles/) |
+| [Librato Metrics](https://gist.github.com/mtowers/8324021) | Create a graph based on metrics reported by [Librato](https://metrics.librato.com/) | [Matt Towers](https://github.com/mtowers)
 | [Load Averages](https://gist.github.com/gregology/5196609) | Load Averages for *nix servers | [Gregology](https://github.com/gregology) |
 | [Loggly](https://gist.github.com/benoj/5965001) | Graph log data from loggly | [Ben Flowers](https://github.com/benoj) |
 | [Mandrill Mail](https://gist.github.com/dgehrett/6828656) | Mail stats from Mandrill | [dgehrett](https://gist.github.com/dgehrett) |
