@@ -85,11 +85,11 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Semaphore CI](https://github.com/rastasheep/semaphore-dashing) | Display build status of project on [Semaphore CI](https://semaphoreapp.com) | [rastasheep](https://github.com/rastasheep) |
 | [Server Density](https://gist.github.com/johnwards/5697369) | Display current server density alerts | [johnwards](https://github.com/johnwards) |
 | [Server Status](https://gist.github.com/willjohnson/6313986) | Display status of servers | [Will Johnson](https://github.com/willjohnson) |
-| [Slideshare User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/slideshare_user.rb) | Slideshare User Info (Followers, Number of Slides)| [ephigenia](https://github.com/Ephigenia) |
 | [SirPortly tickets](https://gist.github.com/joren/6318472) | Show open tickets for a SirPortly department | [joren](http://github.com/joren)
+| [Slideshare User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/slideshare_user.rb) | Slideshare User Info (Followers, Number of Slides)| [ephigenia](https://github.com/Ephigenia) |
 | [SNMP Interface Bandwidth](https://gist.github.com/radzima/5541229) | Display bandwidth utilization over time | [RAdzima](https://github.com/radzima) |
 | [Sonar](https://gist.github.com/EHadoux/5196209) | Display Sonar metrics | [EHadoux](https://github.com/ehadoux) |
-| [Sonar Secured](https://gist.github.com/aaronkaka/8491321) | Display and configure Sonar metrics for a secured or unsecured Sonar repository. | [aaronkaka](https://github.com/aaronkaka) |
+| [Sonar Secured](https://gist.github.com/aaronkaka/8491321) | Display and configure Sonar metrics for a secured or unsecured Sonar repository. | [Aaron Kaka](https://github.com/aaronkaka) |
 | [Soundcloud Listens](https://gist.github.com/pezholio/5460036) | Display Soundcloud listens. | [pezholio](https://github.com/pezholio) |
 | [Startup quote](https://gist.github.com/assimovt/5177583) | Daily wisdom about startups | [assimovt](https://github.com/assimovt) |
 | [Stash Pull Requests](https://gist.github.com/warmfusion/5923565) | Display open pull requests for projects or specific repositories from [Stash](http://www.atlassian.com/software/stash/overview) | [warmfusion](https://github.com/warmfusion) |
