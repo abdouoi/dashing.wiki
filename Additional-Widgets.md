@@ -34,6 +34,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Forecast.io w/ Skycons](https://gist.github.com/toddq/5422352) | Displays weather from forecast.io with Skycons | [toddq](https://github.com/toddq) |
 | [Foursquare Widget] (https://gist.github.com/parthibanloganathan/6186456) | Checkins with images for a Foursquare venue | [parthibanloganathan](https://github.com/parthibanloganathan) |
 | [Foursquare Venue Checkins](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/foursquare_venue.rb) | Checkins on a foursquare venue | [ephigenia](https://github.com/Ephigenia) |
+| [Freshdesk Dash](https://gist.github.com/kazekent/8684313)| Display a short list of Freshdesk users with the most tickets assigned. | [Kent Dahl](https://github.com/kazekent) |
 | [GitHub Next Milestone](https://gist.github.com/jwalton/6499159) | Show next GitHub Milestone and due date | [Benbria](https://github.com/benbria) |
 | [GitHub OctoStatus](https://gist.github.com/dacamp/7166065) | Pulling out all the stop(light)s while displaying the current GitHub status | [David Campbell](https://github.com/dacamp) |
 | [GitHub Repositories List](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/github_user_repos.rb) | User or Organisation Repositories Watchers/Forks | [ephigenia](https://github.com/Ephigenia) |
