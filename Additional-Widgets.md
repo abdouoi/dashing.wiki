@@ -22,6 +22,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Coderwall Rank](https://gist.github.com/mathias/7293278) | Show your team's Coderwall rank | [mathias](https://github.com/mathias) |
 | [Countdown](https://gist.github.com/ruleb/5353056) | Countdown widget | [Ruleb](https://github.com/ruleb) |
 | [Daily Dilbert](https://gist.github.com/7025094) | Daily Dilbert strip retrieved from http://www.dilbert.com/fast | [Brunas](https://github.com/Brunas) |
+| [Desk.com Case Count](https://gist.github.com/runar/8927307) | Get the number of cases in your Desk.com account, using their [API](http://dev.desk.com) | [Runar](https://github.com/runar) |
 | [Disqus](http://blog.seanja.com/2012/11/dashing-widget-for-disqus-comment-count/) | Display Comment Count from Disqus | [SeanJA](https://github.com/seanja) |
 | [EC2 CloudWatch](https://gist.github.com/jwalton/6614087) | CloudWatch stats in Dashing | [Benbria](https://github.com/benbria) |
 | [Errbit](https://github.com/kevintuhumury/dashing-errbit) | Displays the unresolved errors from the projects you've specified on your Errbit server | [kevintuhumury](https://github.com/kevintuhumury) |
