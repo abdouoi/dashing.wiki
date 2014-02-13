@@ -37,6 +37,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Foursquare Venue Checkins](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/foursquare_venue.rb) | Checkins on a foursquare venue | [ephigenia](https://github.com/Ephigenia) |
 | [Freshdesk Dash](https://gist.github.com/kazekent/8684313)| Display a short list of Freshdesk users with the most tickets assigned. | [Kent Dahl](https://github.com/kazekent) |
 | [GitHub Next Milestone](https://gist.github.com/jwalton/6499159) | Show next GitHub Milestone and due date | [Benbria](https://github.com/benbria) |
+| [GitHub Next Milestone (multiple projects)](https://github.com/DefactoSoftware/dashing-widgets/tree/master/github_milestone) | Show next GitHub Milestone and due date for multiple projects | [Jurre](https://github.com/jurre) |
 | [GitHub Organization News Feed](https://gist.github.com/kimh/8894101) | Display your organization's activities and events | [kimh](https://github.com/kimh) |
 | [GitHub OctoStatus](https://gist.github.com/dacamp/7166065) | Pulling out all the stop(light)s while displaying the current GitHub status | [David Campbell](https://github.com/dacamp) |
 | [GitHub Repositories List](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/github_user_repos.rb) | User or Organisation Repositories Watchers/Forks | [ephigenia](https://github.com/Ephigenia) |
