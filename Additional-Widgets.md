@@ -36,6 +36,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Foursquare Widget] (https://gist.github.com/parthibanloganathan/6186456) | Checkins with images for a Foursquare venue | [parthibanloganathan](https://github.com/parthibanloganathan) |
 | [Foursquare Venue Checkins](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/foursquare_venue.rb) | Checkins on a foursquare venue | [ephigenia](https://github.com/Ephigenia) |
 | [Freshdesk Dash](https://gist.github.com/kazekent/8684313)| Display a short list of Freshdesk users with the most tickets assigned. | [Kent Dahl](https://github.com/kazekent) |
+| [FullPie chart](https://gist.github.com/mattia72/8168893) | Show awesome pie charts with ease | [mattia72](https://github.com/mattia72) |
 | [GitHub Next Milestone](https://gist.github.com/jwalton/6499159) | Show next GitHub Milestone and due date | [Benbria](https://github.com/benbria) |
 | [GitHub Next Milestone (multiple projects)](https://github.com/DefactoSoftware/dashing-widgets/tree/master/github_milestone) | Show next GitHub Milestone and due date for multiple projects | [Jurre](https://github.com/jurre) |
 | [GitHub Organization News Feed](https://gist.github.com/kimh/8894101) | Display your organization's activities and events | [kimh](https://github.com/kimh) |
@@ -76,6 +77,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [OC Transpo](https://gist.github.com/jwalton/6654439) | Display arrival times for OC Transpo Buses | [Benbria](https://github.com/benbria) |
 | [PageViews](https://gist.github.com/SeanJA/4992004) | Display the Pageviews From GA | [SeanJA](https://github.com/seanja) |
 | [Pianobar](https://gist.github.com/kylejohnson/8789893) | Display song information from Pianobar, a Pandora client | [Kyle Johnson](https://github.com/kylejohnson) |
+| [Pie chart](https://gist.github.com/stevenleeg/6273841) | Show awesome pie charts with ease | [stevenleeg](https://github.com/stevenleeg) |
 | [Pingdom](https://gist.github.com/james/5670035) | Displays a list of Pingdom statuses | [james](https://github.com/james) |
 | [Pingdom Uptime](https://github.com/pydubreucq/dashing-pingdom-uptime) | Displays the mean of all or part uptime probes | [pydubreucq](https://github.com/pydubreucq) |
 | [Pivotal Tracker](https://gist.github.com/dirkkelly/5690677) | Pivotal Tracker Story Statuses | [dirkkelly](https://github.com/dirkkelly) |
@@ -116,9 +118,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Yahoo Stock Quote](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/yahoo_stockquote.rb) | Yahoo Stock Quote | [ephigenia](https://github.com/Ephigenia) |
 | [Yahoo Weather](https://github.com/danillotuhumury/klimato-dashing-widget) | Displays weather information using Climacons. | [danillotuhumury](https://github.com/danillotuhumury) |
 | [Youtube Video Stats](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/youtube_video.rb) | Youtube Video Stats | [ephigenia](https://github.com/Ephigenia) |
-| [Pie chart](https://gist.github.com/stevenleeg/6273841) | Show awesome pie charts with ease | [stevenleeg](https://github.com/stevenleeg) |
 | [Zabbix Trigger](https://gist.github.com/chojayr/7401426) | Show number of zabbix triggers | [chojayr](https://github.com/chojayr) |
-| [FullPie chart](https://gist.github.com/mattia72/8168893) | Show awesome pie charts with ease | [mattia72](https://github.com/mattia72) |
 
 
 ## Other Third Party Tools
