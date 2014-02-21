@@ -10,6 +10,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Badge Overflow: Unearned Badges](https://gist.github.com/sharplet/6474970) | Calculates progress towards unearned Stack Overflow badges | [Adam](https://github.com/sharplet) & [Stephanie Sharp](https://github.com/stephsharp) |
 | [B-Cycle Bikes Available](https://gist.github.com/stephenyeargin/7678371) | Get bikes and docks available for B-cycle (bike sharing service) | [Stephen](https://github.com/stephenyeargin) |
 | [Badge Overflow: User Profile](https://gist.github.com/stephsharp/6484136) | Displays Stack Overflow profile info, including reputation and number of awarded badges | [Adam](https://github.com/sharplet) & [Stephanie Sharp](https://github.com/stephsharp) |
+| [Betaseries](https://github.com/itonio/dashing-betaseries) | tv-shows airing next retrieved from betaseries | [Antoine Brisseau](https://github.com/itonio) |
 | [Big Image](https://gist.github.com/jwalton/7916168) | Scale an image to fit in the widget | [Benbria](https://github.com/benbria) |
 | [Bitbucket User Followers](https://gist.github.com/jeroenbegyn/5385092) | Users followers from Bitbucket | [jeroenbegyn](https://github.com/jeroenbegyn) |
 | [Camera Widget](https://github.com/jchampy/camera-widget) | Displays and updates static jpeg images from IP security cameras | [Jake Champlin](https://github.com/jchampy) |
