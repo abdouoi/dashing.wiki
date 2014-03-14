@@ -116,6 +116,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Vimeo User Videos](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/vimeo_uservideos.rb) | List Vimeo user’s videos by likes, comments or sum| [ephigenia](https://github.com/Ephigenia) |
 | [Visitor Count](https://gist.github.com/mtowers/5986576) | Google Analytics visitor count (OAuth2) | [Matt Towers](https://github.com/mtowers)
 | [Visitor Count (multiple sites)](https://gist.github.com/willjohnson/6232286) | Google Analytics visitor count (OAuth2) fork to support multiple sites | [Will Johnson](https://github.com/willjohnson)
+| [Visitor Count Real Time](https://gist.github.com/robertboloc/9546339) | Google Analytics visitor count (OAuth2) fork to support real time | [Robert Boloc](https://github.com/robertboloc)
 | [Weather](https://gist.github.com/davefp/4990174) | Displays weather info from Yahoo |  [David Underwood](https://github.com/davefp) |
 | [World Clock](https://gist.github.com/weilu/7688343) | Displays time at multiple locations |  [Wei Lu](https://github.com/weilu) |
 | [Yahoo Stock Quote](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/yahoo_stockquote.rb) | Yahoo Stock Quote | [ephigenia](https://github.com/Ephigenia) |
