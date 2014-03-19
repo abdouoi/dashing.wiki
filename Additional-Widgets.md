@@ -94,6 +94,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Rickshaw Graph](https://gist.github.com/jwalton/6614023) | Drop-in replacement for the built in Graph widget | [Benbria](https://github.com/benbria) |
 | [RSS Feeds](https://gist.github.com/toddq/5422482) | Display multiple RSS news feeds. | [toddq](https://github.com/toddq) |
 | [Semaphore CI](https://github.com/rastasheep/semaphore-dashing) | Display build status of project on [Semaphore CI](https://semaphoreapp.com) | [rastasheep](https://github.com/rastasheep) |
+| [Sensu](https://github.com/mrichar1/dashing-sensu) | Display Sensu alerts | [Matthew Richardson] (https://github.com/mrichar1) |
 | [Server Density](https://gist.github.com/johnwards/5697369) | Display current server density alerts | [johnwards](https://github.com/johnwards) |
 | [Server Status](https://gist.github.com/willjohnson/6313986) | Display status of servers | [Will Johnson](https://github.com/willjohnson) |
 | [Server Status Squares](https://gist.github.com/welsh/9588819) | Display status of servers using squares | [Welsh](https://github.com/welsh) |
