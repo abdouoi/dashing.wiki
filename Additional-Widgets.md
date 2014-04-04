@@ -104,6 +104,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Sonar](https://gist.github.com/EHadoux/5196209) | Display Sonar metrics | [EHadoux](https://github.com/ehadoux) |
 | [Sonar Secured](https://gist.github.com/aaronkaka/8491321) | Display and configure Sonar metrics for a secured or unsecured Sonar repository. | [Aaron Kaka](https://github.com/aaronkaka) |
 | [Soundcloud Listens](https://gist.github.com/pezholio/5460036) | Display Soundcloud listens. | [pezholio](https://github.com/pezholio) |
+| [Squeezebox Now Playing](https://gist.github.com/tobru/9714028) | Display currently playing song of a Squeezebox player. | [tobru](https://github.com/tobru) |
 | [Startup quote](https://gist.github.com/assimovt/5177583) | Daily wisdom about startups | [assimovt](https://github.com/assimovt) |
 | [Stash Pull Requests](https://gist.github.com/warmfusion/5923565) | Display open pull requests for projects or specific repositories from [Stash](http://www.atlassian.com/software/stash/overview) | [warmfusion](https://github.com/warmfusion) |
 | [Subway Info] (https://gist.github.com/parthibanloganathan/5873710) | Subway information like train arrival time, station, etc. for New York and other cities. | [parthibanloganathan] (https://github.com/parthibanloganathan)
