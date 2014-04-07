@@ -1,5 +1,5 @@
 ### Why use Dashing when there are plenty of cloud based dashboards out there?  
-Good question! There are tons of great options available, such as [Geckoboard](http://www.geckoboard.com), [Dashku](http://www.dashku.com), and [Ducksboard](http://www.ducksboard.com). However, each have their own limitations.
+Good question! There are tons of great options available, such as [Geckoboard](http://www.geckoboard.com), [Dashku](http://dashku.com), and [Ducksboard](http://www.ducksboard.com). However, each have their own limitations.
 
 At Shopify, we needed our dashboards to:
 * **Use our own authentication**. Many online platforms give you private URLs to your dashboards. Those can be tricky to remember, and can accidentally fall in the wrong hands. With Dashing, you can add whatever auth you want. We use Google Auth.
