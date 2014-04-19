@@ -92,6 +92,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [RandomAww](https://gist.github.com/chelsea/5641535) | Display a random cute picture | [chelsea](https://github.com/chelsea) |
 | [Reddit](https://gist.github.com/kevinquillen/5695037) | Display top 5 posts/score/comment count per subreddit(s) of your choosing | [kevinquillen](https://gist.github.com/kevinquillen/5695037)
 | [Remember The Milk](https://github.com/kevintuhumury/dashing-milkman) | Display your overdue tasks (or configure it to do something else) | [kevintuhumury](https://github.com/kevintuhumury) |
+| [Remember The Milk](https://gist.github.com/Luzifer/11090980) | A clone of the widget from [kevintuhumury](https://github.com/kevintuhumury) using icalendar instead of milkman to access the tasks | [luzifer](https://github.com/luzifer) |
 | [Remote Reload](https://gist.github.com/jwalton/6616670) | Reload your dashboard when you make changes | [Benbria](https://github.com/benbria) |
 | [Rickshaw Graph](https://gist.github.com/jwalton/6614023) | Drop-in replacement for the built in Graph widget | [Benbria](https://github.com/benbria) |
 | [RSS Feeds](https://gist.github.com/toddq/5422482) | Display multiple RSS news feeds. | [toddq](https://github.com/toddq) |
