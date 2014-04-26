@@ -6,6 +6,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 
 | Name       | Description |     Author     |
 |------------|-------------|--------------|
+| [App Store Rating and Votes](https://gist.github.com/stefano-bortolotti/11316213) | Get the average rating and total votes of your iOS App | [Stefano Bortolotti](https://github.com/stefano-bortolotti) |
 | [Asana Tasks](https://gist.github.com/willjohnson/6334811) | Today's tasks in Asana | [Will Johnson](https://github.com/willjohnson) |
 | [Badge Overflow: Unearned Badges](https://gist.github.com/sharplet/6474970) | Calculates progress towards unearned Stack Overflow badges | [Adam](https://github.com/sharplet) & [Stephanie Sharp](https://github.com/stephsharp) |
 | [B-Cycle Bikes Available](https://gist.github.com/stephenyeargin/7678371) | Get bikes and docks available for B-cycle (bike sharing service) | [Stephen](https://github.com/stephenyeargin) |
