@@ -46,7 +46,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [GitHub Organization News Feed](https://gist.github.com/kimh/8894101) | Display your organization's activities and events | [kimh](https://github.com/kimh) |
 | [GitHub OctoStatus](https://gist.github.com/dacamp/7166065) | Pulling out all the stop(light)s while displaying the current GitHub status | [David Campbell](https://github.com/dacamp) |
 | [GitHub Repositories List](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/github_user_repos.rb) | User or Organisation Repositories Watchers/Forks | [ephigenia](https://github.com/Ephigenia) |
-| [GitHub Repository Stats](https://github.com/cmaujean/dashing-github-stats) | Various stats for a given repository | [cmaujean](https://github.com/cmaujean) |
+| [GitHub Repository Stats](https://github.com/cmaujean/dashing-github-stats) | Various stats for a given repository | [cmaujean](https://github.com/cmaujean), [erikh](https://github.com/erikh) |
 | [GitHub Status](https://gist.github.com/iainjmitchell/5840161) | Displays the current status of GitHub | [Iain Mitchell](https://github.com/iainjmitchell)/[Ben Flowers](https://github.com/benoj) |
 | [GitHub User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/github_userinfo.rb) | User Info from GitHub | [ephigenia](https://github.com/Ephigenia) |
 | [Gitlab issues and bugs](https://gist.github.com/joren/6318392) | Gitlab issues and bugs widget per project. | [joren](http://github.com/joren) |
