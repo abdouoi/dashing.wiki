@@ -52,6 +52,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Gitlab issues and bugs](https://gist.github.com/joren/6318392) | Gitlab issues and bugs widget per project. | [joren](http://github.com/joren) |
 | [Gitlab repo + issue open](https://gist.github.com/Fiyorden/6020838) | Gitlab acces via API show a list of project and issues opened | [Fiyorden](https://github.com/Fiyorden) |
 | [Google Calendar] (https://gist.github.com/designoid/5781087) | Google Calendar events widget with custom calendar colors | [designoid](https://github.com/designoid) |
+| [Google Calendar Attendees] (https://gist.github.com/blackjid/2f0b6010d6ffab479d61) | Google Calendar event attendees widget | [blackjid](https://github.com/blackjid) @ [platanus](https://github.com/platanus) |
 | [Google Maps](https://github.com/andmcgregor/dashing-map) | Google Map widget with custom colors | [andmcgregor](https://github.com/andmcgregor) |
 | [Google Play Market](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/google_play.rb) | Google Play Market application score and voter count| [ephigenia](https://github.com/Ephigenia) |
 | [Google Play Advanced](https://gist.github.com/designoid/7719972) | Google Play market statistics with advanced list support| [designoid](https://github.com/designoid) |
