@@ -22,6 +22,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [CircleCI: Forecast](https://github.com/mtchavez/dashing-circleci) | Circle CI Project Status Forecast| [Chavez](https://github.com/mtchavez) |
 | [Cloudability](https://gist.github.com/ColbyAley/6181160) | Cloudability monthly spend | [Colby Aley](https://github.com/ColbyAley) |
 | [Code Climate](https://gist.github.com/dgehrett/6829168) | Code Climate GPA | [dgehrett](https://gist.github.com/dgehrett) |
+| [Code Climate](https://github.com/Edools/dashing-codeclimate) | Code Climate widget | [Rafael Carvalho](https://github.com/carvalhorafael) |
 | [Coderwall Rank](https://gist.github.com/mathias/7293278) | Show your team's Coderwall rank | [mathias](https://github.com/mathias) |
 | [Countdown](https://gist.github.com/ruleb/5353056) | Countdown widget | [Ruleb](https://github.com/ruleb) |
 | [Daily Dilbert](https://gist.github.com/7025094) | Daily Dilbert strip retrieved from http://www.dilbert.com/fast | [Brunas](https://github.com/Brunas) |
