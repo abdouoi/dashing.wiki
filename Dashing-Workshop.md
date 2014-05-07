@@ -14,7 +14,7 @@ Create a new project:
 
 Change your directory to `monitorama`, and bundle gems:  
 `$ bundle`  
-Note:_If it's complaining, you might not have bundler (the ruby package manager) installed. `gem instal bundler` should do the trick_
+Note:_If it's complaining, you might not have bundler (the ruby package manager) installed. "gem install bundler" should do the trick_
 
 Start the Server:  
 `$ dashing start`
