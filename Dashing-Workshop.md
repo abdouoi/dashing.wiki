@@ -204,8 +204,6 @@ And let's put it on heroku!
 
 While you wait for the deploy, check out some of the awesome widgets that are available: https://github.com/Shopify/dashing/wiki/Additional-Widgets
 
-Also, check out the Dashing Widget challenge, where you could win some sweet cash:  
-http://dashing.challengepost.com/
 
 Oh, and if you'd like to make cool projects like Dashing, or you want to work with a top notch ops group,  [come work at Shopify](http://www.shopify.ca/careers)
 
