@@ -100,6 +100,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Pivotal Tracker Iteration](https://gist.github.com/marcus/6015881) | Pivotal Tracker Iteration Stats | [marcus](https://github.com/marcus) |
 | [RandomAww](https://gist.github.com/chelsea/5641535) | Display a random cute picture | [chelsea](https://github.com/chelsea) |
 | [Reddit](https://gist.github.com/kevinquillen/5695037) | Display top 5 posts/score/comment count per subreddit(s) of your choosing | [kevinquillen](https://gist.github.com/kevinquillen/5695037)
+| [Reload](https://github.com/aelse/dashing-reload) | Periodically reload the dashboard to get around JS memory hogging | [Alexander Else](https://github.com/aelse) |
 | [Remember The Milk](https://github.com/kevintuhumury/dashing-milkman) | Display your overdue tasks (or configure it to do something else) | [kevintuhumury](https://github.com/kevintuhumury) |
 | [Remember The Milk](https://gist.github.com/Luzifer/11090980) | A clone of the widget from [kevintuhumury](https://github.com/kevintuhumury) using icalendar instead of milkman to access the tasks | [luzifer](https://github.com/luzifer) |
 | [Remote Reload](https://gist.github.com/jwalton/6616670) | Reload your dashboard when you make changes | [Benbria](https://github.com/benbria) |
