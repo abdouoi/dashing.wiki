@@ -1,4 +1,6 @@
-More documentation can be found at: http://dashing.io/
+Exciting new update: Watch it performed in person at Monitorama 2014 https://vimeo.com/95307499
+
+More documentation can be found at: http://dashing.io/ 
 
 Note: Dashing runs best on UNIX. I recommend you try it in a VM if you're on windows.
 
