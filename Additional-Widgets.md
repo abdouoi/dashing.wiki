@@ -98,6 +98,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Pivotal Tracker](https://gist.github.com/dirkkelly/5690677) | Pivotal Tracker Story Statuses | [dirkkelly](https://github.com/dirkkelly) |
 | [Pivotal Tracker Burndown](https://gist.github.com/6194375) | Pivotal Tracker current iteration's burndown | [gaelrottier](https://github.com/gaelrottier) |
 | [Pivotal Tracker Iteration](https://gist.github.com/marcus/6015881) | Pivotal Tracker Iteration Stats | [marcus](https://github.com/marcus) |
+| [PuppetDB Stats](https://gist.github.com/bitflingr/a49981b299dff184c04a) | PuppetDB Stats | [bitflingr](https://github.com/bitflingr)
 | [RandomAww](https://gist.github.com/chelsea/5641535) | Display a random cute picture | [chelsea](https://github.com/chelsea) |
 | [Reddit](https://gist.github.com/kevinquillen/5695037) | Display top 5 posts/score/comment count per subreddit(s) of your choosing | [kevinquillen](https://gist.github.com/kevinquillen/5695037)
 | [Reload](https://github.com/aelse/dashing-reload) | Periodically reload the dashboard to get around JS memory hogging | [Alexander Else](https://github.com/aelse) |
