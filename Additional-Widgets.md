@@ -87,6 +87,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [New York Subway](https://github.com/excepttheweasel/dashing-mta) | Displays the New York subway status from the MTA | [John Barker](https://github.com/excepttheweasel) |
 | [Nike+](https://github.com/danillotuhumury/nikeplus-dashing-widget) | Displays data of your last Nike+ activity | [danillotuhumury](https://github.com/danillotuhumury) |
 | [Ntile](https://gist.github.com/PareidoliaX/6757706) | Takes any timestamped data feed and displays the value for the current day (or defined time period) in statistical context. | [PareidoliaX](https://gist.github.com/PareidoliaX) 
+|  [Opsview](https://github.com/hawk554/dashing-opsview) | Displays Opsview Criticals, Warnings, Hosts Up/Down | [hawk554](https://github.com/hawk554) | 
 | [OC Transpo](https://gist.github.com/jwalton/6654439) | Display arrival times for OC Transpo Buses | [Benbria](https://github.com/benbria) |
 | [PagerDuty](https://github.com/thegreenrobot/pagerduty_dashing) | Show PagerDuty incidents and on-call information | [thegreenrobot](https://github.com/thegreenrobot) |
 | [PageViews](https://gist.github.com/SeanJA/4992004) | Display the Pageviews From GA | [SeanJA](https://github.com/seanja) |
