@@ -140,6 +140,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Visitor Count (multiple sites)](https://gist.github.com/willjohnson/6232286) | Google Analytics visitor count (OAuth2) fork to support multiple sites | [Will Johnson](https://github.com/willjohnson)
 | [Visitor Count Real Time](https://gist.github.com/robertboloc/9546339) | Google Analytics visitor count (OAuth2) fork to support real time | [Robert Boloc](https://github.com/robertboloc)
 | [Weather](https://gist.github.com/davefp/4990174) | Displays weather info from Yahoo |  [David Underwood](https://github.com/davefp) |
+| [World Clock](https://gist.github.com/sklise/667cc198fa30d7f7d313) | Displays the time in another time zone | [Steve Klise](https://github.com/sklise)
 | [World Cup Brazil 2014](https://gist.github.com/blackjid/1efd7332c3cf59d3c3f9) | Displays the next matches for the Brazil 2014 World Cup | [blackjid](https://github.com/blackjid) @ [platanus](https://github.com/platanus) |
 | [World Clock](https://gist.github.com/weilu/7688343) | Displays time at multiple locations |  [Wei Lu](https://github.com/weilu) |
 | [Yahoo Stock Quote](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/yahoo_stockquote.rb) | Yahoo Stock Quote | [ephigenia](https://github.com/Ephigenia) |
