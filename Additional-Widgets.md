@@ -16,6 +16,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Betaseries](https://github.com/itonio/dashing-betaseries) | tv-shows airing next retrieved from betaseries | [Antoine Brisseau](https://github.com/itonio) |
 | [Big Image](https://gist.github.com/jwalton/7916168) | Scale an image to fit in the widget | [Benbria](https://github.com/benbria) |
 | [Bitbucket User Followers](https://gist.github.com/jeroenbegyn/5385092) | Users followers from Bitbucket | [jeroenbegyn](https://github.com/jeroenbegyn) |
+| [Broadsoft Queue Count](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e) | Call center Queue calls waiting | [Alsoongit](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e)
 | [Camera Widget](https://github.com/jchampy/camera-widget) | Displays and updates static jpeg images from IP security cameras | [Jake Champlin](https://github.com/jchampy) |
 | [Capital Bikeshare](https://gist.github.com/dbryant4/7794245) | Get bikes and docks available for Capital Bikeshare (Cabi) | [Derrick Bryant](https://github.com/dbryant4) |
 | [CircleCI](https://gist.github.com/petehamilton/5494978) | Circle CI Project Build Status | [Pete Hamilton](https://github.com/petehamilton) |
