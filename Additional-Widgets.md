@@ -9,6 +9,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [App Store Rating and Votes](https://gist.github.com/stefano-bortolotti/11316213) | Get the average rating and total votes of your iOS App | [Stefano Bortolotti](https://github.com/stefano-bortolotti) |
 | [Asana Tasks](https://gist.github.com/willjohnson/6334811) | Today's tasks in Asana | [Will Johnson](https://github.com/willjohnson) |
 | [Atlassian Jira Agile: Remaining Sprint Days](https://gist.github.com/christiangalsterer/10002006) | Displays the remaining days for the active sprint for a given scrum board | [Christian Galsterer](https://github.com/christiangalsterer) |
+| [Atlassian JIRA Open Issues](https://gist.github.com/ahanmal/3186a5869684bb514ad3) | Displays number of open issues currently in JIRA for a given project| [ahanmal](https://github.com/ahanmal) |
 | [Badge Overflow: Unearned Badges](https://gist.github.com/sharplet/6474970) | Calculates progress towards unearned Stack Overflow badges | [Adam](https://github.com/sharplet) & [Stephanie Sharp](https://github.com/stephsharp) |
 | [Bacula widget](https://gist.github.com/visibilityspots/c28ec9f53fb2753a3c85) | Displays the bacula state of your backup environment | [visibilityspots](https://github.com/visibilityspots) |
 | [B-Cycle Bikes Available](https://gist.github.com/stephenyeargin/7678371) | Get bikes and docks available for B-cycle (bike sharing service) | [Stephen](https://github.com/stephenyeargin) |
