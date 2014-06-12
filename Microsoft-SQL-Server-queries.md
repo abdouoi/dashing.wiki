@@ -1,0 +1,1 @@
+How do I setup a widget to go Microsoft SQL Server calls to get node status? 
