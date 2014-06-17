@@ -160,6 +160,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 |------------|-------------|--------------|
 | [dashing-chef](https://github.com/benbria/dashing-chef) | Deploy dashing dashboards with Chef | [Benbria](https://github.com/benbria) |
 | [dashing-client](https://github.com/benbria/dashing-client) | Send stats to Dashing from node.js | [Benbria](https://github.com/benbria) |
+| [dashing-contrib](https://github.com/QubitProducts/dashing-contrib) | Extending Dashing third party widgets, make them easy to install, reusable and maintainable. | [activars](https://github.com/activars) |
 | [docker-dashing](https://github.com/mingfang/docker-dashing) | Run Dashing dashboard inside Docker | [mingfang](https://github.com/mingfang)|
 | [Flying Widgets](https://gist.github.com/jwalton/6670630) | Cycle through dashboards with stylish CSS3 transitions | [Benbria](https://github.com/benbria) |
 | [sinatra-cyclist](https://github.com/vrish88/sinatra_cyclist) | Cycle through multiple dashboards | [vrish88](https://github.com/vrish88/) |
