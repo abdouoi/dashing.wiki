@@ -128,7 +128,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Squeezebox Now Playing](https://gist.github.com/tobru/9714028) | Display currently playing song of a Squeezebox player. | [tobru](https://github.com/tobru) |
 | [Startup quote](https://gist.github.com/assimovt/5177583) | Daily wisdom about startups | [assimovt](https://github.com/assimovt) |
 | [Stash Pull Requests](https://gist.github.com/warmfusion/5923565) | Display open pull requests for projects or specific repositories from [Stash](http://www.atlassian.com/software/stash/overview) | [warmfusion](https://github.com/warmfusion) |
-| [StockTwits comments](https://gist.github.com/greedo/de40f22025532862fbe7) | Displays recent comments on your favorite stocks from [StockTwits](http://stocktwits.com/) | [greedo](https://github.com/greedo) |
+| [StockTwits comments](https://gist.github.com/greedo/de40f22025532862fbe7) | Displays recent comments on your favorite stocks from [StockTwits](http://stocktwits.com/) | [greedo](https://github.com/greedo)[michaelqlarson](https://github.com/michaelqlarson) |
 | [Subway Info] (https://gist.github.com/parthibanloganathan/5873710) | Subway information like train arrival time, station, etc. for New York and other cities. | [parthibanloganathan] (https://github.com/parthibanloganathan)
 | [TeamCity](https://github.com/DefactoSoftware/dashing-widgets/tree/master/teamcity) | Display TeamCity CI build status | [Jurre Stender](https://github.com/jurre) |
 | [TFL London Underground Status](https://gist.github.com/khash/8846431) | London Underground Tube Status | [Khash Sajadi](https://github.com/khash) |
@@ -139,7 +139,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Trello](https://gist.github.com/mordonez/7091924) | Display Trello boards info | [mordonez](https://github.com/mordonez) |
 | [Twitch.TV](https://gist.github.com/magicguitarist/10929545) | Add Twitch Stream to Dashboard | [magicguitarist](https://github.com/magicguitarist)|
 | [Twitter Search](https://gist.github.com/jeroenbegyn/5419267) | Twitter Search with v1.1 API | [jeroenbegyn](https://github.com/jeroenbegyn) |
-| [Twitter Stock comments](https://gist.github.com/greedo/957ba26575b3f5e445dc) | Displays tweets from Twitter on your favorite stocks | [greedo](https://github.com/greedo) |
+| [Twitter Stock comments](https://gist.github.com/greedo/957ba26575b3f5e445dc) | Displays tweets from Twitter on your favorite stocks | [greedo](https://github.com/greedo) [michaelqlarson](https://github.com/michaelqlarson) |
 | [Twitter User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/twitter_user.rb) | Twitter Followers/Following/Tweet Count | [ephigenia](https://github.com/Ephigenia) |
 | [Vimeo User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/vimeo_userinfo.rb) | Vimeo User contacts, albums, likes etc.| [ephigenia](https://github.com/Ephigenia) |
 | [Vimeo User Videos](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/vimeo_uservideos.rb) | List Vimeo user’s videos by likes, comments or sum| [ephigenia](https://github.com/Ephigenia) |
