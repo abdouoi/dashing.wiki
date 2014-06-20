@@ -58,6 +58,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [GitHub Repository Stats](https://github.com/cmaujean/dashing-github-stats) | Various stats for a given repository | [cmaujean](https://github.com/cmaujean), [erikh](https://github.com/erikh) |
 | [GitHub Status](https://gist.github.com/iainjmitchell/5840161) | Displays the current status of GitHub | [Iain Mitchell](https://github.com/iainjmitchell)/[Ben Flowers](https://github.com/benoj) |
 | [GitHub User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/github_userinfo.rb) | User Info from GitHub | [ephigenia](https://github.com/Ephigenia) |
+| [GitHub Issues](https://gist.github.com/wadewilliams/f6e5e0354c3fb61fb910) | Displays number of GitHub issues, customizable by label | [Wade Williams](https://gist.github.com/wadewilliams/f6e5e0354c3fb61fb910)
 | [Gitlab issues and bugs](https://gist.github.com/joren/6318392) | Gitlab issues and bugs widget per project. | [joren](http://github.com/joren) |
 | [Gitlab repo + issue open](https://gist.github.com/Fiyorden/6020838) | Gitlab acces via API show a list of project and issues opened | [Fiyorden](https://github.com/Fiyorden) |
 | [Google Calendar] (https://gist.github.com/designoid/5781087) | Google Calendar events widget with custom calendar colors | [designoid](https://github.com/designoid) |
