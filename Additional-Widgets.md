@@ -15,8 +15,8 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Bacula widget](https://gist.github.com/visibilityspots/c28ec9f53fb2753a3c85) | Displays the bacula state of your backup environment | [visibilityspots](https://github.com/visibilityspots) |
 | [Badge Overflow: Unearned Badges](https://gist.github.com/sharplet/6474970) | Calculates progress towards unearned Stack Overflow badges | [Adam](https://github.com/sharplet) & [Stephanie Sharp](https://github.com/stephsharp) |
 | [Badge Overflow: User Profile](https://gist.github.com/stephsharp/6484136) | Displays Stack Overflow profile info, including reputation and number of awarded badges | [Adam](https://github.com/sharplet) & [Stephanie Sharp](https://github.com/stephsharp) |
-| [B-Cycle Bikes Available](https://gist.github.com/stephenyeargin/7678371) | Get bikes and docks available for B-cycle (bike sharing service) | [Stephen](https://github.com/stephenyeargin) |
 | [Bamboo Plan Status](https://gist.github.com/gavinbunney/10617832) | Atlassian Bamboo plan build status | [Gavin Bunney](https://github.com/gavinbunney) |
+| [B-Cycle Bikes Available](https://gist.github.com/stephenyeargin/7678371) | Get bikes and docks available for B-cycle (bike sharing service) | [Stephen](https://github.com/stephenyeargin) |
 | [Betaseries](https://github.com/itonio/dashing-betaseries) | tv-shows airing next retrieved from betaseries | [Antoine Brisseau](https://github.com/itonio) |
 | [Big Image](https://gist.github.com/jwalton/7916168) | Scale an image to fit in the widget | [Benbria](https://github.com/benbria) |
 | [Bitbucket User Followers](https://gist.github.com/jeroenbegyn/5385092) | Users followers from Bitbucket | [jeroenbegyn](https://github.com/jeroenbegyn) |
