@@ -39,6 +39,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Errbit](https://github.com/kevintuhumury/dashing-errbit) | Displays the unresolved errors from the projects you've specified on your Errbit server | [kevintuhumury](https://github.com/kevintuhumury) |
 | [FB link stats](https://gist.github.com/gregology/5196740) | Details of facebook link shares | [Gregology](https://github.com/gregology) |
 | [FB page stats](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/facebook.rb) | Details of facebook page stats | [ephigenia](https://github.com/Ephigenia) |
+| [FB Posts and Page Info](https://github.com/ssalinas/facebook_posts) | Page information and a carosel of tagged posts | [ssalinas](https://github.com/ssalinas) |
 | [Fikket participants](https://gist.github.com/joren/5525808) | Amount of participants for a Fikket event | [joren](https://github.com/joren) |
 | [Fitbit](https://github.com/kevintuhumury/dashing-fitbit) | Displays your steps, calories, distance, battery level and more from Fitbit.com | [kevintuhumury](https://github.com/kevintuhumury) |
 | [Forecast.io Weather](https://gist.github.com/mjamieson/5274790) | Displays weather from forecast.io | [mjamieson](https://github.com/mjamieson) |
