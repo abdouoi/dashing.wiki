@@ -168,6 +168,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [docker-dashing](https://github.com/mingfang/docker-dashing) | Run Dashing dashboard inside Docker | [mingfang](https://github.com/mingfang)|
 | [Flying Widgets](https://gist.github.com/jwalton/6670630) | Cycle through dashboards with stylish CSS3 transitions | [Benbria](https://github.com/benbria) |
 | [sinatra-cyclist](https://github.com/vrish88/sinatra_cyclist) | Cycle through multiple dashboards | [vrish88](https://github.com/vrish88/) |
+| [Switcher](https://github.com/QubitProducts/dashing-contrib/wiki/Widget:-Switcher) | Switch/cycle widgets and dashboards in periodic manner. Part of the [dashing-contrib](https://github.com/QubitProducts/dashing-contrib/) package | [juhamust](https://github.com/juhamust) @ [SC5](https://github.com/SC5) |
 
 ## How to contribute
 
