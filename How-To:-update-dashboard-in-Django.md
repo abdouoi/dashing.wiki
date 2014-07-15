@@ -1,4 +1,4 @@
-This is an example of how to dynamically update a dashing widget in the django webframework
+This is an example of how to dynamically update a dashing widget from the django webframework
 
 myproject/settings.py
 
