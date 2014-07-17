@@ -33,6 +33,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Code Ship](https://github.com/Edools/dashing-codeship) | Code Ship widget | [Rafael Carvalho](https://github.com/carvalhorafael) |
 | [Coderwall Rank](https://gist.github.com/mathias/7293278) | Show your team's Coderwall rank | [mathias](https://github.com/mathias) |
 | [Countdown](https://gist.github.com/ruleb/5353056) | Countdown widget | [Ruleb](https://github.com/ruleb) |
+| [Countdown. REVISED EDITION!!!!](https://gist.github.com/ioangogo/7b9208d0ef41c90ec322/) | A revised version of ruleb's countdown widget, that for some reason removed the widget when there was 1 hour left. | [Ruleb](https://github.com/ruleb) |
 | [Daily Dilbert](https://gist.github.com/7025094) | Daily Dilbert strip retrieved from http://www.dilbert.com/fast | [Brunas](https://github.com/Brunas) |
 | [Desk.com Case Count](https://gist.github.com/runar/8927307) | Get the number of cases in your Desk.com account, using their [API](http://dev.desk.com) | [Runar](https://github.com/runar) |
 | [Disqus](http://blog.seanja.com/2012/11/dashing-widget-for-disqus-comment-count/) | Display Comment Count from Disqus | [SeanJA](https://github.com/seanja) |
