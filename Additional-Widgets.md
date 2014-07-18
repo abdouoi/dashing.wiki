@@ -39,6 +39,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Disqus](http://blog.seanja.com/2012/11/dashing-widget-for-disqus-comment-count/) | Display Comment Count from Disqus | [SeanJA](https://github.com/seanja) |
 | [EC2 CloudWatch](https://gist.github.com/jwalton/6614087) | CloudWatch stats in Dashing | [Benbria](https://github.com/benbria) |
 | [Errbit](https://github.com/kevintuhumury/dashing-errbit) | Displays the unresolved errors from the projects you've specified on your Errbit server | [kevintuhumury](https://github.com/kevintuhumury) |
+| [Exchange Free/Busy Data](https://gist.github.com/maclennann/b084fa409966f22badaf) | Displays whether a user is free or busy (or soon to be) in their Exchange calendar. | [Norm MacLennan](https://github.com/maclennann) |
 | [FB link stats](https://gist.github.com/gregology/5196740) | Details of facebook link shares | [Gregology](https://github.com/gregology) |
 | [FB page stats](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/facebook.rb) | Details of facebook page stats | [ephigenia](https://github.com/Ephigenia) |
 | [FB Posts and Page Info](https://github.com/ssalinas/facebook_posts) | Page information and a carosel of tagged posts | [ssalinas](https://github.com/ssalinas) |
