@@ -127,6 +127,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [SirPortly tickets](https://gist.github.com/joren/6318472) | Show open tickets for a SirPortly department | [joren](http://github.com/joren)
 | [Slideshare User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/slideshare_user.rb) | Slideshare User Info (Followers, Number of Slides)| [ephigenia](https://github.com/Ephigenia) |
 | [SNMP Interface Bandwidth](https://gist.github.com/radzima/5541229) | Display bandwidth utilization over time | [RAdzima](https://github.com/radzima) |
+| [SNMP Interface Percentage](https://gist.github.com/drolfe/c9164655ac94a3d43e35) | Display bandwidth percentage using all ruby | [DRolfe](https://github.com/drolfe) |
 | [Sonar](https://gist.github.com/EHadoux/5196209) | Display Sonar metrics | [EHadoux](https://github.com/ehadoux) |
 | [Sonar Secured](https://gist.github.com/aaronkaka/8491321) | Display and configure Sonar metrics for a secured or unsecured Sonar repository. | [Aaron Kaka](https://github.com/aaronkaka) |
 | [Soundcloud Listens](https://gist.github.com/pezholio/5460036) | Display Soundcloud listens. | [pezholio](https://github.com/pezholio) |
