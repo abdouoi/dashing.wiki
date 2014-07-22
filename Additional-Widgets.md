@@ -145,6 +145,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Traffic from TomTom](https://gist.github.com/sighmin/5628306) | Ranks drivings times of routes using dynamic traffic data | [sighmin](https://github.com/sighmin) |
 | [Travis CI](https://github.com/zendesk/dashing_travisci) | Display Travis CI build status | [Zendesk](https://github.com/zendesk) |
 | [Trello](https://gist.github.com/mordonez/7091924) | Display Trello boards info | [mordonez](https://github.com/mordonez) |
+| [Tumblr](https://gist.github.com/cmourizard/b4388da77dbb8530631f) | Display quote from Tumblr blog | [Cédric Mourizard](https://github.com/cmourizard) |
 | [Twitch.TV](https://gist.github.com/magicguitarist/10929545) | Add Twitch Stream to Dashboard | [magicguitarist](https://github.com/magicguitarist)|
 | [Twitter Search](https://gist.github.com/jeroenbegyn/5419267) | Twitter Search with v1.1 API | [jeroenbegyn](https://github.com/jeroenbegyn) |
 | [Twitter Stock comments](https://gist.github.com/greedo/957ba26575b3f5e445dc) | Displays tweets from Twitter on your favorite stocks | [greedo](https://github.com/greedo) & [michaelqlarson](https://github.com/michaelqlarson) |
