@@ -114,6 +114,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [PuppetDB Stats](https://gist.github.com/bitflingr/a49981b299dff184c04a) | PuppetDB Stats | [bitflingr](https://github.com/bitflingr)
 | [RandomAww](https://gist.github.com/chelsea/5641535) | Display a random cute picture | [chelsea](https://github.com/chelsea) |
 | [Reddit](https://gist.github.com/kevinquillen/5695037) | Display top 5 posts/score/comment count per subreddit(s) of your choosing | [kevinquillen](https://gist.github.com/kevinquillen/5695037)
+| [Redmine Ticket Counts](https://gist.github.com/jmibanez/ccfa6add0f4c359a9978) | Display and cycle through ticket counts per priority on a project in Redmine | [jmibanez](https://github.com/jmibanez) |
 | [Reload](https://github.com/aelse/dashing-reload) | Periodically reload the dashboard to get around JS memory hogging | [Alexander Else](https://github.com/aelse) |
 | [Remember The Milk](https://github.com/kevintuhumury/dashing-milkman) | Display your overdue tasks (or configure it to do something else) | [kevintuhumury](https://github.com/kevintuhumury) |
 | [Remember The Milk](https://gist.github.com/Luzifer/11090980) | A clone of the widget from [kevintuhumury](https://github.com/kevintuhumury) using icalendar instead of milkman to access the tasks | [luzifer](https://github.com/luzifer) |
