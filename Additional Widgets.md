@@ -74,7 +74,8 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Google Play Market](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/google_play.rb) | Google Play Market application score and voter count| [ephigenia](https://github.com/Ephigenia) |
 | [Google Play Advanced](https://gist.github.com/designoid/7719972) | Google Play market statistics with advanced list support| [designoid](https://github.com/designoid) |
 | [Google Visualizations Column Chart](https://gist.github.com/machadolab/e12f31bf7e6a602f3229) | Draw nice column charts using Google Visualizations library| [machadolab](https://github.com/machadolab) |
-| [Google Visualizations Gauge](https://gist.github.com/machadolab/cf869c0ceb7ef8e086ff) | Draw a nice gauge on the dashboard | [machadolab](https://github.com/machadolab) |
+| [Google Visualizations Gauge](https://gist.github.com/machadolab/cf869c0ceb7ef8e086ff) | Draw nice gauges on the dashboard | [machadolab](https://github.com/machadolab) |
+| [Google Visualizations Pie Chart](https://gist.github.com/machadolab/b6929c1b913a9f62b12a) | Draw nice pie charts on the dashboard | [machadolab](https://github.com/machadolab) |
 | [Graphite Metrics Widget](https://github.com/edasque/graphite-text-widget) | Displays Graphite metric via text, changerate & sparkline widget | [edasque](https://github.com/edasque) |
 | [Graphite Graphs](https://gist.github.com/josno/5934555) | Displays Graphite graph images and auto-resizes and refreshes them | [josno](https://github.com/josno) |
 | [Havag Info](https://gist.github.com/Terminal21/6099738) | Displays departure times of trams and buses in Halle (Saale), Germany | [Terminal.21](http://www.terminal21.de) |
