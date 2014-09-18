@@ -77,7 +77,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Google Visualizations Gauge](https://gist.github.com/machadolab/cf869c0ceb7ef8e086ff) | Draw nice gauges on the dashboard | [machadolab](https://github.com/machadolab) |
 | [Google Visualizations Pie Chart](https://gist.github.com/machadolab/b6929c1b913a9f62b12a) | Draw nice pie charts on the dashboard | [machadolab](https://github.com/machadolab) |
 | [Graphite Metrics Widget](https://github.com/edasque/graphite-text-widget) | Displays Graphite metric via text, changerate & sparkline widget | [edasque](https://github.com/edasque) |
-| [Graphite Graphs](https://gist.github.com/josno/5934555) | Displays Graphite graph images and auto-resizes and refreshes them | [josno](https://github.com/josno) |
+| [Graphite Graphs](https://gist.github.com/joerayme/5934555) | Displays Graphite graph images and auto-resizes and refreshes them | [joerayme](https://github.com/joerayme) |
 | [Havag Info](https://gist.github.com/Terminal21/6099738) | Displays departure times of trams and buses in Halle (Saale), Germany | [Terminal.21](http://www.terminal21.de) |
 | [Heroku Dynos](https://gist.github.com/robotmay/5999634) | Displays number of active Heroku dynos | [robotmay](https://github.com/robotmay) |
 | [Heroku Status](https://gist.github.com/bhankus/6828887) | Shows Heroku status | [bhankus](https://gist.github.com/bhankus) |
