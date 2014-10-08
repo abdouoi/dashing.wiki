@@ -21,7 +21,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Bamboo Plan Status](https://gist.github.com/gavinbunney/10617832) | Atlassian Bamboo plan build status | [Gavin Bunney](https://github.com/gavinbunney) |
 | [BART Departures](https://gist.github.com/cannuk/589d7d4dcbefc3af024e) | BART Departure information filtered by station | [Sean Neden](https://github.com/cannuk) |
 | [B-Cycle Bikes Available](https://gist.github.com/stephenyeargin/7678371) | Get bikes and docks available for B-cycle (bike sharing service) | [Stephen](https://github.com/stephenyeargin) |
-| [Betaseries](https://github.com/itonio/dashing-betaseries) | tv-shows airing next retrieved from betaseries | [Antoine Brisseau](https://github.com/itonio) |
+| [Betaseries](https://github.com/a5e/dashing-betaseries) | tv-shows airing next retrieved from betaseries | [Antoine](https://github.com/a5e) |
 | [Big Image](https://gist.github.com/jwalton/7916168) | Scale an image to fit in the widget | [Benbria](https://github.com/benbria) |
 | [Bitbucket User Followers](https://gist.github.com/jeroenbegyn/5385092) | Users followers from Bitbucket | [jeroenbegyn](https://github.com/jeroenbegyn) |
 | [Broadsoft Queue Count](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e) | Call center Queue calls waiting | [Alsoongit](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e)
