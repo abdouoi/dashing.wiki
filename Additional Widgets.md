@@ -34,7 +34,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Cloudability](https://gist.github.com/ColbyAley/6181160) | Cloudability monthly spend | [Colby Aley](https://github.com/ColbyAley) |
 | [Code Climate](https://gist.github.com/dgehrett/6829168) | Code Climate GPA | [dgehrett](https://gist.github.com/dgehrett) |
 | [Code Climate](https://github.com/Edools/dashing-codeclimate) | Code Climate widget | [Rafael Carvalho](https://github.com/carvalhorafael) |
-| [Codeship](https://github.com/Edools/dashing-codeship) | Code Ship widget | [Rafael Carvalho](https://github.com/carvalhorafael) |
+| [Codeship](https://github.com/Edools/dashing-codeship) | Codeship widget | [Rafael Carvalho](https://github.com/carvalhorafael) |
 | [Coderwall Rank](https://gist.github.com/mathias/7293278) | Show your team's Coderwall rank | [mathias](https://github.com/mathias) |
 | [Countdown](https://gist.github.com/ruleb/5353056) | Countdown widget | [Ruleb](https://github.com/ruleb) |
 | [Countdown. REVISED EDITION!!!!](https://gist.github.com/ioangogo/7b9208d0ef41c90ec322/) | A revised version of ruleb's countdown widget, that for some reason removed the widget when there was 1 hour left. | [ioangogo](https://github.com/ioangogo). Forked from [Ruleb](https://github.com/ruleb) |
