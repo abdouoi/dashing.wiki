@@ -144,6 +144,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [SNMP Interface Percentage](https://gist.github.com/drolfe/c9164655ac94a3d43e35) | Display bandwidth percentage using all ruby | [DRolfe](https://github.com/drolfe) |
 | [Sonar](https://gist.github.com/EHadoux/5196209) | Display Sonar metrics | [EHadoux](https://github.com/ehadoux) |
 | [Sonar Secured](https://gist.github.com/aaronkaka/8491321) | Display and configure Sonar metrics for a secured or unsecured Sonar repository. | [Aaron Kaka](https://github.com/aaronkaka) |
+| [Sonos Now Playing](https://gist.github.com/crummy/6e3973695d7b8adb672f) | View Now Playing information and album art from a Sonos player | [Malcolm Crum](https://github.com/crummy) |
 | [Soundcloud Listens](https://gist.github.com/pezholio/5460036) | Display Soundcloud listens. | [pezholio](https://github.com/pezholio) |
 | [Squeezebox Now Playing](https://gist.github.com/tobru/9714028) | Display currently playing song of a Squeezebox player. | [tobru](https://github.com/tobru) |
 | [Startup quote](https://gist.github.com/assimovt/5177583) | Daily wisdom about startups | [assimovt](https://github.com/assimovt) |
