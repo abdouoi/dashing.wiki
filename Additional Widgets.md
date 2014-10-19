@@ -85,7 +85,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Heroku Status](https://gist.github.com/bhankus/6828887) | Shows Heroku status | [bhankus](https://gist.github.com/bhankus) |
 | [Honeybadger Errors](https://gist.github.com/bhankus/6828496) | Displays top Honeybadger errors | [bhankus](https://gist.github.com/bhankus) |
 | [Hotness](https://gist.github.com/rowanu/6246149) | Changes the widget's colour depending on the value displayed | [DashboardDude](http://dashboarddude.com/) |
-| [In/Out Board](https://gist.github.com/jpreardon/d84a933bfa6e861bcfe8) | A (very) poor man's in/out board widget | [JP Reardon](http://jpreardon.com/) |
+| [In/Out Board](https://gist.github.com/jpreardon/d84a933bfa6e861bcfe8) | A very, very simple in/out board widget | [JP Reardon](http://jpreardon.com/) |
 | [Instagram by Location](https://gist.github.com/mjamieson/5278790) | Displays Instagram Photos based on location | [mjamieson](https://github.com/mjamieson) |
 | [Instagram User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/instagram_user.rb) | Instagram User’s info: followers, following, photos| [ephigenia](https://github.com/Ephigenia) |
 | [Jenkins Build](https://gist.github.com/mavimo/6334816) | Displays Jenkins build progress | [steintore](https://github.com/steintore), [mavimo](https://github.com/mavimo)|
