@@ -80,6 +80,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Google Visualizations Pie Chart](https://gist.github.com/machadolab/b6929c1b913a9f62b12a) | Draw nice pie charts on the dashboard | [machadolab](https://github.com/machadolab) |
 | [Graphite Metrics Widget](https://github.com/edasque/graphite-text-widget) | Displays Graphite metric via text, changerate & sparkline widget | [edasque](https://github.com/edasque) |
 | [Graphite Graphs](https://gist.github.com/joerayme/5934555) | Displays Graphite graph images and auto-resizes and refreshes them | [joerayme](https://github.com/joerayme) |
+| [Graphite](https://gist.github.com/Ulrhol/5088efcc94de2fecad5e) | Another job to pull stats from Graphite and present in dashboard widgets | [Ulrhol](https://github.com/Ulrhol) |
 | [Havag Info](https://gist.github.com/Terminal21/6099738) | Displays departure times of trams and buses in Halle (Saale), Germany | [Terminal.21](http://www.terminal21.de) |
 | [Heroku Dynos](https://gist.github.com/robotmay/5999634) | Displays number of active Heroku dynos | [robotmay](https://github.com/robotmay) |
 | [Heroku Status](https://gist.github.com/bhankus/6828887) | Shows Heroku status | [bhankus](https://gist.github.com/bhankus) |
@@ -111,7 +112,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Ntile](https://gist.github.com/PareidoliaX/6757706) | Takes any timestamped data feed and displays the value for the current day (or defined time period) in statistical context. | [PareidoliaX](https://gist.github.com/PareidoliaX) 
 |  [Opsview](https://github.com/hawk554/dashing-opsview) | Displays Opsview Criticals, Warnings, Hosts Up/Down | [hawk554](https://github.com/hawk554) | 
 |  [OpenTSDB](https://github.com/Ulrhol/dashing_opentsdb) | Pull stats from OpenTSDB and present in dashboard widgets | [Ulrhol](https://github.com/Ulrhol) | 
-| [Graphite](https://gist.github.com/Ulrhol/5088efcc94de2fecad5e) | Pull stats from Graphite and present in dashboard widgets | [Ulrhol](https://github.com/Ulrhol) |
 | [OC Transpo](https://gist.github.com/jwalton/6654439) | Display arrival times for OC Transpo Buses | [Benbria](https://github.com/benbria) |
 | [PagerDuty](https://github.com/thegreenrobot/pagerduty_dashing) | Show PagerDuty incidents and on-call information | [thegreenrobot](https://github.com/thegreenrobot) |
 | [PageViews](https://gist.github.com/SeanJA/4992004) | Display the Pageviews From GA | [SeanJA](https://github.com/seanja) |
