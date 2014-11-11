@@ -13,6 +13,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Atlassian Jira: Number of issues in a Jira filter query](https://gist.github.com/christiangalsterer/1b24f2b42aa39ba63a92) | Displays the number of issues in a filter query configured and saved in Jira. Supports multiple filters and widgets in a single dashboard.| [Christian Galsterer](https://github.com/christiangalsterer) |
 | [Atlassian Jira: Number of issues in a Jira JQL query](https://gist.github.com/christiangalsterer/53f2a84b5e6b0265dd12) | Displays the number of issues in a JQL query result. The query is defined in the widget configuration. Supports multiple queries and widgets in a single dashboard. This is a generalised version of the [Atlassian Jira: Number of issues in a Jira filter query](https://gist.github.com/christiangalsterer/1b24f2b42aa39ba63a92).| [Christian Galsterer](https://github.com/christiangalsterer) |
 | [Atlassian JIRA Open Issues](https://gist.github.com/ahanmal/3186a5869684bb514ad3) | Displays number of open issues currently in JIRA for a given project| [ahanmal](https://github.com/ahanmal) |
+| [Atlassian JIRA Sprint Progress Meter](https://gist.github.com/dragonai/a1dae02d476f6055f82a) | Displays a progress meter for your current JIRA sprint| [Shehmeer Jiwani](https://github.com/dragonai) |
 | [AWS CloudWatch](https://gist.github.com/s0enke/68b3288bd1cbec3336ad) | Arbitrary CloudWatch graphs in Dashing | [s0enke](https://github.com/s0enke) |
 | [AWS CloudWatch NewRelic Docker all in one](https://gist.github.com/shineyear/355d1ae38dd43d6ff092) | Integration of cloudwatch newrelic docker monitor | [shineyear](https://github.com/shineyear) |
 | [Bacula widget](https://gist.github.com/visibilityspots/c28ec9f53fb2753a3c85) | Displays the bacula state of your backup environment | [visibilityspots](https://github.com/visibilityspots) |
@@ -63,6 +64,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [GitHub Next Milestone](https://gist.github.com/jwalton/6499159) | Show next GitHub Milestone and due date | [Benbria](https://github.com/benbria) |
 | [GitHub Next Milestone (multiple projects)](https://github.com/DefactoSoftware/dashing-widgets/tree/master/github_milestone) | Show next GitHub Milestone and due date for multiple projects | [Jurre](https://github.com/jurre) |
 | [GitHub Organization News Feed](https://gist.github.com/kimh/8894101) | Display your organization's activities and events | [kimh](https://github.com/kimh) |
+| [GitHub Organization Open Pull Requests](https://gist.github.com/dragonai/9d91e0f0bc78265e8281) | Displays all currently open PRs across a GitHub organization| [Shehmeer Jiwani](https://github.com/dragonai) |
 | [GitHub OctoStatus](https://github.com/bkeepers/dashing-octostatus) | Show the current GitHub Status (using Ajax instead of a Ruby job) | [@bkeepers](https://github.com/bkeepers) |
 | [GitHub OctoStatus](https://gist.github.com/dacamp/7166065) | Pulling out all the stop(light)s while displaying the current GitHub status | [David Campbell](https://github.com/dacamp) |
 | [GitHub Repositories List](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/github_user_repos.rb) | User or Organisation Repositories Watchers/Forks | [ephigenia](https://github.com/Ephigenia) |
@@ -112,7 +114,8 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [News](https://gist.github.com/iainjmitchell/5271830) | Displays the latest BBC News top stories | [Iain Mitchell](https://github.com/iainjmitchell) |
 | [New York Subway](https://github.com/excepttheweasel/dashing-mta) | Displays the New York subway status from the MTA | [John Barker](https://github.com/excepttheweasel) |
 | [Nike+](https://github.com/danillotuhumury/nikeplus-dashing-widget) | Displays data of your last Nike+ activity | [danillotuhumury](https://github.com/danillotuhumury) |
-| [Ntile](https://gist.github.com/PareidoliaX/6757706) | Takes any timestamped data feed and displays the value for the current day (or defined time period) in statistical context. | [PareidoliaX](https://gist.github.com/PareidoliaX) 
+| [Ntile](https://gist.github.com/PareidoliaX/6757706) | Takes any timestamped data feed and displays the value for the current day (or defined time period) in statistical context. | [PareidoliaX](https://gist.github.com/PareidoliaX) |
+| [OpsGenie Unacknowledged Alerts](https://gist.github.com/dragonai/83cf1aed44124ce7ac04) | Indicates whether there are any unacknowledged OpsGenie alerts | [Shehmeer Jiwani](https://github.com/dragonai) |
 |  [Opsview](https://github.com/hawk554/dashing-opsview) | Displays Opsview Criticals, Warnings, Hosts Up/Down | [hawk554](https://github.com/hawk554) | 
 |  [OpenTSDB](https://github.com/Ulrhol/dashing_opentsdb) | Pull stats from OpenTSDB and present in dashboard widgets | [Ulrhol](https://github.com/Ulrhol) | 
 | [OC Transpo](https://gist.github.com/jwalton/6654439) | Display arrival times for OC Transpo Buses | [Benbria](https://github.com/benbria) |
@@ -136,8 +139,11 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Remote Reload](https://gist.github.com/jwalton/6616670) | Reload your dashboard when you make changes | [Benbria](https://github.com/benbria) |
 | [RescueTime usage](https://gist.github.com/gregschwartz/25b9f0d5260498e0d69a) | Show daily total time in a RescueTime productivity grade | [Greg Schwartz](https://github.com/gregschwartz) |
 | [Rickshaw Graph](https://gist.github.com/jwalton/6614023) | Drop-in replacement for the built in Graph widget | [Benbria](https://github.com/benbria) |
+| [Rollbar Time of Last Deploy](https://gist.github.com/dragonai/fab612ffc94403b687e5) | Displays how long ago the last deploy was according to Rollbar | [Shehmeer Jiwani](https://github.com/dragonai) |
 | [RSS Feeds](https://gist.github.com/toddq/5422482) | Display multiple RSS news feeds. | [toddq](https://github.com/toddq) |
+| [Semaphore Branch Status Monitor](https://gist.github.com/dragonai/bfa70e8e85a5f64b44aa) | Displays color-coded build statuses of all branches of a Semaphore repository | [Shehmeer Jiwani](https://github.com/dragonai) |
 | [Semaphore CI](https://github.com/rastasheep/semaphore-dashing) | Display build status of project on [Semaphore CI](https://semaphoreapp.com) | [rastasheep](https://github.com/rastasheep) |
+| [Semaphore Single Branch Build Status](https://gist.github.com/dragonai/14b561fd3a8a112cb558) | Displays a single branch's build status and latest commit on Semaphore | [Shehmeer Jiwani](https://github.com/dragonai) |
 | [Sensu](https://github.com/mrichar1/dashing-sensu) | Display Sensu alerts | [Matthew Richardson] (https://github.com/mrichar1) |
 | [Server Density](https://gist.github.com/johnwards/5697369) | Display current server density alerts | [johnwards](https://github.com/johnwards) |
 | [Server Status](https://gist.github.com/willjohnson/6313986) | Display status of servers | [Will Johnson](https://github.com/willjohnson) |
