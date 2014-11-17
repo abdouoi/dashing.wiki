@@ -85,6 +85,8 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Graphite Metrics Widget](https://github.com/edasque/graphite-text-widget) | Displays Graphite metric via text, changerate & sparkline widget | [edasque](https://github.com/edasque) |
 | [Graphite Graphs](https://gist.github.com/joerayme/5934555) | Displays Graphite graph images and auto-resizes and refreshes them | [joerayme](https://github.com/joerayme) |
 | [Graphite](https://gist.github.com/Ulrhol/5088efcc94de2fecad5e) | Another job to pull stats from Graphite and present in dashboard widgets | [Ulrhol](https://github.com/Ulrhol) |
+| [Hadoop_dfs_stats]( https://gist.github.com/dfaa3c84e36c9e5dad42) | Hadoop DFS stats Dashbord| [Juned Memon](https://github.com/junaid18183) |
+| [hadoop_job_tracker_stats]( https://gist.github.com/663025b174cc5d8bf486) | Hadoop job tracker stats Dashbord| [Juned Memon](https://github.com/junaid18183) |
 | [Havag Info](https://gist.github.com/Terminal21/6099738) | Displays departure times of trams and buses in Halle (Saale), Germany | [Terminal.21](http://www.terminal21.de) |
 | [Heroku Dynos](https://gist.github.com/robotmay/5999634) | Displays number of active Heroku dynos | [robotmay](https://github.com/robotmay) |
 | [Heroku Status](https://gist.github.com/bhankus/6828887) | Shows Heroku status | [bhankus](https://gist.github.com/bhankus) |
@@ -192,8 +194,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Youtube Video Stats](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/youtube_video.rb) | Youtube Video Stats | [ephigenia](https://github.com/Ephigenia) |
 | [Zabbix Trigger](https://gist.github.com/chojayr/7401426) | Show number of zabbix triggers | [chojayr](https://github.com/chojayr) |
 | [Zendesk View Counts](https://gist.github.com/Skeyelab/9bc044bc7f68aa365157) | Show counts from any number of Zendesk views | [Eric Dahl](https://github.com/Skeyelab) |
-| [Hadoop_dfs_stats]( https://gist.github.com/dfaa3c84e36c9e5dad42) | Hadoop DFS stats Dashbord| [Juned Memon](https://github.com/junaid18183) |
-| [hadoop_job_tracker_stats]( https://gist.github.com/663025b174cc5d8bf486) | Hadoop job tracker stats Dashbord| [Juned Memon](https://github.com/junaid18183) |
 
 ## Other Third Party Tools
 
