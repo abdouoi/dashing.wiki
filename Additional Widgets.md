@@ -134,6 +134,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Pivotal Tracker Iteration](https://gist.github.com/marcus/6015881) | Pivotal Tracker Iteration Stats | [marcus](https://github.com/marcus) |
 | [PuppetDB Stats](https://gist.github.com/bitflingr/a49981b299dff184c04a) | PuppetDB Stats | [bitflingr](https://github.com/bitflingr)
 | [RandomAww](https://gist.github.com/chelsea/5641535) | Display a random cute picture | [chelsea](https://github.com/chelsea) |
+| [Random Reddit](https://gist.github.com/bennycwong/5ee7a3788cf219484880) | Display a random picture from subreddit | [bennycwong](https://github.com/bennycwong) |
 | [Reddit](https://gist.github.com/kevinquillen/5695037) | Display top 5 posts/score/comment count per subreddit(s) of your choosing | [kevinquillen](https://gist.github.com/kevinquillen/5695037)
 | [Redmine Ticket Counts](https://gist.github.com/jmibanez/ccfa6add0f4c359a9978) | Display and cycle through ticket counts per priority on a project in Redmine | [jmibanez](https://github.com/jmibanez) |
 | [Reload](https://github.com/aelse/dashing-reload) | Periodically reload the dashboard to get around JS memory hogging | [Alexander Else](https://github.com/aelse) |
