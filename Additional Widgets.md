@@ -132,7 +132,8 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Pivotal Tracker](https://gist.github.com/dirkkelly/5690677) | Pivotal Tracker Story Statuses | [dirkkelly](https://github.com/dirkkelly) |
 | [Pivotal Tracker Burndown](https://gist.github.com/6194375) | Pivotal Tracker current iteration's burndown | [gaelrottier](https://github.com/gaelrottier) |
 | [Pivotal Tracker Iteration](https://gist.github.com/marcus/6015881) | Pivotal Tracker Iteration Stats | [marcus](https://github.com/marcus) |
-| [PuppetDB Stats](https://gist.github.com/bitflingr/a49981b299dff184c04a) | PuppetDB Stats | [bitflingr](https://github.com/bitflingr)
+| [PuppetDB Stats](https://gist.github.com/bitflingr/a49981b299dff184c04a) | PuppetDB Stats | [bitflingr](https://github.com/bitflingr) |
+| [PuppetDB Stats HTTPS](https://gist.github.com/pszypowicz/bc07528ed7ae79bf49aa) | PuppetDB Stats (HTTPS) | [pszypowicz](https://github.com/pszypowicz) |
 | [RandomAww](https://gist.github.com/chelsea/5641535) | Display a random cute picture | [chelsea](https://github.com/chelsea) |
 | [Random Reddit](https://gist.github.com/bennycwong/5ee7a3788cf219484880) | Display a random picture from subreddit | [bennycwong](https://github.com/bennycwong) |
 | [Reddit](https://gist.github.com/kevinquillen/5695037) | Display top 5 posts/score/comment count per subreddit(s) of your choosing | [kevinquillen](https://gist.github.com/kevinquillen/5695037)
