@@ -105,6 +105,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [LastFM](https://github.com/craigcoles/lastfm-widget) | Display the most recently played or currently playing track | [Craig Coles](https://github.com/craigcoles/) |
 | [Libraryh3lp](https://gist.github.com/visibilityspots/ae32dc897e83980e16f6) | Show the state of some libraryh3lp chat group and users | [visibilityspots](https://github.com/visibilityspots/) |
 | [Librato Metrics](https://gist.github.com/mtowers/8324021) | Create a graph based on metrics reported by [Librato](https://metrics.librato.com/) | [Matt Towers](https://github.com/mtowers)
+| [LiveChat Agents](https://gist.github.com/incarnate/40b38ae3e350f71f88c5) | Displays stats about [LiveChat](http://www.livechatinc.com/) agents | [John C](https://github.com/incarnate) |
 | [Load Averages](https://gist.github.com/gregology/5196609) | Load Averages for *nix servers | [Gregology](https://github.com/gregology) |
 | [Loggly](https://gist.github.com/benoj/5965001) | Graph log data from loggly | [Ben Flowers](https://github.com/benoj) |
 | [Mandrill Mail](https://gist.github.com/dgehrett/6828656) | Mail stats from Mandrill | [dgehrett](https://gist.github.com/dgehrett) |
