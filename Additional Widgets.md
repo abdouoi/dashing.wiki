@@ -24,6 +24,8 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [B-Cycle Bikes Available](https://gist.github.com/stephenyeargin/7678371) | Get bikes and docks available for B-cycle (bike sharing service) | [Stephen](https://github.com/stephenyeargin) |
 | [Betaseries](https://github.com/a5e/dashing-betaseries) | tv-shows airing next retrieved from betaseries | [Antoine](https://github.com/a5e) |
 | [Big Image](https://gist.github.com/jwalton/7916168) | Scale an image to fit in the widget | [Benbria](https://github.com/benbria) |
+| [Bitbucket Commit Counter](https://github.com/SocialbitGmbH/DashingBitBucketCommitCountWidget) | Bitbucket commit counter | [SocialbitGmbH](https://github.com/SocialbitGmbH) |
+| [Bitbucket Commit Counter (per year)](https://github.com/SocialbitGmbH/DashingBitBucketCommitYearCountWidget) | Bitbucket commit counter (per year) | [SocialbitGmbH](https://github.com/SocialbitGmbH) |
 | [Bitbucket User Followers](https://gist.github.com/jeroenbegyn/5385092) | Users followers from Bitbucket | [jeroenbegyn](https://github.com/jeroenbegyn) |
 | [Broadsoft Queue Count](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e) | Call center Queue calls waiting | [Alsoongit](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e)
 | [Camera Widget](https://github.com/jchampy/camera-widget) | Displays and updates static jpeg images from IP security cameras | [Jake Champlin](https://github.com/jchampy) |
