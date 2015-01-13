@@ -79,8 +79,8 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Google Calendar] (https://gist.github.com/tfohlmeister/5781087) | Google Calendar events widget with custom calendar colors | [tfohlmeister](https://github.com/tfohlmeister) |
 | [Google Calendar Attendees] (https://gist.github.com/blackjid/2f0b6010d6ffab479d61) | Google Calendar event attendees widget | [blackjid](https://github.com/blackjid) @ [platanus](https://github.com/platanus) |
 | [Google Maps](https://github.com/andmcgregor/dashing-map) | Google Map widget with custom colors | [andmcgregor](https://github.com/andmcgregor) |
-| [Google Play Market](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/google_play.rb) | Google Play Market application score and voter count| [ephigenia](https://github.com/Ephigenia) |
 | [Google Places by location](https://gist.github.com/juan-grases/e9c340f4642ac60d39d6) | Food establishments by location using Google Places API | [juan-grases](https://github.com/juan-grases) |
+| [Google Play Market](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/google_play.rb) | Google Play Market application score and voter count| [ephigenia](https://github.com/Ephigenia) |
 | [Google Play Advanced](https://gist.github.com/tfohlmeister/5781087) | Google Play market statistics with advanced list support| [tfohlmeister](https://github.com/tfohlmeister) |
 | [Google Visualizations Column Chart](https://gist.github.com/machadolab/e12f31bf7e6a602f3229) | Draw nice column charts using Google Visualizations library| [machadolab](https://github.com/machadolab) |
 | [Google Visualizations Gauge](https://gist.github.com/machadolab/cf869c0ceb7ef8e086ff) | Draw nice gauges on the dashboard | [machadolab](https://github.com/machadolab) |
