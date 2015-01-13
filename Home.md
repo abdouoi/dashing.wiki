@@ -25,3 +25,4 @@ Here's [a list of awesome widgets](https://github.com/Shopify/dashing/wiki/Addit
 * [[How To: Send Mysql data to your widgets]]
 * [How To: Cycle through Multiple Dashboards](https://github.com/vrish88/sinatra_cyclist)
 * [How To: Prepare data for a graph widget](https://github.com/jessepinho/dashing-graph)
+* [[How To: Define a data model and store history data to database]]
