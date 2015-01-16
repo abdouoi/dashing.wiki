@@ -91,6 +91,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Hadoop_dfs_stats]( https://gist.github.com/dfaa3c84e36c9e5dad42) | Hadoop DFS stats Dashbord| [Juned Memon](https://github.com/junaid18183) |
 | [hadoop_job_tracker_stats]( https://gist.github.com/663025b174cc5d8bf486) | Hadoop job tracker stats Dashbord| [Juned Memon](https://github.com/junaid18183) |
 | [Havag Info](https://gist.github.com/Terminal21/6099738) | Displays departure times of trams and buses in Halle (Saale), Germany | [Terminal.21](http://www.terminal21.de) |
+| [Helpscout](https://gist.github.com/synoptase/1f4802bec625f65bc32f) | Displays the number of open tickets in a mailbox | [synoptase](https://github.com/synoptase) |
 | [Heroku Dynos](https://gist.github.com/robotmay/5999634) | Displays number of active Heroku dynos | [robotmay](https://github.com/robotmay) |
 | [Heroku Status](https://gist.github.com/bhankus/6828887) | Shows Heroku status | [bhankus](https://gist.github.com/bhankus) |
 | [Honeybadger Errors](https://gist.github.com/bhankus/6828496) | Displays top Honeybadger errors | [bhankus](https://gist.github.com/bhankus) |
