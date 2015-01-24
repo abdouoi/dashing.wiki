@@ -114,6 +114,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Load Averages](https://gist.github.com/gregology/5196609) | Load Averages for *nix servers | [Gregology](https://github.com/gregology) |
 | [Loggly](https://gist.github.com/benoj/5965001) | Graph log data from loggly | [Ben Flowers](https://github.com/benoj) |
 | [Mandrill Mail](https://gist.github.com/dgehrett/6828656) | Mail stats from Mandrill | [dgehrett](https://gist.github.com/dgehrett) |
+| [Mandrill Daily Sent Mail Count](https://gist.github.com/VanessaHenderson/58217fcddb82eee2f843) | Compares mail sent today  with mail sent yesterday | [VanessaH](https://github.com/VanessaHenderson) |
 | [Memegenerator](https://gist.github.com/wildekek/f38f6184c9f82fefb200) | Display meme generator images | [wildekek](https://github.com/wildekek) |
 | [MixPanel Event Total](https://gist.github.com/ilyakatz/6175747) | Display total number of events from MixPanel  | [Ilya Katz](https://github.com/ilyakatz) |
 | [MyWind](https://gist.github.com/simoneb/9041024) | Displays information about your Italian Wind mobile contract (SMS, voice minutes, data, ...) | [Simone Busoli] (https://github.com/simoneb) |
@@ -185,6 +186,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Trello](https://gist.github.com/mordonez/7091924) | Display Trello boards info | [mordonez](https://github.com/mordonez) |
 | [Tumblr](https://gist.github.com/cmourizard/b4388da77dbb8530631f) | Display quote from Tumblr blog | [Cédric Mourizard](https://github.com/cmourizard) |
 | [Twitch.TV](https://gist.github.com/magicguitarist/10929545) | Add Twitch Stream to Dashboard | [magicguitarist](https://github.com/magicguitarist)|
+| [Twitter Mentions](https://gist.github.com/VanessaHenderson/9aa0823efdfc085f675d) | Scrolls through Twitter Mentions | [VanessaH](https://github.com/VanessaHenderson) |
 | [Twitter Search](https://gist.github.com/jeroenbegyn/5419267) | Twitter Search with v1.1 API | [jeroenbegyn](https://github.com/jeroenbegyn) |
 | [Twitter Stock comments](https://gist.github.com/greedo/957ba26575b3f5e445dc) | Displays tweets from Twitter on your favorite stocks | [greedo](https://github.com/greedo) & [michaelqlarson](https://github.com/michaelqlarson) |
 | [Twitter User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/twitter_user.rb) | Twitter Followers/Following/Tweet Count | [ephigenia](https://github.com/Ephigenia) |
