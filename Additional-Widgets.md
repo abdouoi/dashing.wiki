@@ -35,7 +35,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [CircleCI](https://gist.github.com/petehamilton/5494978) | Circle CI Project Build Status | [Pete Hamilton](https://github.com/petehamilton) |
 | [CircleCI (List)](https://gist.github.com/petehamilton/5494590) | Circle CI Project Build Statuses | [Pete Hamilton](https://github.com/petehamilton) |
 | [CircleCI: Forecast](https://github.com/mtchavez/dashing-circleci) | Circle CI Project Status Forecast| [Chavez](https://github.com/mtchavez) |
-| [Classy](https://gist.github.com/bennacer860/853691aed8b9a4cbc535)| online and mobile fundraising platform|[bennacer860](https://github.com/bennacer860) |
+| [Classy](https://gist.github.com/bennacer860/853691aed8b9a4cbc535)| Online and mobile fundraising platform|[bennacer860](https://github.com/bennacer860) |
 | [Cloudability](https://gist.github.com/ColbyAley/6181160) | Cloudability monthly spend | [Colby Aley](https://github.com/ColbyAley) |
 | [Code Climate](https://gist.github.com/dgehrett/6829168) | Code Climate GPA | [dgehrett](https://gist.github.com/dgehrett) |
 | [Code Climate](https://github.com/Edools/dashing-codeclimate) | Code Climate widget | [Rafael Carvalho](https://github.com/carvalhorafael) |
