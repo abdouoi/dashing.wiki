@@ -95,6 +95,8 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Heroku Dynos](https://gist.github.com/robotmay/5999634) | Displays number of active Heroku dynos | [robotmay](https://github.com/robotmay) |
 | [Heroku Status](https://gist.github.com/bhankus/6828887) | Shows Heroku status | [bhankus](https://gist.github.com/bhankus) |
 | [Honeybadger Errors](https://gist.github.com/bhankus/6828496) | Displays top Honeybadger errors | [bhankus](https://gist.github.com/bhankus) |
+| [Hot Status](https://gist.github.com/yannrouillard/796fe74d4cbf0cf42f47) | Changes the widget's colour depending on the status text displayed (Ok, Warning...) | [Yann Rouillard](https://gist.github.com/yannrouillard/) |
+| [Hot Progress Bars](https://gist.github.com/yannrouillard/48cb4238f2be032c7a98) | Variant of [Progress Bars](https://gist.github.com/mdirienzo/6716905) which changes progress bars and widget's colour depending on the value of each progress bar | [Yann Rouillard](https://gist.github.com/yannrouillard/) |
 | [Hotness](https://gist.github.com/rowanu/6246149) | Changes the widget's colour depending on the value displayed | [DashboardDude](http://dashboarddude.com/) |
 | [Hotfloat](https://github.com/Dufgui/hotfloat) | Changes the widget's colour depending on the float value displayed and see evolution from last value | [Guillaume Dufour](https://github.com/Dufgui) |
 | [In/Out Board](https://gist.github.com/jpreardon/d84a933bfa6e861bcfe8) | A very, very simple in/out board widget | [JP Reardon](http://jpreardon.com/) |
