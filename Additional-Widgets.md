@@ -35,6 +35,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [CircleCI](https://gist.github.com/petehamilton/5494978) | Circle CI Project Build Status | [Pete Hamilton](https://github.com/petehamilton) |
 | [CircleCI (List)](https://gist.github.com/petehamilton/5494590) | Circle CI Project Build Statuses | [Pete Hamilton](https://github.com/petehamilton) |
 | [CircleCI: Forecast](https://github.com/mtchavez/dashing-circleci) | Circle CI Project Status Forecast| [Chavez](https://github.com/mtchavez) |
+| [Classy](https://gist.github.com/bennacer860/853691aed8b9a4cbc535)| online and mobile fundraising platform|[bennacer860](https://github.com/bennacer860) |
 | [Cloudability](https://gist.github.com/ColbyAley/6181160) | Cloudability monthly spend | [Colby Aley](https://github.com/ColbyAley) |
 | [Code Climate](https://gist.github.com/dgehrett/6829168) | Code Climate GPA | [dgehrett](https://gist.github.com/dgehrett) |
 | [Code Climate](https://github.com/Edools/dashing-codeclimate) | Code Climate widget | [Rafael Carvalho](https://github.com/carvalhorafael) |
@@ -222,7 +223,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Flying Widgets](https://gist.github.com/jwalton/6670630) | Cycle through dashboards with stylish CSS3 transitions | [Benbria](https://github.com/benbria) |
 | [sinatra-cyclist](https://github.com/vrish88/sinatra_cyclist) | Cycle through multiple dashboards | [vrish88](https://github.com/vrish88/) |
 | [Switcher](https://github.com/QubitProducts/dashing-contrib/wiki/Widget:-Switcher) | Switch/cycle widgets and dashboards in periodic manner. Part of the [dashing-contrib](https://github.com/QubitProducts/dashing-contrib/) package | [juhamust](https://github.com/juhamust) @ [SC5](https://github.com/SC5) |
-
 ## How to contribute
 
 The easiest way to share a widget is to [create a gist](https://gist.github.com/) with the required files. Be sure to include a README with some instructions on how to use it. Bonus points for including pictures or a link to a live demo.
