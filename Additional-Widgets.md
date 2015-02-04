@@ -78,6 +78,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Gitlab issues and bugs](https://gist.github.com/joren/6318392) | Gitlab issues and bugs widget per project. | [joren](http://github.com/joren) |
 | [Gitlab repo + issue open](https://gist.github.com/Fiyorden/6020838) | Gitlab acces via API show a list of project and issues opened | [Fiyorden](https://github.com/Fiyorden) |
 | [Google Calendar] (https://gist.github.com/tfohlmeister/5781087) | Google Calendar events widget with custom calendar colors | [tfohlmeister](https://github.com/tfohlmeister) |
+| [Google Calendar] (https://gist.github.com/jmb/33ae3a33d6e8dbffd102) | Google Calendar events widget which uses API v3 to allow access to private calendars | [jmb](https://github.com/jmb) |
 | [Google Calendar Attendees] (https://gist.github.com/blackjid/2f0b6010d6ffab479d61) | Google Calendar event attendees widget | [blackjid](https://github.com/blackjid) @ [platanus](https://github.com/platanus) |
 | [Google Maps](https://github.com/andmcgregor/dashing-map) | Google Map widget with custom colors | [andmcgregor](https://github.com/andmcgregor) |
 | [Google Places by location](https://gist.github.com/juan-grases/e9c340f4642ac60d39d6) | Food establishments by location using Google Places API | [juan-grases](https://github.com/juan-grases) |
