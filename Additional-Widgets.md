@@ -106,6 +106,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Instagram User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/instagram_user.rb) | Instagram User’s info: followers, following, photos| [ephigenia](https://github.com/Ephigenia) |
 | [Jenkins Build](https://gist.github.com/mavimo/6334816) | Displays Jenkins build progress | [steintore](https://github.com/steintore), [mavimo](https://github.com/mavimo)|
 | [Jenkins Build History](https://gist.github.com/kalenwatermeyer/5355142ba2b09e4320da) | Displays Jenkins build status history for a number of jobs | [kalenwatermeyer](https://gist.github.com/kalenwatermeyer) |
+| [Jenkins Build Status](https://gist.github.com/joepadmiraal/33e0c2a7a7b00cc2e0aa) | Displays Jenkins overall build status | [joepadmiraal](https://gist.github.com/joepadmiraal) |
 | [Jenkins Last Commit](https://gist.github.com/kalenwatermeyer/9307200) | Displays information about last SCM commit for a Jenkins job | [kalenwatermeyer](https://gist.github.com/kalenwatermeyer) |
 | [KACE K1000 Ticket Counter](https://gist.github.com/pwyliu/9633826) | Shows open ticket count for the KACE K1000 service desk | [Paul Liu](https://github.com/pwyliu) |
 | [Klout Score](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/klout_score.rb) | Klout Score | [ephigenia](https://github.com/Ephigenia) |
