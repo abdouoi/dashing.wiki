@@ -48,6 +48,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Daily Dilbert](https://gist.github.com/7025094) | Daily Dilbert strip retrieved from http://www.dilbert.com/fast | [Brunas](https://github.com/Brunas) |
 | [Desk.com Case Count](https://gist.github.com/runar/8927307) | Get the number of cases in your Desk.com account, using their [API](http://dev.desk.com) | [Runar](https://github.com/runar) |
 | [Disqus](http://blog.seanja.com/2012/11/dashing-widget-for-disqus-comment-count/) | Display Comment Count from Disqus | [SeanJA](https://github.com/seanja) |
+| [Docker Hub](https://gist.github.com/virtualswede/47b71cb4920fb6df1a45) | Metrics such as stars and pulls from the Docker Hub | [virtualswede](https://github.com/virtualswede) |
 | [Dynamic Map](https://gist.github.com/SaMnCo/40619c7df84c873621e2) | Dynamically plots a Google Heatmap | [SaMnCo](https://github.com/SaMnCo) |
 | [EC2 CloudWatch](https://gist.github.com/jwalton/6614087) | CloudWatch stats in Dashing | [Benbria](https://github.com/benbria) |
 | [Errbit](https://github.com/kevintuhumury/dashing-errbit) | Displays the unresolved errors from the projects you've specified on your Errbit server | [kevintuhumury](https://github.com/kevintuhumury) |
