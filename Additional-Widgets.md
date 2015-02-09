@@ -26,6 +26,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Big Image](https://gist.github.com/jwalton/7916168) | Scale an image to fit in the widget | [Benbria](https://github.com/benbria) |
 | [Bitbucket Commit Counter](https://github.com/SocialbitGmbH/DashingBitBucketCommitCountWidget) | Bitbucket commit counter | [SocialbitGmbH](https://github.com/SocialbitGmbH) |
 | [Bitbucket Commit Counter (per year)](https://github.com/SocialbitGmbH/DashingBitBucketCommitYearCountWidget) | Bitbucket commit counter (per year) | [SocialbitGmbH](https://github.com/SocialbitGmbH) |
+| [Bitbucket Repository Counter](https://github.com/SocialbitGmbH/DashingBitBucketRepositoryCountWidget) | Bitbucket Repository Counter| [SocialbitGmbH](https://github.com/SocialbitGmbH) |
 | [Bitbucket User Followers](https://gist.github.com/jeroenbegyn/5385092) | Users followers from Bitbucket | [jeroenbegyn](https://github.com/jeroenbegyn) |
 | [Broadsoft Queue Count](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e) | Call center Queue calls waiting | [Alsoongit](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e)
 | [Camera Widget](https://github.com/jchampy/camera-widget) | Displays and updates static jpeg images from IP security cameras | [Jake Champlin](https://github.com/jchampy) |
