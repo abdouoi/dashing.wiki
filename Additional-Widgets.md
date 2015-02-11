@@ -99,6 +99,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Helpscout](https://gist.github.com/synoptase/1f4802bec625f65bc32f) | Displays the number of open tickets in a mailbox | [synoptase](https://github.com/synoptase) |
 | [Heroku Dynos](https://gist.github.com/robotmay/5999634) | Displays number of active Heroku dynos | [robotmay](https://github.com/robotmay) |
 | [Heroku Status](https://gist.github.com/bhankus/6828887) | Shows Heroku status | [bhankus](https://gist.github.com/bhankus) |
+| [Hipchat User Presence](https://gist.github.com/machadolab/4f67d88ec6e31dbc11ec) | Show hipchat user presence state | [machadolab](https://gist.github.com/machadolab) |
 | [Honeybadger Errors](https://gist.github.com/bhankus/6828496) | Displays top Honeybadger errors | [bhankus](https://gist.github.com/bhankus) |
 | [Hot Status](https://gist.github.com/yannrouillard/796fe74d4cbf0cf42f47) | Changes the widget's colour depending on the status text displayed (Ok, Warning...) | [Yann Rouillard](https://gist.github.com/yannrouillard/) |
 | [Hot Progress Bars](https://gist.github.com/yannrouillard/48cb4238f2be032c7a98) | Variant of [Progress Bars](https://gist.github.com/mdirienzo/6716905) which changes progress bars and widget's colour depending on the value of each progress bar | [Yann Rouillard](https://gist.github.com/yannrouillard/) |
