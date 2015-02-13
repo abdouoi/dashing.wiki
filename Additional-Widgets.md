@@ -111,7 +111,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Jenkins Build](https://gist.github.com/mavimo/6334816) | Displays Jenkins build progress | [steintore](https://github.com/steintore), [mavimo](https://github.com/mavimo)|
 | [Jenkins Build History](https://gist.github.com/kalenwatermeyer/5355142ba2b09e4320da) | Displays Jenkins build status history for a number of jobs | [kalenwatermeyer](https://gist.github.com/kalenwatermeyer) |
 | [Jenkins Build Status](https://gist.github.com/joepadmiraal/33e0c2a7a7b00cc2e0aa) | Displays Jenkins overall build status | [joepadmiraal](https://gist.github.com/joepadmiraal) |
-| [Jenkins Last Commit](https://gist.github.com/kalenwatermeyer/9307200) | Displays information about last SCM commit for a Jenkins job | [kalenwatermeyer](https://gist.github.com/kalenwatermeyer) |
+| [Jenkins Last Commit](https://gist.github.com/kalenwatermeyer/9307200) | Displays information about last SCM commit for a Jenkins job | [kalenwatermeyer](https://gist.github.com/kalenwatermeyer) | [JQPlot Meter for Dashing](https://gist.github.com/ilikenwf/c54cd6709a769dd53b66) | Allows use of the JQPlot meter widget. More JQPlot widgets coming soon. | [ilikenwf](https://github.com/ilikenwf)
 | [KACE K1000 Ticket Counter](https://gist.github.com/pwyliu/9633826) | Shows open ticket count for the KACE K1000 service desk | [Paul Liu](https://github.com/pwyliu) |
 | [Klout Score](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/klout_score.rb) | Klout Score | [ephigenia](https://github.com/Ephigenia) |
 | [KVB next trains](https://gist.github.com/bascht/6081707) | Show the next KVB Trains from a station next to you | [bascht](https://github.com/bascht) |
