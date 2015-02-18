@@ -188,6 +188,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [StatusPage.io](https://github.com/warrenguy/dashing-statuspageio) | Display status of a service using the StatusPage.io status page service. e.g. Linode, New Relic, Travis CI, and many others. | [Warren Guy](https://warrenguy.me) |
 | [StockTwits comments](https://gist.github.com/greedo/de40f22025532862fbe7) | Displays recent comments on your favorite stocks from [StockTwits](http://stocktwits.com/) | [greedo](https://github.com/greedo) & [michaelqlarson](https://github.com/michaelqlarson) |
 | [Subway Info] (https://gist.github.com/parthibanloganathan/5873710) | Subway information like train arrival time, station, etc. for New York and other cities. | [parthibanloganathan] (https://github.com/parthibanloganathan)
+| [Table] (https://gist.github.com/nick123pig/9c7cb3030f63ad10e517) | HTML table widget | [Nick Stocchero] (https://github.com/nick123pig)
 | [TeamCity](https://github.com/DefactoSoftware/dashing-widgets/tree/master/teamcity) | Display TeamCity CI build status | [Jurre Stender](https://github.com/jurre) |
 | [TeamCity Grouped](https://gist.github.com/makepanic/a87e96dfd21583b96eb3) | TeamCity CI build status with grouped output | [makepanic](https://gist.github.com/makepanic) |
 | [Testing Status](https://gist.github.com/teknologika/12c1b60acad61360ef54) | Generic test status doughnut chart | [Bruce McLeod](https://github.com/teknologika) |
