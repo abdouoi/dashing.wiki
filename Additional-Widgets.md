@@ -84,6 +84,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Google Calendar] (https://gist.github.com/jmb/33ae3a33d6e8dbffd102) | Google Calendar events widget which uses API v3 to allow access to private calendars | [jmb](https://github.com/jmb) |
 | [Google Calendar Attendees] (https://gist.github.com/blackjid/2f0b6010d6ffab479d61) | Google Calendar event attendees widget | [blackjid](https://github.com/blackjid) @ [platanus](https://github.com/platanus) |
 | [Google Maps](https://github.com/andmcgregor/dashing-map) | Google Map widget with custom colors | [andmcgregor](https://github.com/andmcgregor) |
+| [Google Traffic Map](https://github.com/wolfspyre/dashing-trafficmap) | Google Map widget to display traffic for a given lat/long | [wolfspyre](https://github.com/wolfspyre) |
 | [Google Places by location](https://gist.github.com/juan-grases/e9c340f4642ac60d39d6) | Food establishments by location using Google Places API | [juan-grases](https://github.com/juan-grases) |
 | [Google Play Market](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/google_play.rb) | Google Play Market application score and voter count| [ephigenia](https://github.com/Ephigenia) |
 | [Google Play Advanced](https://gist.github.com/tfohlmeister/5781087) | Google Play market statistics with advanced list support| [tfohlmeister](https://github.com/tfohlmeister) |
