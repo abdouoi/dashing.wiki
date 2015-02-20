@@ -32,6 +32,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Camera Widget](https://github.com/jchampy/camera-widget) | Displays and updates static jpeg images from IP security cameras | [Jake Champlin](https://github.com/jchampy) |
 | [Canada Map](https://gist.github.com/jrunge/e69c573adbd571696458) | Displays geo points in Canada |  [Josh Runge](https://github.com/jrunge) |
 | [Capital Bikeshare](https://gist.github.com/dbryant4/7794245) | Get bikes and docks available for Capital Bikeshare (Cabi) | [Derrick Bryant](https://github.com/dbryant4) |
+| [Catchpoint® Systems](https://gist.github.com/jbfarez/f94cc23a6e8c7f1f1328) | Display the response time and availability of your Website based on [Catchpoint monitoring tool](http://www.catchpoint.com/) | [Jean Baptiste Farez](https://github.com/jbfarez) |
 | [Chuck Norris Facts](https://gist.github.com/windowfinn/f8c35551138babcc3e9e) | Internet Chuck Norris Database Fact Generator Job | [WindowFinn](https://gist.github.com/windowfinn) |
 | [CircleCI](https://gist.github.com/petehamilton/5494978) | Circle CI Project Build Status | [Pete Hamilton](https://github.com/petehamilton) |
 | [CircleCI (List)](https://gist.github.com/petehamilton/5494590) | Circle CI Project Build Statuses | [Pete Hamilton](https://github.com/petehamilton) |
