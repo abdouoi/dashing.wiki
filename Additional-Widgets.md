@@ -210,6 +210,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Uptime Robot](https://gist.github.com/ChrisCrewdson/0b13460565762293cab7) | Shows a list of Uptime Robot monitors |  [Chris Crewdson](https://github.com/chriscrewdson) |
 | [US Map](https://gist.github.com/jrunge/acd98d3d550911bdc4b5) | Displays geo points in the US |  [Josh Runge](https://github.com/jrunge) |
 | [V1Dashing - VersionOne Enabled Widgets](https://github.com/mtbadgley/v1dashing) | VersionOne Enabled widgets for burndown, cumulative flow, velocity, cycle time, defects, progress, etc. | [Matt Badgley](https://github/mtbadgley) |
+| [Vectra Networks](https://gist.github.com/mikemackintosh/8edc444764089391c001) | Show a table of most recent detections | [Mike Mackintosh](https://github.com/mikemackintosh) |
 | [Vimeo User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/vimeo_userinfo.rb) | Vimeo User contacts, albums, likes etc.| [ephigenia](https://github.com/Ephigenia) |
 | [Vimeo User Videos](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/vimeo_uservideos.rb) | List Vimeo user’s videos by likes, comments or sum| [ephigenia](https://github.com/Ephigenia) |
 | [Visitor Count](https://gist.github.com/mtowers/5986576) | Google Analytics visitor count (OAuth2) | [Matt Towers](https://github.com/mtowers)
