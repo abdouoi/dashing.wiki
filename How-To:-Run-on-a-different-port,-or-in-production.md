@@ -10,6 +10,10 @@ Example:
 ```
   dashing start -d
 ```
+Stop dashing running in the background:
+```
+  dashing stop
+```
 
 ## Service scripts
 
