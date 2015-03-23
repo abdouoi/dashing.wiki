@@ -176,6 +176,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Server Density](https://gist.github.com/johnwards/5697369) | Display current server density alerts | [johnwards](https://github.com/johnwards) |
 | [Server Status](https://gist.github.com/willjohnson/6313986) | Display status of servers | [Will Johnson](https://github.com/willjohnson) |
 | [Server Status Squares](https://gist.github.com/welsh/9588819) | Display status of servers using squares | [Welsh](https://github.com/welsh) |
+| [ServiceNow Meter](https://gist.github.com/nemski/4f3a62c052e7952c222d) | Display number of results from a ServiceNow query | [nemski](https://github.com/nemski) |
 | [Sidekiq](https://gist.github.com/pallan/57f778cace40fd56fb4d) | Display stats for a Sidekiq Background system | [pallan](http://github.com/pallan)
 | [SirPortly tickets](https://gist.github.com/joren/6318472) | Show open tickets for a SirPortly department | [joren](http://github.com/joren)
 | [Slideshare User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/slideshare_user.rb) | Slideshare User Info (Followers, Number of Slides)| [ephigenia](https://github.com/Ephigenia) |
