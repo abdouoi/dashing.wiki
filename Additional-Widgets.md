@@ -209,6 +209,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Twitter Search](https://gist.github.com/jeroenbegyn/5419267) | Twitter Search with v1.1 API | [jeroenbegyn](https://github.com/jeroenbegyn) |
 | [Twitter Stock comments](https://gist.github.com/greedo/957ba26575b3f5e445dc) | Displays tweets from Twitter on your favorite stocks | [greedo](https://github.com/greedo) & [michaelqlarson](https://github.com/michaelqlarson) |
 | [Twitter User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/twitter_user.rb) | Twitter Followers/Following/Tweet Count | [ephigenia](https://github.com/Ephigenia) |
+| [UniFi Video](https://gist.github.com/tracstarr/a5648c0d36162c0d1a84) | Takes snapshots from your unifi video camera via NVR | [tracstarr](https://github.com/tracstarr) |
 | [Uptime Robot](https://gist.github.com/ChrisCrewdson/0b13460565762293cab7) | Shows a list of Uptime Robot monitors |  [Chris Crewdson](https://github.com/chriscrewdson) |
 | [US Map](https://gist.github.com/jrunge/acd98d3d550911bdc4b5) | Displays geo points in the US |  [Josh Runge](https://github.com/jrunge) |
 | [V1Dashing - VersionOne Enabled Widgets](https://github.com/mtbadgley/v1dashing) | VersionOne Enabled widgets for burndown, cumulative flow, velocity, cycle time, defects, progress, etc. | [Matt Badgley](https://github/mtbadgley) |
