@@ -60,6 +60,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [FB Posts and Page Info](https://github.com/ssalinas/facebook_posts) | Facebook page information and a carosel of tagged posts | [ssalinas](https://github.com/ssalinas) |
 | [Fikket participants](https://gist.github.com/joren/5525808) | Amount of participants for a Fikket event | [joren](https://github.com/joren) |
 | [Fitbit](https://github.com/kevintuhumury/dashing-fitbit) | Displays your steps, calories, distance, battery level and more from Fitbit.com | [kevintuhumury](https://github.com/kevintuhumury) |
+| [Font Awesome Icon](https://gist.github.com/tolleiv/da8fcf69316b1d16fcf6) | Font Awesome Icons | [tolleiv](https://github.com/tolleiv) |
 | [Forecast.io Weather](https://gist.github.com/mjamieson/5274790) | Displays weather from forecast.io | [mjamieson](https://github.com/mjamieson) |
 | [Forecast.io w/ Climacons](https://gist.github.com/ysim/6768311) | Displays extensive weather information from forecast.io with Climacons | [ysim](https://github.com/ysim) |
 | [Forecast.io w/ Skycons](https://gist.github.com/toddq/5422352) | Displays weather from forecast.io with Skycons | [toddq](https://github.com/toddq) |
@@ -154,6 +155,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Pivotal Tracker](https://gist.github.com/dirkkelly/5690677) | Pivotal Tracker Story Statuses | [dirkkelly](https://github.com/dirkkelly) |
 | [Pivotal Tracker Burndown](https://gist.github.com/6194375) | Pivotal Tracker current iteration's burndown | [gaelrottier](https://github.com/gaelrottier) |
 | [Pivotal Tracker Iteration](https://gist.github.com/marcus/6015881) | Pivotal Tracker Iteration Stats | [marcus](https://github.com/marcus) |
+| [Puppet Dashboard](https://gist.github.com/tolleiv/c695b22a12259f0809f8) | Puppet Dashboard port | [tolleiv](https://github.com/tolleiv) |
 | [PuppetDB Stats](https://gist.github.com/bitflingr/a49981b299dff184c04a) | PuppetDB Stats | [bitflingr](https://github.com/bitflingr) |
 | [PuppetDB Stats HTTPS](https://gist.github.com/pszypowicz/bc07528ed7ae79bf49aa) | PuppetDB Stats (HTTPS) | [pszypowicz](https://github.com/pszypowicz) |
 | [RandomAww](https://gist.github.com/chelsea/5641535) | Display a random cute picture | [chelsea](https://github.com/chelsea) |
