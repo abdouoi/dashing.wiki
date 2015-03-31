@@ -48,7 +48,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Constant Contact](https://gist.github.com/virtualswede/067d8c80168258013c67) | Show the number of subscribers for your distribution lists | [virtualswede](https://github.com/virtualswede) |
 | [Countdown](https://gist.github.com/ruleb/5353056) | Countdown widget | [Ruleb](https://github.com/ruleb) |
 | [Countdown. REVISED EDITION!!!!](https://gist.github.com/ioangogo/7b9208d0ef41c90ec322/) | A revised version of ruleb's countdown widget, that for some reason removed the widget when there was 1 hour left. | [ioangogo](https://github.com/ioangogo). Forked from [Ruleb](https://github.com/ruleb) |
-| [Daily Dilbert](https://gist.github.com/7025094) | Daily Dilbert strip retrieved from http://www.dilbert.com/fast | [Brunas](https://github.com/Brunas) |
+| [Daily Dilbert](https://gist.github.com/7025094) | Daily Dilbert strip retrieved from http://www.dilbert.com | [Brunas](https://github.com/Brunas) |
 | [Desk.com Case Count](https://gist.github.com/runar/8927307) | Get the number of cases in your Desk.com account, using their [API](http://dev.desk.com) | [Runar](https://github.com/runar) |
 | [Disqus](http://blog.seanja.com/2012/11/dashing-widget-for-disqus-comment-count/) | Display Comment Count from Disqus | [SeanJA](https://github.com/seanja) |
 | [Docker Hub](https://gist.github.com/virtualswede/47b71cb4920fb6df1a45) | Metrics such as stars and pulls from the Docker Hub | [virtualswede](https://github.com/virtualswede) |
@@ -68,6 +68,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Foursquare Widget] (https://gist.github.com/parthibanloganathan/6186456) | Checkins with images for a Foursquare venue | [parthibanloganathan](https://github.com/parthibanloganathan) |
 | [Foursquare chekins widget] (https://gist.github.com/visibilityspots/cb1a95fdb16ef662842a) | Simple display of total # checked in people at a venue | [visibilityspots](https://github.com/visibilityspots) |
 | [Foursquare Venue Checkins](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/foursquare_venue.rb) | Checkins on a foursquare venue | [ephigenia](https://github.com/Ephigenia) |
+| [Freeday Countdown](https://gist.github.com/Brunas/3f4a08fe875f9bcb883f) | Countdown till next freeday, e.g. weekend or bank holiday | [Brunas](https://github.com/Brunas) |
 | [Freshdesk Dash](https://gist.github.com/kazekent/8684313)| Display a short list of Freshdesk users with the most tickets assigned. | [Kent Dahl](https://github.com/kazekent) |
 | [FridayBeer](https://gist.github.com/mr-deamon/10736460) | Show your need for a friday-afternoon beer | [mr-deamon](https://github.com/mr-deamon)
 | [FullPie chart](https://gist.github.com/mattia72/8168893) | Show awesome pie charts with ease | [mattia72](https://github.com/mattia72) |
