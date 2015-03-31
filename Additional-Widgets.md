@@ -204,6 +204,8 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [TeamCity Grouped](https://gist.github.com/makepanic/a87e96dfd21583b96eb3) | TeamCity CI build status with grouped output | [makepanic](https://gist.github.com/makepanic) |
 | [Testing Status](https://gist.github.com/teknologika/12c1b60acad61360ef54) | Generic test status doughnut chart | [Bruce McLeod](https://github.com/teknologika) |
 | [TFL London Underground Status](https://gist.github.com/khash/8846431) | London Underground Tube Status | [Khash Sajadi](https://github.com/khash) |
+| [TFS Build](https://gist.github.com/Brunas/d5b9352b839b6249e372) | TFS Build monitor | [Brunas](https://github.com/Brunas) |
+| [TFS Build Queue](https://gist.github.com/Brunas/b39380801f38f15254f8) | TFS Build monitor | [Brunas](https://github.com/Brunas) |
 | [Thruk nagios status](https://gist.github.com/exzz/11033725) | Nagios status with thruk front end | [Nicolas Leclercq](https://github.com/exzz) |
 | [Time Since Last](https://gist.github.com/hannesfostie/5420959) | Tracks time past since the last occurrence of an event | [hannesfostie](https://github.com/hannesfostie) |
 | [Traffic from TomTom](https://gist.github.com/sighmin/5628306) | Ranks drivings times of routes using dynamic traffic data | [sighmin](https://github.com/sighmin) |
