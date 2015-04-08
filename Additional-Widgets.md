@@ -97,6 +97,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Google Visualizations Gauge](https://gist.github.com/machadolab/cf869c0ceb7ef8e086ff) | Draw nice gauges on the dashboard | [machadolab](https://github.com/machadolab) |
 | [Google Visualizations Pie Chart](https://gist.github.com/machadolab/b6929c1b913a9f62b12a) | Draw nice pie charts on the dashboard | [machadolab](https://github.com/machadolab) |
 | [Graphite Metrics Widget](https://github.com/edasque/graphite-text-widget) | Displays Graphite metric via text, changerate & sparkline widget | [edasque](https://github.com/edasque) |
+| [Graphite Gauge Widget](https://github.com/kassi/dashing-graphite-gauge-widget) | Displays Graphite gauge values with sparkline | [Karsten Silkenbäumer](https://github.com/kassi) |
 | [Graphite Graphs](https://gist.github.com/joerayme/5934555) | Displays Graphite graph images and auto-resizes and refreshes them | [joerayme](https://github.com/joerayme) |
 | [Graphite](https://gist.github.com/Ulrhol/5088efcc94de2fecad5e) | Another job to pull stats from Graphite and present in dashboard widgets | [Ulrhol](https://github.com/Ulrhol) |
 | [Hadoop_dfs_stats]( https://gist.github.com/dfaa3c84e36c9e5dad42) | Hadoop DFS stats Dashbord| [Juned Memon](https://github.com/junaid18183) |
