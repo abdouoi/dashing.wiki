@@ -120,7 +120,8 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Jenkins Build History](https://gist.github.com/kalenwatermeyer/5355142ba2b09e4320da) | Displays Jenkins build status history for a number of jobs | [kalenwatermeyer](https://gist.github.com/kalenwatermeyer) |
 | [Jenkins Build Status](https://gist.github.com/joepadmiraal/33e0c2a7a7b00cc2e0aa) | Displays Jenkins overall build status | [joepadmiraal](https://gist.github.com/joepadmiraal) |
 | [Jenkins Build Status Traffic Light](https://github.com/servebox/jenkins_traffic_light_dashing_widget) | Displays Jenkins built status as a traffic light.  | [ServeBox](https://github.com/servebox) |
-| [Jenkins Last Commit](https://gist.github.com/kalenwatermeyer/9307200) | Displays information about last SCM commit for a Jenkins job | [kalenwatermeyer](https://gist.github.com/kalenwatermeyer)  |
+| [Jenkins Last Commit](https://gist.github.com/kalenwatermeyer/9307200) | Displays information about last SCM commit for a Jenkins job | [kalenwatermeyer](https://gist.github.com/kalenwatermeyer) |
+| [Jenkins Test coverage](https://gist.github.com/akalyaev/6391422) | Displays information about test coverage of your Jenkins build | [Anton Kalyaev](https://github.com/akalyaev) |
 | [JQPlot Meter for Dashing](https://gist.github.com/ilikenwf/c54cd6709a769dd53b66) | Allows use of the JQPlot meter widget. More JQPlot widgets coming soon. | [ilikenwf](https://github.com/ilikenwf) |
 | [KACE K1000 Ticket Counter](https://gist.github.com/pwyliu/9633826) | Shows open ticket count for the KACE K1000 service desk | [Paul Liu](https://github.com/pwyliu) |
 | [Klout Score](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/klout_score.rb) | Klout Score | [ephigenia](https://github.com/Ephigenia) |
@@ -136,6 +137,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Mandrill Daily Sent Mail Count](https://gist.github.com/VanessaHenderson/58217fcddb82eee2f843) | Compares mail sent today  with mail sent yesterday | [VanessaH](https://github.com/VanessaHenderson) |
 | [Memegenerator](https://gist.github.com/wildekek/f38f6184c9f82fefb200) | Display meme generator images | [wildekek](https://github.com/wildekek) |
 | [MixPanel Event Total](https://gist.github.com/ilyakatz/6175747) | Display total number of events from MixPanel  | [Ilya Katz](https://github.com/ilyakatz) |
+| [Music Player](https://gist.github.com/akalyaev/6397587) | Dashing widget to play music. Awesome, right?! | [Anton Kalyaev](https://github.com/akalyaev) |
 | [MyWind](https://gist.github.com/simoneb/9041024) | Displays information about your Italian Wind mobile contract (SMS, voice minutes, data, ...) | [Simone Busoli] (https://github.com/simoneb) |
 | [Nagios](https://github.com/aelse/dashing-nagios) | Nagios warning and error counts | [Alexander Else] (https://github.com/aelse) |
 | [Nagios XI](https://github.com/jsinghsamuel/Dashing-Nagiosxi) | Display Overall and Detailed Host/Service Status | [Jayasingh Samuel] (https://github.com/jsinghsamuel/) |
@@ -238,6 +240,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Yahoo Stock Quote](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/yahoo_stockquote.rb) | Yahoo Stock Quote | [ephigenia](https://github.com/Ephigenia) |
 | [Yahoo Weather](https://github.com/danillotuhumury/klimato-dashing-widget) | Displays weather information using Climacons. | [danillotuhumury](https://github.com/danillotuhumury) |
 | [Youtube Video Stats](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/youtube_video.rb) | Youtube Video Stats | [ephigenia](https://github.com/Ephigenia) |
+| [Youtube Player](https://gist.github.com/akalyaev/e0f95d603a2f83a0c73e) | Dashing widget to play video from Youtube | [Anton Kalyaev](https://github.com/akalyaev) |
 | [Zabbix Trigger](https://gist.github.com/chojayr/7401426) | Show number of zabbix triggers | [chojayr](https://github.com/chojayr) |
 | [Zendesk View Counts](https://gist.github.com/Skeyelab/9bc044bc7f68aa365157) | Show counts from any number of Zendesk views | [Eric Dahl](https://github.com/Skeyelab) |
 
