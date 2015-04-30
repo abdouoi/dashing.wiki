@@ -153,6 +153,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [OC Transpo](https://gist.github.com/jwalton/6654439) | Display arrival times for OC Transpo Buses | [Benbria](https://github.com/benbria) |
 | [PagerDuty](https://github.com/thegreenrobot/pagerduty_dashing) | Show PagerDuty incidents and on-call information | [thegreenrobot](https://github.com/thegreenrobot) |
 | [PageViews](https://gist.github.com/SeanJA/4992004) | Display the Pageviews From GA | [SeanJA](https://github.com/seanja) |
+| [Paris Velib](https://gist.github.com/jbfarez/8fd422d5e4e3d6614c72) | Retrieve the Bikes/Stands availability of Paris Velib service | [Jean Baptiste Farez](https://github.com/jbfarez) |
 | [Pianobar](https://gist.github.com/kylejohnson/8789893) | Display song information from Pianobar, a Pandora client | [Kyle Johnson](https://github.com/kylejohnson) |
 | [Pie chart](https://gist.github.com/stevenleeg/6273841) | Show awesome pie charts with ease | [stevenleeg](https://github.com/stevenleeg) |
 | [Pingdom](https://gist.github.com/james/5670035) | Displays a list of Pingdom statuses | [james](https://github.com/james) |
