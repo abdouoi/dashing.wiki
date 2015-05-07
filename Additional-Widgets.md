@@ -219,6 +219,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Travis CI](https://github.com/zendesk/dashing_travisci) | Display Travis CI build status | [Zendesk](https://github.com/zendesk) |
 | [Trello](https://gist.github.com/mordonez/7091924) | Display Trello boards info | [mordonez](https://github.com/mordonez) |
 | [Tumblr](https://gist.github.com/cmourizard/b4388da77dbb8530631f) | Display quote from Tumblr blog | [Cédric Mourizard](https://github.com/cmourizard) |
+| [Twelve Hour Clock](https://gist.github.com/jpo/6e2f80b4812c5b9474f3) | Displays the current time as a 12-hour clock. | [jpo](https://github.com/jpo)|
 | [Twitch.TV](https://gist.github.com/magicguitarist/10929545) | Add Twitch Stream to Dashboard | [magicguitarist](https://github.com/magicguitarist)|
 | [Twitter Mentions](https://gist.github.com/VanessaHenderson/9aa0823efdfc085f675d) | Scrolls through Twitter Mentions | [VanessaH](https://github.com/VanessaHenderson) |
 | [Twitter Search](https://gist.github.com/jeroenbegyn/5419267) | Twitter Search with v1.1 API | [jeroenbegyn](https://github.com/jeroenbegyn) |
