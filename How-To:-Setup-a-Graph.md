@@ -21,7 +21,7 @@ SCHEDULER.every "10s", first_in: 0 do |job|
 end
 ```
 
-The Graph Widget only requires a `points` key and value to work. The points value should an Array of Hash objects. The Hash should have an `x` and `y` key. **Optionally** you can pass `displayedValue` like below to set the displayed value manually:
+The Graph Widget only requires a `points` key and value to work. The points value should be an Array of Hash objects. The Hash should have an `x` and `y` key. **Optionally** you can pass `displayedValue` like below to set the displayed value manually:
 
 ``` ruby
 # jobs/market.rb
