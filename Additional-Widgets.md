@@ -115,6 +115,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Hotness](https://gist.github.com/rowanu/6246149) | Changes the widget's colour depending on the value displayed | [DashboardDude](http://dashboarddude.com/) |
 | [Hotfloat](https://github.com/Dufgui/hotfloat) | Changes the widget's colour depending on the float value displayed and see evolution from last value | [Guillaume Dufour](https://github.com/Dufgui) |
 | [Icinga Status Summary](https://gist.github.com/MWilkinson/a99df410ed9060724b24) | A widget to display the summary of Hosts/Services | [Mark Wilkinson](https://github.com/MWilkinson) |
+| [IFrame widget](https://gist.github.com/hussfelt/a6fe71ebd7cce327df29) | A widget to display an iframe on the dashboard | [Henrik Hussfelt](https://github.com/hussfelt) |
 | [In/Out Board](https://gist.github.com/jpreardon/d84a933bfa6e861bcfe8) | A very, very simple in/out board widget | [JP Reardon](http://jpreardon.com/) |
 | [Instagram by Location](https://gist.github.com/mjamieson/5278790) | Displays Instagram Photos based on location | [mjamieson](https://github.com/mjamieson) |
 | [Instagram User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/instagram_user.rb) | Instagram User’s info: followers, following, photos| [ephigenia](https://github.com/Ephigenia) |
