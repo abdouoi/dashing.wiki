@@ -88,6 +88,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Gitlab repo + issue open](https://gist.github.com/Fiyorden/6020838) | Gitlab acces via API show a list of project and issues opened | [Fiyorden](https://github.com/Fiyorden) |
 | [Google Calendar] (https://gist.github.com/tfohlmeister/5781087) | Google Calendar events widget with custom calendar colors | [tfohlmeister](https://github.com/tfohlmeister) |
 | [Google Calendar] (https://gist.github.com/jmb/33ae3a33d6e8dbffd102) | Google Calendar events widget which uses API v3 to allow access to private calendars | [jmb](https://github.com/jmb) |
+| [Google Calendar] (https://gist.github.com/jsyeo/39d3fde3afbffdd31093) | Google Calendar events widget that fetches events from private calendars' private address | [jsyeo](https://github.com/jsyeo) |
 | [Google Calendar Attendees] (https://gist.github.com/blackjid/2f0b6010d6ffab479d61) | Google Calendar event attendees widget | [blackjid](https://github.com/blackjid) @ [platanus](https://github.com/platanus) |
 | [Google Maps](https://github.com/andmcgregor/dashing-map) | Google Map widget with custom colors | [andmcgregor](https://github.com/andmcgregor) |
 | [Google Traffic Map](https://github.com/wolfspyre/dashing-trafficmap) | Google Map widget to display traffic for a given lat/long | [wolfspyre](https://github.com/wolfspyre) |
