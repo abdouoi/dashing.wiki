@@ -46,7 +46,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Code Climate](https://github.com/Edools/dashing-codeclimate) | Code Climate widget | [Rafael Carvalho](https://github.com/carvalhorafael) |
 | [Codeship](https://github.com/Edools/dashing-codeship) | Codeship widget | [Rafael Carvalho](https://github.com/carvalhorafael) |
 | [Coderwall Rank](https://gist.github.com/mathias/7293278) | Show your team's Coderwall rank | [mathias](https://github.com/mathias) |
-| [Confluence Calendar](https://gist.github.com/rahulsom/350f00cd49c782157ee4) | Show confluence calendar's events | [Rahul Somasunderam](https://github.com/rahulsom |
+| [Confluence Calendar](https://gist.github.com/rahulsom/350f00cd49c782157ee4) | Show confluence calendar's events | [Rahul Somasunderam](https://github.com/rahulsom) |
 | [Constant Contact](https://gist.github.com/virtualswede/067d8c80168258013c67) | Show the number of subscribers for your distribution lists | [virtualswede](https://github.com/virtualswede) |
 | [Countdown](https://gist.github.com/ruleb/5353056) | Countdown widget | [Ruleb](https://github.com/ruleb) |
 | [Countdown. REVISED EDITION!!!!](https://gist.github.com/ioangogo/7b9208d0ef41c90ec322/) | A revised version of ruleb's countdown widget, that for some reason removed the widget when there was 1 hour left. | [ioangogo](https://github.com/ioangogo). Forked from [Ruleb](https://github.com/ruleb) |
