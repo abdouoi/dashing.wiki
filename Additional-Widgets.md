@@ -119,6 +119,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Icinga Status Summary](https://gist.github.com/MWilkinson/a99df410ed9060724b24) | A widget to display the summary of Hosts/Services | [Mark Wilkinson](https://github.com/MWilkinson) |
 | [IFrame widget](https://gist.github.com/hussfelt/a6fe71ebd7cce327df29) | A widget to display an iframe on the dashboard | [Henrik Hussfelt](https://github.com/hussfelt) |
 | [In/Out Board](https://gist.github.com/jpreardon/d84a933bfa6e861bcfe8) | A very, very simple in/out board widget | [JP Reardon](http://jpreardon.com/) |
+| [Inspirational Quotes](https://gist.github.com/mlota/85fe8c76f5fa34b51a76) | Simple widget to display a random inspirational quote | [Mel Lota](https://github.com/mlota) |
 | [Instagram by Location](https://gist.github.com/mjamieson/5278790) | Displays Instagram Photos based on location | [mjamieson](https://github.com/mjamieson) |
 | [Instagram User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/instagram_user.rb) | Instagram User’s info: followers, following, photos| [ephigenia](https://github.com/Ephigenia) |
 | [Jenkins Build](https://gist.github.com/mavimo/6334816) | Displays Jenkins build progress | [steintore](https://github.com/steintore), [mavimo](https://github.com/mavimo)|
