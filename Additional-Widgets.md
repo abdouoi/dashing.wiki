@@ -172,6 +172,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Pivotal Tracker](https://gist.github.com/dirkkelly/5690677) | Pivotal Tracker Story Statuses | [dirkkelly](https://github.com/dirkkelly) |
 | [Pivotal Tracker Burndown](https://gist.github.com/6194375) | Pivotal Tracker current iteration's burndown | [gaelrottier](https://github.com/gaelrottier) |
 | [Pivotal Tracker Iteration](https://gist.github.com/marcus/6015881) | Pivotal Tracker Iteration Stats | [marcus](https://github.com/marcus) |
+| [Pivotal Tracker Velocity](https://gist.github.com/mstratman/ddd5abd956487a8b4102) | Velocity graphs for Pivotal Tracker projects. | [mstratman](https://github.com/mstratman) @ [ParkWhiz](https://github.com/ParkWhiz)
 | [Puppet Dashboard](https://gist.github.com/tolleiv/c695b22a12259f0809f8) | Puppet Dashboard port | [tolleiv](https://github.com/tolleiv) |
 | [PuppetDB Stats](https://gist.github.com/bitflingr/a49981b299dff184c04a) | PuppetDB Stats | [bitflingr](https://github.com/bitflingr) |
 | [PuppetDB Stats HTTPS](https://gist.github.com/pszypowicz/bc07528ed7ae79bf49aa) | PuppetDB Stats (HTTPS) | [pszypowicz](https://github.com/pszypowicz) |
