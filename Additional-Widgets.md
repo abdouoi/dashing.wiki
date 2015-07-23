@@ -8,6 +8,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 |------------|-------------|--------------|
 | [Airbrake](https://github.com/ParkWhiz/dashing-airbrake) | Count of unresolved errors for Airbrake projects | [mstratman](https://github.com/mstratman) @ [ParkWhiz](https://github.com/ParkWhiz)
 | [Analog Clock](https://gist.github.com/YuriKazakov/c85f8cbde7235105dd16)| An analog clock to display the current time| [Jonas Schmidt](https://github.com/YuriKazakov) |
+| [Android Google Play Dashing Widget](https://gist.github.com/x2on/7007757c222aacbd102b) | Dashing Widget for displaying current Google Play Ratings| [Felix Schulze](https://github.com/x2on) |
 | [Android Google Play Market](https://gist.github.com/eckolancer/48625c07d1820c875f75) | Android Google Play Market application score and voter count| [Chris Barry](https://github.com/Eckolancer) |
 | [App Store Rating and Votes](https://gist.github.com/stefano-bortolotti/11316213) | Get the average rating and total votes of your iOS App | [Stefano Bortolotti](https://github.com/stefano-bortolotti) |
 | [Asana Tasks](https://gist.github.com/willjohnson/6334811) | Today's tasks in Asana | [Will Johnson](https://github.com/willjohnson) |
