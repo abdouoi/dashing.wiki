@@ -3,7 +3,8 @@ This is a list of user submitted Dashing widgets. Each one contains a link to ho
 If the widget is in a gist file, you can use the Dashing command `dashing install GIST_ID`, and it will copy all the files in place. Be sure to check out the gist's README to see if you need to do any extra configuration.
 
 > **Attention Widget Authors**
-> Need authentication for for web services? Have a look at [OmniAuth](https://github.com/intridea/omniauth/wiki/List-of-Strategies)
+> Need authentication for for web services?
+> Have a look at [OmniAuth](https://github.com/intridea/omniauth/wiki/List-of-Strategies)
 
 _Note: These widgets are maintained by third party authors. If you have any issues, please contact them._
 
