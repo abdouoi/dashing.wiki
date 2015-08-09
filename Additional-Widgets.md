@@ -100,6 +100,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Google Calendar] (https://gist.github.com/jsyeo/39d3fde3afbffdd31093) | Google Calendar events widget that fetches events from the calendar's private address | [Jason Yeo](https://github.com/jsyeo) |
 | [Google Calendar Attendees] (https://gist.github.com/blackjid/2f0b6010d6ffab479d61) | Google Calendar event attendees widget | [blackjid](https://github.com/blackjid) @ [platanus](https://github.com/platanus) |
 | [Google Maps](https://github.com/andmcgregor/dashing-map) | Google Map widget with custom colors | [andmcgregor](https://github.com/andmcgregor) |
+| [Google Spreadsheet](https://gist.github.com/a-know/e0ad37c2e137d2da0916) | Get and Show cell's value of Google Spreadsheet | [a-know](https://github.com/a-know) |
 | [Google Traffic Map](https://github.com/wolfspyre/dashing-trafficmap) | Google Map widget to display traffic for a given lat/long | [wolfspyre](https://github.com/wolfspyre) |
 | [Google Places by location](https://gist.github.com/juan-grases/e9c340f4642ac60d39d6) | Food establishments by location using Google Places API | [juan-grases](https://github.com/juan-grases) |
 | [Google Play Market](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/google_play.rb) | Google Play Market application score and voter count| [ephigenia](https://github.com/Ephigenia) |
