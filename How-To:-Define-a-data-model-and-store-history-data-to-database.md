@@ -1,6 +1,6 @@
 Dashing is build based on Sinatra, if you are already familiar with Sinatra, then I am sure this won't be a problem.
 
-This guide aims for the guys who are not so familiar with Sinatra and want a quick hint. 
+This guide aims for the people who are not so familiar with Sinatra and want a quick hint. 
 
 ## 1. Update Gemfile, add the following lines
  > gem 'dm-sqlite-adapter'  
