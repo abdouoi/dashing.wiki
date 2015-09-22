@@ -268,6 +268,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Yahoo Weather](https://github.com/danillotuhumury/klimato-dashing-widget) | Displays weather information using Climacons. | [danillotuhumury](https://github.com/danillotuhumury) |
 | [Youtube Video Stats](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/youtube_video.rb) | Youtube Video Stats | [ephigenia](https://github.com/Ephigenia) |
 | [Youtube Player](https://gist.github.com/akalyaev/e0f95d603a2f83a0c73e) | Dashing widget to play video from Youtube | [Anton Kalyaev](https://github.com/akalyaev) |
+| [Youtube Playlist Stats](https://gist.github.com/jonasrosland/106829a06da0704a11fa) | Youtube Playlist Stats | [jonasrosland](https://github.com/jonasrosland) |
 | [Zabbix Trigger](https://gist.github.com/chojayr/7401426) | Show number of zabbix triggers | [chojayr](https://github.com/chojayr) |
 | [Zendesk View Counts](https://gist.github.com/Skeyelab/9bc044bc7f68aa365157) | Show counts from any number of Zendesk views | [Eric Dahl](https://github.com/Skeyelab) |
 
