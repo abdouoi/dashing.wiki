@@ -54,14 +54,14 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Codeship](https://github.com/Edools/dashing-codeship) | Codeship widget | [Rafael Carvalho](https://github.com/carvalhorafael) |
 | [Coderwall Rank](https://gist.github.com/mathias/7293278) | Show your team's Coderwall rank | [mathias](https://github.com/mathias) |
 | [Confluence Calendar](https://gist.github.com/rahulsom/350f00cd49c782157ee4) | Show confluence calendar's events | [Rahul Somasunderam](https://github.com/rahulsom) |
-| [Constant Contact](https://gist.github.com/virtualswede/067d8c80168258013c67) | Show the number of subscribers for your distribution lists | [virtualswede](https://github.com/virtualswede) |
+| [Constant Contact](https://gist.github.com/jonasrosland/067d8c80168258013c67) | Show the number of subscribers for your distribution lists | [jonasrosland](https://github.com/jonasrosland) |
 | [Countdown](https://gist.github.com/ruleb/5353056) | Countdown widget | [Ruleb](https://github.com/ruleb) |
 | [Countdown. REVISED EDITION!!!!](https://gist.github.com/ioangogo/7b9208d0ef41c90ec322/) | A revised version of ruleb's countdown widget, that for some reason removed the widget when there was 1 hour left. | [ioangogo](https://github.com/ioangogo). Forked from [Ruleb](https://github.com/ruleb) |
 | [Daily Dilbert](https://gist.github.com/7025094) | Daily Dilbert strip retrieved from http://www.dilbert.com | [Brunas](https://github.com/Brunas) |
 | [Daily XKCD](https://gist.github.com/matt-snider/fd453f2c31a9d0131c52) | Daily XKCD comic retrieved from http://xkcd.com/ | [matt-snider](https://github.com/matt-snider) |
 | [Desk.com Case Count](https://gist.github.com/runar/8927307) | Get the number of cases in your Desk.com account, using their [API](http://dev.desk.com) | [Runar](https://github.com/runar) |
 | [Disqus](http://blog.seanja.com/2012/11/dashing-widget-for-disqus-comment-count/) | Display Comment Count from Disqus | [SeanJA](https://github.com/seanja) |
-| [Docker Hub](https://gist.github.com/virtualswede/47b71cb4920fb6df1a45) | Metrics such as stars and pulls from the Docker Hub | [virtualswede](https://github.com/virtualswede) |
+| [Docker Hub](https://gist.github.com/jonasrosland/47b71cb4920fb6df1a45) | Metrics such as stars and pulls from the Docker Hub | [jonasrosland](https://github.com/jonasrosland) |
 | [Dynamic Map](https://gist.github.com/SaMnCo/40619c7df84c873621e2) | Dynamically plots a Google Heatmap | [SaMnCo](https://github.com/SaMnCo) |
 | [EC2 CloudWatch](https://gist.github.com/jwalton/6614087) | CloudWatch stats in Dashing | [Benbria](https://github.com/benbria) |
 | [Errbit](https://github.com/kevintuhumury/dashing-errbit) | Displays the unresolved errors from the projects you've specified on your Errbit server | [kevintuhumury](https://github.com/kevintuhumury) |
@@ -223,7 +223,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Sonos Now Playing](https://gist.github.com/crummy/6e3973695d7b8adb672f) | View Now Playing information and album art from a Sonos player | [Malcolm Crum](https://github.com/crummy) |
 | [Soundcloud Listens](https://gist.github.com/pezholio/5460036) | Display Soundcloud listens. | [pezholio](https://github.com/pezholio) |
 | [Squeezebox Now Playing](https://gist.github.com/tobru/9714028) | Display currently playing song of a Squeezebox player. | [tobru](https://github.com/tobru) |
-| [StackOverflow questions](https://gist.github.com/virtualswede/55952829d9fdc855b766) | Track questions on StackOverflow | [virtualswede](https://github.com/virtualswede) |
+| [StackOverflow questions](https://gist.github.com/jonasrosland/55952829d9fdc855b766) | Track questions on StackOverflow | [jonasrosland](https://github.com/jonasrosland) |
 | [Startup quote](https://gist.github.com/assimovt/5177583) | Daily wisdom about startups | [assimovt](https://github.com/assimovt) |
 | [Stash Pull Requests](https://gist.github.com/warmfusion/5923565) | Display open pull requests for projects or specific repositories from [Stash](http://www.atlassian.com/software/stash/overview) | [warmfusion](https://github.com/warmfusion) |
 | [StatusPage.io](https://github.com/warrenguy/dashing-statuspageio) | Display status of a service using the StatusPage.io status page service. e.g. Linode, New Relic, Travis CI, and many others. | [Warren Guy](https://warrenguy.me) |
