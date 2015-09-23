@@ -232,6 +232,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Table] (https://gist.github.com/nick123pig/9c7cb3030f63ad10e517) | HTML table widget | [Nick Stocchero] (https://github.com/nick123pig)
 | [TeamCity](https://github.com/DefactoSoftware/dashing-widgets/tree/master/teamcity) | Display TeamCity CI build status | [Jurre Stender](https://github.com/jurre) |
 | [TeamCity Grouped](https://gist.github.com/makepanic/a87e96dfd21583b96eb3) | TeamCity CI build status with grouped output | [makepanic](https://gist.github.com/makepanic) |
+| [TeamCity Grouped Extended](https://gist.github.com/jimmirra/76272c91b70ec8ee372b) | Extended TeamCity CI build status with grouped output to add username and under investigation builds. | [jimmirra](https://gist.github.com/jimmirra) |
 | [Testing Status](https://gist.github.com/teknologika/12c1b60acad61360ef54) | Generic test status doughnut chart | [Bruce McLeod](https://github.com/teknologika) |
 | [TFL London Underground Status](https://gist.github.com/khash/8846431) | London Underground Tube Status | [Khash Sajadi](https://github.com/khash) |
 | [TFS Build](https://gist.github.com/Brunas/d5b9352b839b6249e372) | TFS Build monitor | [Brunas](https://github.com/Brunas) |
