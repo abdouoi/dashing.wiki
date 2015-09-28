@@ -30,12 +30,8 @@ run Rack::URLMap.new('/<sub path>' => Sinatra::Application)
 
 The app will now be running on `http://localhost:3030/<sub path>/<dashboard>`
 
-When setting a default dashboard, remember to include the sub path.
+When [setting a default dashboard](https://github.com/Shopify/dashing/wiki/How-To:-Change-the-default-dashboard), remember to include the sub path.
 ```ruby
 set :default_dashboard, '<sub path>/<dashboard>'
 ```
-
-
-
-
 
