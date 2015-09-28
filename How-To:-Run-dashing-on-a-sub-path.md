@@ -23,10 +23,11 @@ end
 ...
 ```
 
-To start the application you can use [Rack:URLMap](http://rack.rubyforge.org/doc/Rack/URLMap.html)
+Also in `config.ru`, instead of `run Sinatra::Application` to start the application you can use [Rack:URLMap](http://rack.rubyforge.org/doc/Rack/URLMap.html)
 ```ruby
 run Rack::URLMap.new('/<sub path>' => Sinatra::Application)
 ```
+
 The app will now be running on `http://localhost:3030/<sub path>/<dashboard>`
 
 When setting a default dashboard, remember to include the sub path.
