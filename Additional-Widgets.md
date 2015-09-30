@@ -136,6 +136,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Inspirational Quotes](https://gist.github.com/mlota/85fe8c76f5fa34b51a76) | Simple widget to display a random inspirational quote | [Mel Lota](https://github.com/mlota) |
 | [Instagram by Location](https://gist.github.com/mjamieson/5278790) | Displays Instagram Photos based on location | [mjamieson](https://github.com/mjamieson) |
 | [Instagram User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/instagram_user.rb) | Instagram User’s info: followers, following, photos| [ephigenia](https://github.com/Ephigenia) |
+| [Instagram Images by User](https://gist.github.com/dyscribe/1382e3b326310214e436) | Displays recent photos taken by a selected user| [dyscribe](https://gist.github.com/dyscribe) |
 | [Jenkins Build](https://gist.github.com/mavimo/6334816) | Displays Jenkins build progress | [steintore](https://github.com/steintore), [mavimo](https://github.com/mavimo)|
 | [Jenkins Build History](https://gist.github.com/kalenwatermeyer/5355142ba2b09e4320da) | Displays Jenkins build status history for a number of jobs | [kalenwatermeyer](https://gist.github.com/kalenwatermeyer) |
 | [Jenkins Build Status](https://gist.github.com/joepadmiraal/33e0c2a7a7b00cc2e0aa) | Displays Jenkins overall build status | [joepadmiraal](https://gist.github.com/joepadmiraal) |
