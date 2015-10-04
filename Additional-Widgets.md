@@ -16,6 +16,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Android Google Play Market](https://gist.github.com/eckolancer/48625c07d1820c875f75) | Android Google Play Market application score and voter count| [Chris Barry](https://github.com/Eckolancer) |
 | [App Store Rating and Votes](https://gist.github.com/stefano-bortolotti/11316213) | Get the average rating and total votes of your iOS App | [Stefano Bortolotti](https://github.com/stefano-bortolotti) |
 | [Asana Tasks](https://gist.github.com/willjohnson/6334811) | Today's tasks in Asana | [Will Johnson](https://github.com/willjohnson) |
+| [Atatus](https://github.com/atatus/dashing-atatus) | Displays the performance metrics and error count for your Atatus projects| [Fizer Khan](https://github.com/fizerkhan) |
 | [Atlassian Jira Agile: Remaining Sprint Days](https://gist.github.com/christiangalsterer/10002006) | Displays the remaining days for the active sprint for a given scrum board | [Christian Galsterer](https://github.com/christiangalsterer) |
 | [Atlassian JIRA Issue Count](https://gist.github.com/vossim/c0072296d3297d3ae6fd)| Displays the total number of issues for a given jql query (doesn't count the number of issues in a call, but uses the "total" given by jira| [vossim](https://github.com/vossim) |
 | [Atlassian JIRA List Current Sprint Issues](https://gist.github.com/matt-snider/be38718bc9ff3ee26f9c)| Lists JIRA issues in the current sprint for a specific team. | [matt-snider](https://github.com/matt-snider) | 
@@ -24,7 +25,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Atlassian JIRA Open Issues](https://gist.github.com/ahanmal/3186a5869684bb514ad3) | Displays number of open issues currently in JIRA for a given project| [ahanmal](https://github.com/ahanmal) |
 | [Atlassian JIRA Sprint Burn Down](https://github.com/vossim/dashing-jira-burndown) Gist: [Gist](https://gist.github.com/vossim/1d2c1794fba362fd091e)| Displays a number of sprint burn down charts (last sprint and a configurable number of sprints before the last sprint)| [vossim](https://github.com/vossim) |
 | [Atlassian JIRA Sprint Progress Meter](https://gist.github.com/dragonai/a1dae02d476f6055f82a) | Displays a progress meter for your current JIRA sprint| [Shehmeer Jiwani](https://github.com/dragonai) |
-| [Atatus](https://github.com/atatus/dashing-atatus) | Displays the performance metrics and error count for your Atatus projects| [Fizer Khan](https://github.com/fizerkhan) |
 | [AWS CloudWatch](https://gist.github.com/s0enke/68b3288bd1cbec3336ad) | Arbitrary CloudWatch graphs in Dashing | [s0enke](https://github.com/s0enke) |
 | [AWS CloudWatch NewRelic Docker all in one](https://gist.github.com/shineyear/355d1ae38dd43d6ff092) | Integration of cloudwatch newrelic docker monitor | [shineyear](https://github.com/shineyear) |
 | [Bacula widget](https://gist.github.com/visibilityspots/c28ec9f53fb2753a3c85) | Displays the bacula state of your backup environment | [visibilityspots](https://github.com/visibilityspots) |
