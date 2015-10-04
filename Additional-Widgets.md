@@ -24,6 +24,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Atlassian JIRA Open Issues](https://gist.github.com/ahanmal/3186a5869684bb514ad3) | Displays number of open issues currently in JIRA for a given project| [ahanmal](https://github.com/ahanmal) |
 | [Atlassian JIRA Sprint Burn Down](https://github.com/vossim/dashing-jira-burndown) Gist: [Gist](https://gist.github.com/vossim/1d2c1794fba362fd091e)| Displays a number of sprint burn down charts (last sprint and a configurable number of sprints before the last sprint)| [vossim](https://github.com/vossim) |
 | [Atlassian JIRA Sprint Progress Meter](https://gist.github.com/dragonai/a1dae02d476f6055f82a) | Displays a progress meter for your current JIRA sprint| [Shehmeer Jiwani](https://github.com/dragonai) |
+| [Atatus](https://github.com/atatus/dashing-atatus) | Displays the performance metrics and error count for your Atatus projects| [Fizer Khan](https://github.com/fizerkhan) |
 | [AWS CloudWatch](https://gist.github.com/s0enke/68b3288bd1cbec3336ad) | Arbitrary CloudWatch graphs in Dashing | [s0enke](https://github.com/s0enke) |
 | [AWS CloudWatch NewRelic Docker all in one](https://gist.github.com/shineyear/355d1ae38dd43d6ff092) | Integration of cloudwatch newrelic docker monitor | [shineyear](https://github.com/shineyear) |
 | [Bacula widget](https://gist.github.com/visibilityspots/c28ec9f53fb2753a3c85) | Displays the bacula state of your backup environment | [visibilityspots](https://github.com/visibilityspots) |
@@ -154,6 +155,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [LiveChat Visitors](https://gist.github.com/incarnate/219f3386f4d03eb56739) | Displays stats about [LiveChat](http://www.livechatinc.com/) visitors | [John C](https://github.com/incarnate) |
 | [Load Averages](https://gist.github.com/gregology/5196609) | Load Averages for *nix servers | [Gregology](https://github.com/gregology) |
 | [Loggly](https://gist.github.com/benoj/5965001) | Graph log data from loggly | [Ben Flowers](https://github.com/benoj) |
+| [Mailgun](https://github.com/atatus/dashing-mailgun) | Mail stats from Mailgun | [Fizer Khan](https://github.com/fizerkhan) |
 | [Mandrill Mail](https://gist.github.com/dgehrett/6828656) | Mail stats from Mandrill | [dgehrett](https://gist.github.com/dgehrett) |
 | [Mandrill Daily Sent Mail Count](https://gist.github.com/VanessaHenderson/58217fcddb82eee2f843) | Compares mail sent today  with mail sent yesterday | [VanessaH](https://github.com/VanessaHenderson) |
 | [Memegenerator](https://gist.github.com/wildekek/f38f6184c9f82fefb200) | Display meme generator images | [wildekek](https://github.com/wildekek) |
