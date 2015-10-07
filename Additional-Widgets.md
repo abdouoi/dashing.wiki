@@ -195,6 +195,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [RandomAww](https://gist.github.com/chelsea/5641535) | Display a random cute picture | [chelsea](https://github.com/chelsea) |
 | [Random Reddit](https://gist.github.com/bennycwong/5ee7a3788cf219484880) | Display a random picture from subreddit | [bennycwong](https://github.com/bennycwong) |
 | [Reddit](https://gist.github.com/kevinquillen/5695037) | Display top 5 posts/score/comment count per subreddit(s) of your choosing | [kevinquillen](https://gist.github.com/kevinquillen/5695037)
+| [Redis](https://github.com/atatus/dashing-redis) | Display the number of connected clients and instance memory usage. | [Fizer Khan](https://github.com/fizerkhan), [Wan Qi Chen](https://github.com/wa0x6e) |
 | [Redmine Ticket Counts](https://gist.github.com/jmibanez/ccfa6add0f4c359a9978) | Display and cycle through ticket counts per priority on a project in Redmine | [jmibanez](https://github.com/jmibanez) |
 | [Reload](https://github.com/aelse/dashing-reload) | Periodically reload the dashboard to get around JS memory hogging | [Alexander Else](https://github.com/aelse) |
 | [Remember The Milk](https://github.com/kevintuhumury/dashing-milkman) | Display your overdue tasks (or configure it to do something else) | [kevintuhumury](https://github.com/kevintuhumury) |
