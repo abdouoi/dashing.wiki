@@ -172,7 +172,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [New York Subway](https://github.com/excepttheweasel/dashing-mta) | Displays the New York subway status from the MTA | [John Barker](https://github.com/excepttheweasel) |
 | [Nike+](https://github.com/danillotuhumury/nikeplus-dashing-widget) | Displays data of your last Nike+ activity | [danillotuhumury](https://github.com/danillotuhumury) |
 | [Ntile](https://gist.github.com/PareidoliaX/6757706) | Takes any timestamped data feed and displays the value for the current day (or defined time period) in statistical context. | [PareidoliaX](https://gist.github.com/PareidoliaX) |
-| [Number Status Service(https://gist.github.com/andrescolodrero/0ce0821fedca00d8a886) | Display Service Status and values | [andrescolodrero](https://gist.github.com/andrescolodrero) |
+| [Number Status Service](https://gist.github.com/andrescolodrero/0ce0821fedca00d8a886) | Display Service Status and values | [andrescolodrero](https://gist.github.com/andrescolodrero) |
 | [OctoPrint](https://github.com/wolfspyre/dashing-octoprint) | Display stats from [OctoPrint](http://octoprint.org) | [Wolfspyre](https://github.com/wolfspyre) |
 | [OpsGenie Unacknowledged Alerts](https://gist.github.com/dragonai/83cf1aed44124ce7ac04) | Indicates whether there are any unacknowledged OpsGenie alerts | [Shehmeer Jiwani](https://github.com/dragonai) |
 |  [Opsview](https://github.com/hawk554/dashing-opsview) | Displays Opsview Criticals, Warnings, Hosts Up/Down | [hawk554](https://github.com/hawk554) | 
