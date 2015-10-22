@@ -14,7 +14,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Analog Clock](https://gist.github.com/YuriKazakov/c85f8cbde7235105dd16)| An analog clock to display the current time| [Jonas Schmidt](https://github.com/YuriKazakov) |
 | [Android Google Play Dashing Widget](https://gist.github.com/x2on/7007757c222aacbd102b) | Dashing Widget for displaying current Google Play Ratings| [Felix Schulze](https://github.com/x2on) @ [AutoScout24](https://github.com/AutoScout24) |
 | [Android Google Play Market](https://gist.github.com/eckolancer/48625c07d1820c875f75) | Android Google Play Market application score and voter count| [Chris Barry](https://github.com/Eckolancer) |
-| [AppFigures Widget](https://gist.github.com/tomvars/dashing-appfigures) | Get information from the AppFigures API into your dashboard| [Thomas Varsavsky](https://github.com/tomvars) |
+| [AppFigures Widget](https://gist.github.com/tomvars/4b6fb2edd15f2af22203) | Get information from the AppFigures API into your dashboard| [Thomas Varsavsky](https://github.com/tomvars) |
 | [App Store Rating and Votes](https://gist.github.com/stefano-bortolotti/11316213) | Get the average rating and total votes of your iOS App | [Stefano Bortolotti](https://github.com/stefano-bortolotti) |
 | [Asana Tasks](https://gist.github.com/willjohnson/6334811) | Today's tasks in Asana | [Will Johnson](https://github.com/willjohnson) |
 | [Atatus](https://github.com/atatus/dashing-atatus) | Displays the performance metrics and error count for your Atatus projects| [Fizer Khan](https://github.com/fizerkhan) |
