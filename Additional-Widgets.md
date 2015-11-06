@@ -228,6 +228,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Sonar Secured](https://gist.github.com/aaronkaka/8491321) | Display and configure Sonar metrics for a secured or unsecured Sonar repository. | [Aaron Kaka](https://github.com/aaronkaka) |
 | [Sonos Now Playing](https://gist.github.com/crummy/6e3973695d7b8adb672f) | View Now Playing information and album art from a Sonos player | [Malcolm Crum](https://github.com/crummy) |
 | [Soundcloud Listens](https://gist.github.com/pezholio/5460036) | Display Soundcloud listens. | [pezholio](https://github.com/pezholio) |
+| [splunk® enterprise query](https://gist.github.com/11221b6ea30a35c7cdc6) | Run blocking queries on a splunk® enterprise server. | [Antony J](https://github.com/antonyj75) |
 | [Squeezebox Now Playing](https://gist.github.com/tobru/9714028) | Display currently playing song of a Squeezebox player. | [tobru](https://github.com/tobru) |
 | [StackOverflow questions](https://gist.github.com/jonasrosland/55952829d9fdc855b766) | Track questions on StackOverflow | [jonasrosland](https://github.com/jonasrosland) |
 | [Startup quote](https://gist.github.com/assimovt/5177583) | Daily wisdom about startups | [assimovt](https://github.com/assimovt) |
