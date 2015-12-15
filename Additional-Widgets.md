@@ -247,6 +247,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [TFS Build](https://gist.github.com/Brunas/d5b9352b839b6249e372) | TFS Build monitor | [Brunas](https://github.com/Brunas) |
 | [TFS Build Queue](https://gist.github.com/Brunas/b39380801f38f15254f8) | TFS Build Queue | [Brunas](https://github.com/Brunas) |
 | [Thruk nagios status](https://gist.github.com/exzz/11033725) | Nagios status with thruk front end | [Nicolas Leclercq](https://github.com/exzz) |
+| [Timeline](https://github.com/aysark/dashing-timeline) | A stylish vertical/horizontal timeline to display various past/upcoming dates/events | [aysark](https://github.com/aysark) |
 | [Time Since Last](https://gist.github.com/hannesfostie/5420959) | Tracks time past since the last occurrence of an event | [hannesfostie](https://github.com/hannesfostie) |
 | [Traffic from TomTom](https://gist.github.com/sighmin/5628306) | Ranks drivings times of routes using dynamic traffic data | [sighmin](https://github.com/sighmin) |
 | [Travis CI](https://github.com/zendesk/dashing_travisci) | Display Travis CI build status | [Zendesk](https://github.com/zendesk) |
