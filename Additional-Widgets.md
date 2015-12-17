@@ -285,7 +285,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Youtube Playlist Stats](https://gist.github.com/jonasrosland/106829a06da0704a11fa) | Youtube Playlist Stats | [jonasrosland](https://github.com/jonasrosland) |
 | [Zabbix Trigger](https://gist.github.com/chojayr/7401426) | Show number of zabbix triggers | [chojayr](https://github.com/chojayr) |
 | [Zendesk View Counts](https://gist.github.com/Skeyelab/9bc044bc7f68aa365157) | Show counts from any number of Zendesk views | [Eric Dahl](https://github.com/Skeyelab) |
-
+| [Zenoss](https://github.com/lbischof/dashing-zenoss) | Shows Zenoss events | [lbischof](https://github.com/lbischof) |
 ## Other Third Party Tools
 
 | Name       | Description |     Author     |
