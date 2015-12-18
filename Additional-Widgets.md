@@ -34,6 +34,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Badge Overflow: Unearned Badges](https://gist.github.com/sharplet/6474970) | Calculates progress towards unearned Stack Overflow badges | [Adam](https://github.com/sharplet) & [Stephanie Sharp](https://github.com/stephsharp) |
 | [Badge Overflow: User Profile](https://gist.github.com/stephsharp/6484136) | Displays user profile info for Stack Exchange sites, including reputation and number of awarded badges | [Adam](https://github.com/sharplet) & [Stephanie Sharp](https://github.com/stephsharp) |
 | [Bamboo Plan Status](https://gist.github.com/gavinbunney/10617832) | Atlassian Bamboo plan build status | [Gavin Bunney](https://github.com/gavinbunney) |
+| [Bar Chart](https://github.com/jorgemorgado/dashing-barchart) | Simple widget to render bar charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [BART Departures](https://gist.github.com/cannuk/589d7d4dcbefc3af024e) | BART Departure information filtered by station | [Sean Neden](https://github.com/cannuk) |
 | [B-Cycle Bikes Available](https://gist.github.com/stephenyeargin/7678371) | Get bikes and docks available for B-cycle (bike sharing service) | [Stephen](https://github.com/stephenyeargin) |
 | [Betaseries](https://github.com/a5e/dashing-betaseries) | tv-shows airing next retrieved from betaseries | [Antoine](https://github.com/a5e) |
@@ -66,6 +67,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Desk.com Case Count](https://gist.github.com/runar/8927307) | Get the number of cases in your Desk.com account, using their [API](http://dev.desk.com) | [Runar](https://github.com/runar) |
 | [Disqus](http://blog.seanja.com/2012/11/dashing-widget-for-disqus-comment-count/) | Display Comment Count from Disqus | [SeanJA](https://github.com/seanja) |
 | [Docker Hub](https://gist.github.com/jonasrosland/47b71cb4920fb6df1a45) | Metrics such as stars and pulls from the Docker Hub | [jonasrosland](https://github.com/jonasrosland) |
+| [Doughnut Chart](https://github.com/jorgemorgado/dashing-doughnutchart) | Simple widget to render doughnut charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [Dynamic Map](https://gist.github.com/SaMnCo/40619c7df84c873621e2) | Dynamically plots a Google Heatmap | [SaMnCo](https://github.com/SaMnCo) |
 | [EC2 CloudWatch](https://gist.github.com/jwalton/6614087) | CloudWatch stats in Dashing | [Benbria](https://github.com/benbria) |
 | [Errbit](https://github.com/kevintuhumury/dashing-errbit) | Displays the unresolved errors from the projects you've specified on your Errbit server | [kevintuhumury](https://github.com/kevintuhumury) |
@@ -155,6 +157,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [LastFM](https://github.com/craigcoles/lastfm-widget) | Display the most recently played or currently playing track | [Craig Coles](https://github.com/craigcoles/) |
 | [Libraryh3lp](https://gist.github.com/visibilityspots/ae32dc897e83980e16f6) | Show the state of some libraryh3lp chat group and users | [visibilityspots](https://github.com/visibilityspots/) |
 | [Librato Metrics](https://gist.github.com/mtowers/8324021) | Create a graph based on metrics reported by [Librato](https://metrics.librato.com/) | [Matt Towers](https://github.com/mtowers)
+| [Line Chart](https://github.com/jorgemorgado/dashing-linechart) | Simple widget to render line charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [LiveChat Agents](https://gist.github.com/incarnate/40b38ae3e350f71f88c5) | Displays stats about [LiveChat](http://www.livechatinc.com/) agents | [John C](https://github.com/incarnate) |
 | [LiveChat Visitors](https://gist.github.com/incarnate/219f3386f4d03eb56739) | Displays stats about [LiveChat](http://www.livechatinc.com/) visitors | [John C](https://github.com/incarnate) |
 | [Load Averages](https://gist.github.com/gregology/5196609) | Load Averages for *nix servers | [Gregology](https://github.com/gregology) |
@@ -187,6 +190,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Paris Velib](https://gist.github.com/jbfarez/8fd422d5e4e3d6614c72) | Retrieve the Bikes/Stands availability of Paris Velib service | [Jean Baptiste Farez](https://github.com/jbfarez) |
 | [Pianobar](https://gist.github.com/kylejohnson/8789893) | Display song information from Pianobar, a Pandora client | [Kyle Johnson](https://github.com/kylejohnson) |
 | [Pie chart](https://gist.github.com/stevenleeg/6273841) | Show awesome pie charts with ease | [stevenleeg](https://github.com/stevenleeg) |
+| [Pie Chart](https://github.com/jorgemorgado/dashing-piechart) | Simple widget to render pie charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [Pingdom](https://gist.github.com/james/5670035) | Displays a list of Pingdom statuses | [james](https://github.com/james) |
 | [Pingdom bundle](https://github.com/Edools/dashing-pingdom) | Bundle of Pingdom widgets including status and uptime | [Rafael Carvalho](https://github.com/carvalhorafael) |
 | [Pingdom Uptime](https://github.com/pydubreucq/dashing-pingdom-uptime) | Displays the mean of all or part uptime probes | [pydubreucq](https://github.com/pydubreucq) |
@@ -194,9 +198,11 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Pivotal Tracker Burndown](https://gist.github.com/6194375) | Pivotal Tracker current iteration's burndown | [gaelrottier](https://github.com/gaelrottier) |
 | [Pivotal Tracker Iteration](https://gist.github.com/marcus/6015881) | Pivotal Tracker Iteration Stats | [marcus](https://github.com/marcus) |
 | [Pivotal Tracker Velocity](https://github.com/ParkWhiz/dashing-pivotal-velocity) | Velocity graphs for Pivotal Tracker projects. | [mstratman](https://github.com/mstratman) @ [ParkWhiz](https://github.com/ParkWhiz)
+| [Polar Chart](https://github.com/jorgemorgado/dashing-polarchart) | Simple widget to render polar charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [Puppet Dashboard](https://gist.github.com/tolleiv/c695b22a12259f0809f8) | Puppet Dashboard port | [tolleiv](https://github.com/tolleiv) |
 | [PuppetDB Stats](https://gist.github.com/bitflingr/a49981b299dff184c04a) | PuppetDB Stats | [bitflingr](https://github.com/bitflingr) |
 | [PuppetDB Stats HTTPS](https://gist.github.com/pszypowicz/bc07528ed7ae79bf49aa) | PuppetDB Stats (HTTPS) | [pszypowicz](https://github.com/pszypowicz) |
+| [Radar Chart](https://github.com/jorgemorgado/dashing-radarchart) | Simple widget to render radar charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [RandomAww](https://gist.github.com/chelsea/5641535) | Display a random cute picture | [chelsea](https://github.com/chelsea) |
 | [Random Reddit](https://gist.github.com/bennycwong/5ee7a3788cf219484880) | Display a random picture from subreddit | [bennycwong](https://github.com/bennycwong) |
 | [Reddit](https://gist.github.com/kevinquillen/5695037) | Display top 5 posts/score/comment count per subreddit(s) of your choosing | [kevinquillen](https://gist.github.com/kevinquillen/5695037)
