@@ -14,6 +14,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Advent Calendar](https://github.com/BlackPepperSoftware/dashing-advent) | Displays advent images in December in front of a snowy background | [matthewgerrard](https://github.com/matthewgerrard) @ [Black Pepper](https://github.com/BlackPepperSoftware)|
 | [Airbrake](https://github.com/ParkWhiz/dashing-airbrake) | Count of unresolved errors for Airbrake projects | [mstratman](https://github.com/mstratman) @ [ParkWhiz](https://github.com/ParkWhiz)
 | [Analog Clock](https://gist.github.com/YuriKazakov/c85f8cbde7235105dd16)| An analog clock to display the current time| [Jonas Schmidt](https://github.com/YuriKazakov) |
+| [Analog Clock Beautiful](https://github.com/jorgemorgado/dashing-analog-clock) | A beautiful and scalable analog clock | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [Android Google Play Dashing Widget](https://gist.github.com/x2on/7007757c222aacbd102b) | Dashing Widget for displaying current Google Play Ratings| [Felix Schulze](https://github.com/x2on) @ [AutoScout24](https://github.com/AutoScout24) |
 | [Android Google Play Market](https://gist.github.com/eckolancer/48625c07d1820c875f75) | Android Google Play Market application score and voter count| [Chris Barry](https://github.com/Eckolancer) |
 | [AppFigures Widget](https://github.com/tomvars/dashing-appfigures) | Get information from the AppFigures API into your dashboard| [Thomas Varsavsky](https://github.com/tomvars) |
@@ -238,6 +239,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Sonar Secured](https://gist.github.com/aaronkaka/8491321) | Display and configure Sonar metrics for a secured or unsecured Sonar repository. | [Aaron Kaka](https://github.com/aaronkaka) |
 | [Sonos Now Playing](https://gist.github.com/crummy/6e3973695d7b8adb672f) | View Now Playing information and album art from a Sonos player | [Malcolm Crum](https://github.com/crummy) |
 | [Soundcloud Listens](https://gist.github.com/pezholio/5460036) | Display Soundcloud listens. | [pezholio](https://github.com/pezholio) |
+| [Sparkline](https://github.com/jorgemorgado/dashing-sparkline) | Display a sparkline graph together with current value and the percentage difference (from the previous value), pretty much like the Number widget | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [splunk® enterprise query](https://gist.github.com/11221b6ea30a35c7cdc6) | Run blocking queries on a splunk® enterprise server. | [Antony J](https://github.com/antonyj75) |
 | [Squeezebox Now Playing](https://gist.github.com/tobru/9714028) | Display currently playing song of a Squeezebox player. | [tobru](https://github.com/tobru) |
 | [StackOverflow questions](https://gist.github.com/jonasrosland/55952829d9fdc855b766) | Track questions on StackOverflow | [jonasrosland](https://github.com/jonasrosland) |
