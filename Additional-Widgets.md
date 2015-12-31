@@ -287,6 +287,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [World Cup Brazil 2014](https://gist.github.com/blackjid/1efd7332c3cf59d3c3f9) | Displays the next matches for the Brazil 2014 World Cup | [blackjid](https://github.com/blackjid) @ [platanus](https://github.com/platanus) |
 | [World Clock](https://gist.github.com/weilu/7688343) | Displays time at multiple locations |  [Wei Lu](https://github.com/weilu) |
 | [Xebia Essentials](https://gist.github.com/amochtar/daf5ef3e437174bd6695) | Displays a random [Xebia Essentials](http://essentials.xebia.com) card| [Adé Mochtar](https://github.com/amochtar) |
+| [Wunderlist](https://github.com/sbaerlocher/dashing.wunderlist) | Shows [Wunderlist](https://wunderlist.com) tasks. | [sbaerlocher](https://github.com/sbaerlocher) |
 | [Xively](https://gist.github.com/jakthom/6e3b9cfdfcdb69f7b9c2) | Displays IOT data from Xively | [jakthom](https://github.com/jakthom) |
 | [Yahoo Stock Quote](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/yahoo_stockquote.rb) | Yahoo Stock Quote | [ephigenia](https://github.com/Ephigenia) |
 | [Yahoo Weather](https://github.com/danillotuhumury/klimato-dashing-widget) | Displays weather information using Climacons. | [danillotuhumury](https://github.com/danillotuhumury) |
