@@ -178,6 +178,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Nagios XI](https://github.com/jsinghsamuel/Dashing-Nagiosxi) | Display Overall and Detailed Host/Service Status | [Jayasingh Samuel] (https://github.com/jsinghsamuel/) |
 | [Nest](https://github.com/Eric-Gonzalez/nest-dashing-widget) | Nest thermostat data | [Eric Gonzalez] (https://github.com/Eric-Gonzalez) |
 | [Newrelic](https://gist.github.com/assimovt/5181244) | Newrelic metrics | [assimovt](https://github.com/assimovt) |
+| [Newrelic Insights](https://gist.github.com/jamesmoriarty/9f743c5f130e46fe497d) | Newrelic Insights Query | [jamesmoriarty](https://github.com/jamesmoriarty) |
 | [News](https://gist.github.com/iainjmitchell/5271830) | Displays the latest BBC News top stories | [Iain Mitchell](https://github.com/iainjmitchell) |
 | [New York Subway](https://github.com/excepttheweasel/dashing-mta) | Displays the New York subway status from the MTA | [John Barker](https://github.com/excepttheweasel) |
 | [Nike+](https://github.com/danillotuhumury/nikeplus-dashing-widget) | Displays data of your last Nike+ activity | [danillotuhumury](https://github.com/danillotuhumury) |
