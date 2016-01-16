@@ -67,6 +67,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Daily Dilbert](https://gist.github.com/7025094) | Daily Dilbert strip retrieved from http://www.dilbert.com | [Brunas](https://github.com/Brunas) |
 | [Daily XKCD](https://gist.github.com/matt-snider/fd453f2c31a9d0131c52) | Daily XKCD comic retrieved from http://xkcd.com/ | [matt-snider](https://github.com/matt-snider) |
 | [Desk.com Case Count](https://gist.github.com/runar/8927307) | Get the number of cases in your Desk.com account, using their [API](http://dev.desk.com) | [Runar](https://github.com/runar) |
+| [Discovergy](https://github.com/olf/dashing_discovergy) | monitor your home's power consumption when using a Discovergy SmartMeter [API](https://my.discovergy.com/json/Api/help) | [Olf](https://github.com/olf) |
 | [Disqus](http://blog.seanja.com/2012/11/dashing-widget-for-disqus-comment-count/) | Display Comment Count from Disqus | [SeanJA](https://github.com/seanja) |
 | [Docker Hub](https://gist.github.com/jonasrosland/47b71cb4920fb6df1a45) | Metrics such as stars and pulls from the Docker Hub | [jonasrosland](https://github.com/jonasrosland) |
 | [Doughnut Chart](https://github.com/jorgemorgado/dashing-doughnutchart) | Simple widget to render doughnut charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
@@ -177,6 +178,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Nagios-Check_MK](https://github.com/derrybarry/nagios-check_MK) | Check_MK cpu/disk data | [Barry Tracey](https://github.com/derrybarry) |
 | [Nagios XI](https://github.com/jsinghsamuel/Dashing-Nagiosxi) | Display Overall and Detailed Host/Service Status | [Jayasingh Samuel] (https://github.com/jsinghsamuel/) |
 | [Nest](https://github.com/Eric-Gonzalez/nest-dashing-widget) | Nest thermostat data | [Eric Gonzalez] (https://github.com/Eric-Gonzalez) |
+| [netatmo](https://github.com/olf/dashing_netatmo) | measurements from your netatmo personal weather station | [Olf](https://github.com/olf) |
 | [Newrelic](https://gist.github.com/assimovt/5181244) | Newrelic metrics | [assimovt](https://github.com/assimovt) |
 | [Newrelic Insights](https://gist.github.com/jamesmoriarty/9f743c5f130e46fe497d) | Newrelic Insights Query | [jamesmoriarty](https://github.com/jamesmoriarty) |
 | [News](https://gist.github.com/iainjmitchell/5271830) | Displays the latest BBC News top stories | [Iain Mitchell](https://github.com/iainjmitchell) |
