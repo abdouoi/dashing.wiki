@@ -31,6 +31,27 @@ helpers do
 end
 ```
 
+# <a id="ipcheck"></a>Authenticating with basic IP Check
+
+Add the following to your `config.ru` file
+
+```ruby
+helpers do
+
+    def protected!
+      # Define blocked ips
+      @ips = ['127.0.0.1', '84.55.74.178', '62.97.197.98', '77.160.27.27']
+
+      # If request ip not included
+      if not @ips.include? request.ip
+        # Deny request
+        throw(:halt, [401, "Not authorized\n"])
+      end
+    end
+
+end
+```
+
 # Authenticating with Google Apps
 
 Make sure to add the following to your Gemfile.
