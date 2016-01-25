@@ -40,7 +40,7 @@ helpers do
 
     def protected!
       # Define blocked ips
-      @ips = ['127.0.0.1', '84.55.74.178', '62.97.197.98', '77.160.27.27']
+      @ips = ['127.0.0.1', 'your-ips-here']
 
       # If request ip not included
       if not @ips.include? request.ip
