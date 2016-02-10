@@ -130,7 +130,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [HAMWeather.com weather](https://gist.github.com/Brunas/ad6b7493902145b54a8c) | Extended weather widget using HAMWeather.com | [Brunas](https://github.com/Brunas) |
 | [Haproxy](https://github.com/rstruber/dashing-haproxy) | Dashboard for haproxy overall status and down hosts. | [Ryan Struber](https://github.com/rstruber) |
 | [Hatena Bookmark Favorites List](https://gist.github.com/a-know/0246e1156b391973cf8f) | Displays [Hatena Bookmark](http://b.hatena.ne.jp/) Favorites List of user you specified. | [a-know](https://github.com/a-know) |
-| [Havag Info](https://gist.github.com/Terminal21/6099738) | Displays departure times of trams and buses in Halle (Saale), Germany | [Terminal.21](http://www.terminal21.de) |
+| [Havag Info](https://gist.github.com/stefan-walluhn/8c617513b6188547a864) | Displays departure times of trams and buses in Halle (Saale), Germany | [Terminal.21](http://www.terminal21.de) |
 | [Health](https://github.com/aelse/dashing-health) | A widget to display warning and critical error counts. | [Alexander Else] (https://github.com/aelse) |
 | [Helpscout](https://gist.github.com/synoptase/1f4802bec625f65bc32f) | Displays the number of open tickets in a mailbox | [synoptase](https://github.com/synoptase) |
 | [Heroku Dynos](https://gist.github.com/robotmay/5999634) | Displays number of active Heroku dynos | [robotmay](https://github.com/robotmay) |
