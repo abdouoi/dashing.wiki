@@ -18,3 +18,12 @@ heroku apps:create myapp
 ```
 git push heroku master
 ```
+
+***
+
+### Free dyno usage notice
+Dashing relies on a history file to maintain persistence across restarts. Heroku filesystems are read-only.
+
+When your dyno idles down, because it's a free dyno, the contents of memory should be safe in the `history.yml` file -- but on Heroku they are nowhere.
+
+If you'd like to use Dashing as a storage layer for your application, it is suggested to implement the techniques described in [#330](https://github.com/Shopify/dashing/pull/330).
