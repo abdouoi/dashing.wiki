@@ -28,4 +28,4 @@ Here's [a list of awesome widgets](https://github.com/Shopify/dashing/wiki/Addit
 * [[How To: Define a data model and store history data to database]]
 
 ## Great Resources
-* [[Dashing Workshop](https://vimeo.com/95307499)
+* [Dashing Workshop](https://vimeo.com/95307499)
