@@ -293,6 +293,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Visitor Count](https://gist.github.com/mtowers/5986576) | Google Analytics visitor count (OAuth2) | [Matt Towers](https://github.com/mtowers)
 | [Visitor Count (multiple sites)](https://gist.github.com/willjohnson/6232286) | Google Analytics visitor count (OAuth2) fork to support multiple sites | [Will Johnson](https://github.com/willjohnson)
 | [Visitor Count Real Time](https://gist.github.com/robertboloc/9546339) | Google Analytics visitor count (OAuth2) fork to support real time | [Robert Boloc](https://github.com/robertboloc)
+| [VK Group](https://gist.github.com/and7ey/6a834f517791c9aa0cb5) | VK (VKontakte) widget to display group members count  | [Andrey L](https://github.com/and7ey)
 | [Weather](https://gist.github.com/davefp/4990174) | Displays weather info from Yahoo |  [David Underwood](https://github.com/davefp) |
 | [Wordpress Stats](https://gist.github.com/jonasrosland/08b5758eaa9098a81cf8) | Wordpress Stats | [jonasrosland](https://github.com/jonasrosland) |
 | [World Clock](https://gist.github.com/sklise/667cc198fa30d7f7d313) | Displays the time in another time zone | [Steve Klise](https://github.com/sklise)
