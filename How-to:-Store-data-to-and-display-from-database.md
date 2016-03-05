@@ -67,11 +67,12 @@ And even more complex code to do the same with [`Bar Chart`](https://github.com/
       redis.multi do # execute as a single transaction
         redis.lpush('values_x', rand_data)
         redis.lpush('values_y', rand_value)
+        # feel free to add more datasets values here, if required
       end
 
       data = [
         {
-          label: 'air-price',
+          label: 'dataset-label',
           fillColor: 'rgba(220,220,220,0.5)',
           strokeColor: 'rgba(220,220,220,0.8)',
           highlightFill: 'rgba(220,220,220,0.75)',
