@@ -43,6 +43,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Bitbucket Commit Counter](https://github.com/SocialbitGmbH/DashingBitBucketCommitCountWidget) | Bitbucket commit counter | [SocialbitGmbH](https://github.com/SocialbitGmbH) |
 | [Bitbucket Commit Counter (per year)](https://github.com/SocialbitGmbH/DashingBitBucketCommitYearCountWidget) | Bitbucket commit counter (per year) | [SocialbitGmbH](https://github.com/SocialbitGmbH) |
 | [Bitbucket Repository Counter](https://github.com/SocialbitGmbH/DashingBitBucketRepositoryCountWidget) | Bitbucket Repository Counter| [SocialbitGmbH](https://github.com/SocialbitGmbH) |
+| [Bitbucket Repository Statistics](https://gist.github.com/jsturdevant/15a542122b198449903d) | Displays Last Activity, Open Issues, Open Pulls, Forks, and Watchers for a given set of Bitbucket repositories. | [Jon Sturdevant](https://github.com/jsturdevant) |
 | [Bitbucket User Followers](https://gist.github.com/jeroenbegyn/5385092) | Users followers from Bitbucket | [jeroenbegyn](https://github.com/jeroenbegyn) |
 | [Broadsoft Queue Count](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e) | Call center Queue calls waiting | [Alsoongit](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e)
 | [Build Window](https://github.com/rouanw/build-window) | Displays the status of your latest CI builds and the percentage of recent builds that have passed. Supports Jenkins, TeamCity, Travis, Go CD and Bamboo. | [Rouan Wilsenach](https://github.com/rouanw) |
