@@ -324,6 +324,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [frvi/dashing](https://registry.hub.docker.com/u/frvi/dashing/) | Another Dashing in a Docker container, pretty customizable. | [frvi](https://github.com/frvi) |
 | [sinatra-cyclist](https://github.com/vrish88/sinatra_cyclist) | Cycle through multiple dashboards | [vrish88](https://github.com/vrish88/) |
 | [Switcher](https://github.com/QubitProducts/dashing-contrib/wiki/Widget:-Switcher) | Switch/cycle widgets and dashboards in periodic manner. Part of the [dashing-contrib](https://github.com/QubitProducts/dashing-contrib/) package | [juhamust](https://github.com/juhamust) @ [SC5](https://github.com/SC5) |
+| [Jenkins Statistics](https://github.com/reevoo/jenkins_statistics) | Application for gathering and displaying statistical data about [Jenkins](https://jenkins-ci.org/) builds | [Alexandru Anca](https://github.com/ionut998)|
 ## How to contribute
 
 The easiest way to share a widget is to [create a gist](https://gist.github.com/) with the required files. Be sure to include a README with some instructions on how to use it. Bonus points for including pictures or a link to a live demo.
