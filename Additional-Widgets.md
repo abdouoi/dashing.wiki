@@ -146,6 +146,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Hot Progress Bars](https://gist.github.com/yannrouillard/48cb4238f2be032c7a98) | Variant of [Progress Bars](https://gist.github.com/mdirienzo/6716905) which changes progress bars and widget's colour depending on the value of each progress bar | [Yann Rouillard](https://gist.github.com/yannrouillard/) |
 | [Hotness](https://gist.github.com/rowanu/6246149) | Changes the widget's colour depending on the value displayed | [DashboardDude](http://dashboarddude.com/) |
 | [Hotfloat](https://github.com/Dufgui/hotfloat) | Changes the widget's colour depending on the float value displayed and see evolution from last value | [Guillaume Dufour](https://github.com/Dufgui) |
+| [HSL departures](https://gist.github.com/rrudd/0388e754bdc228b15a64ac84243a5019) | A widget to show upcoming departures from desired stops in the Helsinki region | [Raoul Udd](https://github.com/rrudd) |
 | [Icescrum-widget](https://github.com/Flash-Dash/Icescrum-widget) | A widget to extract data from Icescrum and input it into a widget | [Flash-Dash](https://github.com/Flash-Dash) |
 | [Icinga Status Summary](https://gist.github.com/MWilkinson/a99df410ed9060724b24) | A widget to display the summary of Hosts/Services | [Mark Wilkinson](https://github.com/MWilkinson) |
 | [IFrame widget](https://gist.github.com/hussfelt/a6fe71ebd7cce327df29) | A widget to display an iframe on the dashboard | [Henrik Hussfelt](https://github.com/hussfelt) |
