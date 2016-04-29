@@ -245,6 +245,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Shoutbox](https://gist.github.com/georgeyord/3401cd33d5375bbac81d) _(Github [repo](https://github.com/georgeyord/dashing-shoutbox))_ | Shoutbox to share messages with Dahoboard viewers | [georgeyord](http://github.com/georgeyord)
 | [Sidekiq](https://gist.github.com/pallan/57f778cace40fd56fb4d) | Display stats for a Sidekiq Background system | [pallan](http://github.com/pallan)
 | [SirPortly tickets](https://gist.github.com/joren/6318472) | Show open tickets for a SirPortly department | [joren](http://github.com/joren)
+| [Slack User Presence](https://gist.github.com/machadolab/c948672c4a6855c48a596dd4fbbb9646) | Show Slack user presence | [machadolab](https://github.com/machadolab) |
 | [Slideshare User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/slideshare_user.rb) | Slideshare User Info (Followers, Number of Slides)| [ephigenia](https://github.com/Ephigenia) |
 | [Slide Show](https://gist.github.com/Brunas/124c8ef19f67f4ebcfff) | Slide Show with image resizing | [Brunas](https://github.com/Brunas) |
 | [SNMPGraph](https://github.com/wolfspyre/dashing-snmpgraph) | Generate graphs of SNMP datasources configurable via yaml files | [Wolfspyre](https://github.com/wolfspyre) |
