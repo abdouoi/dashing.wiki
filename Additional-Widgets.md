@@ -202,6 +202,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [PagerDuty](https://github.com/thegreenrobot/pagerduty_dashing) | Show PagerDuty incidents and on-call information | [thegreenrobot](https://github.com/thegreenrobot) |
 | [PageViews](https://gist.github.com/SeanJA/4992004) | Display the Pageviews From GA | [SeanJA](https://github.com/seanja) |
 | [Paris Velib](https://gist.github.com/jbfarez/8fd422d5e4e3d6614c72) | Retrieve the Bikes/Stands availability of Paris Velib service | [Jean Baptiste Farez](https://github.com/jbfarez) |
+| [Performance Monitor](https://github.com/Clevero/dashing-performance-monitor) | Show some stats (RAM, CPU, Network, etc.) of your linux server in a nice looking way | [Clevero](https://github.com/Clevero)
 | [Pianobar](https://gist.github.com/kylejohnson/8789893) | Display song information from Pianobar, a Pandora client | [Kyle Johnson](https://github.com/kylejohnson) |
 | [Pie chart](https://gist.github.com/stevenleeg/6273841) | Show awesome pie charts with ease | [stevenleeg](https://github.com/stevenleeg) |
 | [Pie Chart](https://github.com/jorgemorgado/dashing-piechart) | Simple widget to render pie charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
