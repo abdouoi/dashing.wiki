@@ -121,6 +121,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Google Places by location](https://gist.github.com/juan-grases/e9c340f4642ac60d39d6) | Food establishments by location using Google Places API | [juan-grases](https://github.com/juan-grases) |
 | [Google Play Market](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/google_play.rb) | Google Play Market application score and voter count| [ephigenia](https://github.com/Ephigenia) |
 | [Google Play Advanced](https://gist.github.com/tfohlmeister/5781087) | Google Play market statistics with advanced list support| [tfohlmeister](https://github.com/tfohlmeister) |
+| [Google Play Rating Widget](https://gist.github.com/imartinez/a1c8ba1137465079720588f405c08461) | Google Play  widget showing app's current rating with fancy stars and color changing background; supports multiple apps in the same job| [imartinez](https://github.com/imartinez) |
 | [Google Visualizations Column Chart](https://gist.github.com/machadolab/e12f31bf7e6a602f3229) | Draw nice column charts using Google Visualizations library| [machadolab](https://github.com/machadolab) |
 | [Google Visualizations Gauge](https://gist.github.com/machadolab/cf869c0ceb7ef8e086ff) | Draw nice gauges on the dashboard | [machadolab](https://github.com/machadolab) |
 | [Google Visualizations Line Chart](https://gist.github.com/lizer/bfb71771537e437618c8) | Draw nice line charts on the dashboard | [lizer](https://gist.github.com/lizer) |
