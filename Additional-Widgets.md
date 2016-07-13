@@ -281,6 +281,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Thruk nagios status](https://gist.github.com/exzz/11033725) | Nagios status with thruk front end | [Nicolas Leclercq](https://github.com/exzz) |
 | [Timeline](https://github.com/aysark/dashing-timeline) | A stylish vertical/horizontal timeline to display various past/upcoming dates/events | [aysark](https://github.com/aysark) |
 | [Time Since Last](https://gist.github.com/hannesfostie/5420959) | Tracks time past since the last occurrence of an event | [hannesfostie](https://github.com/hannesfostie) |
+| [Todoist](https://github.com/squeekobenelli/Todoist-Dashing-Widget) | Display completed tasks & karma from Todoist | [squeekobenelli](https://github.com/squeekobenelli) |
 | [Traffic from TomTom](https://gist.github.com/sighmin/5628306) | Ranks drivings times of routes using dynamic traffic data | [sighmin](https://github.com/sighmin) |
 | [Travis CI](https://github.com/zendesk/dashing_travisci) | Display Travis CI build status | [Zendesk](https://github.com/zendesk) |
 | [Trello](https://gist.github.com/mordonez/7091924) | Display Trello boards info | [mordonez](https://github.com/mordonez) |
@@ -292,6 +293,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Twitter Stock comments](https://gist.github.com/greedo/957ba26575b3f5e445dc) | Displays tweets from Twitter on your favorite stocks | [greedo](https://github.com/greedo) & [michaelqlarson](https://github.com/michaelqlarson) |
 | [Twitter User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/twitter_user.rb) | Twitter Followers/Following/Tweet Count | [ephigenia](https://github.com/Ephigenia) |
 | [UniFi Video](https://gist.github.com/tracstarr/a5648c0d36162c0d1a84) | Takes snapshots from your unifi video camera via NVR | [tracstarr](https://github.com/tracstarr) |
+| [Untappd](https://github.com/squeekobenelli/Untappd-Dashing-Widget) | Display stats/beers/badges from Untappd | [squeekobenelli](https://github.com/squeekobenelli) |
 | [Uptime Robot](https://gist.github.com/ChrisCrewdson/0b13460565762293cab7) | Shows a list of Uptime Robot monitors |  [Chris Crewdson](https://github.com/chriscrewdson) |
 | [Uptime Robot](https://github.com/sbaerlocher/dashing.uptimerobot) | Shows a list of Uptime Robot monitors |  [sbaerlocher](https://github.com/sbaerlocher) |
 | [US Map](https://gist.github.com/jrunge/acd98d3d550911bdc4b5) | Displays geo points in the US |  [Josh Runge](https://github.com/jrunge) |
