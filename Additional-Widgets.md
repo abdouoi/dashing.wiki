@@ -47,6 +47,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Bitbucket User Followers](https://gist.github.com/jeroenbegyn/5385092) | Users followers from Bitbucket | [jeroenbegyn](https://github.com/jeroenbegyn) |
 | [Broadsoft Queue Count](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e) | Call center Queue calls waiting | [Alsoongit](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e)
 | [Build Window](https://github.com/rouanw/build-window) | Displays the status of your latest CI builds and the percentage of recent builds that have passed. Supports Jenkins, TeamCity, Travis, Go CD and Bamboo. | [Rouan Wilsenach](https://github.com/rouanw) |
+| [Bugsnag Error Widget](https://gist.github.com/imartinez/f7ed811ea0fcecb5c4ace4c7e029cd9e) | Bugsnag errors count; supports any number of bugsnag projects and error configurations | [imartinez](https://github.com/imartinez) |
 | [Camera Widget](https://github.com/jchampy/camera-widget) | Displays and updates static jpeg images from IP security cameras | [Jake Champlin](https://github.com/jchampy) |
 | [Campaign Monitor Widget](https://github.com/Garrettogrady/dashing-CampaignMonitor) | Mail stats from Campaign Monitor | [Garrett O'Grady](https://github.com/garrettogrady) |
 | [Canada Map](https://gist.github.com/jrunge/e69c573adbd571696458) | Displays geo points in Canada |  [Josh Runge](https://github.com/jrunge) |
@@ -122,7 +123,8 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Google Places by location](https://gist.github.com/juan-grases/e9c340f4642ac60d39d6) | Food establishments by location using Google Places API | [juan-grases](https://github.com/juan-grases) |
 | [Google Play Market](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/google_play.rb) | Google Play Market application score and voter count| [ephigenia](https://github.com/Ephigenia) |
 | [Google Play Advanced](https://gist.github.com/tfohlmeister/5781087) | Google Play market statistics with advanced list support| [tfohlmeister](https://github.com/tfohlmeister) |
-| [Google Play Rating Widget](https://gist.github.com/imartinez/a1c8ba1137465079720588f405c08461) | Google Play  widget showing app's current rating with fancy stars and color changing background; supports multiple apps in the same job| [imartinez](https://github.com/imartinez) |
+| [Google Play Rating](https://gist.github.com/imartinez/a1c8ba1137465079720588f405c08461) | Google Play  widget showing app's current rating with fancy stars and color changing background; supports multiple apps in the same job | [imartinez](https://github.com/imartinez) |
+| [Google Play Reviews](https://gist.github.com/imartinez/ea33735d7142ef1261a4c858b1d0e487) | Google Play  widget showing app's latest user reviews with fancy stars and color changing background; supports multiple apps an N number of reviews | [imartinez](https://github.com/imartinez) |
 | [Google Visualizations Column Chart](https://gist.github.com/machadolab/e12f31bf7e6a602f3229) | Draw nice column charts using Google Visualizations library| [machadolab](https://github.com/machadolab) |
 | [Google Visualizations Gauge](https://gist.github.com/machadolab/cf869c0ceb7ef8e086ff) | Draw nice gauges on the dashboard | [machadolab](https://github.com/machadolab) |
 | [Google Visualizations Line Chart](https://gist.github.com/lizer/bfb71771537e437618c8) | Draw nice line charts on the dashboard | [lizer](https://gist.github.com/lizer) |
