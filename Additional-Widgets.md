@@ -327,6 +327,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Zendesk View Counts](https://gist.github.com/Skeyelab/9bc044bc7f68aa365157) | Show counts from any number of Zendesk views | [Eric Dahl](https://github.com/Skeyelab) |
 | [Zenoss](https://github.com/lbischof/dashing-zenoss) | Shows Zenoss events | [lbischof](https://github.com/lbischof) |
 | [Scoverage](https://gist.github.com/Pritesh-Patel/b94cf564c8fcba43b013) | Show scoverage percentage from jenkins | [Pritesh Patel](https://gist.github.com/Pritesh-Patel)
+| [MongoDb Statistics](https://github.com/amalfra/dashing-mongo) | MongoDb widgets to display status about [MongoDb](https://mongodb.com/) server | [Amal Francis](https://github.com/amalfra)|
 ## Other Third Party Tools
 
 | Name       | Description |     Author     |
