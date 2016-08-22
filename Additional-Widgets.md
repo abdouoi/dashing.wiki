@@ -8,13 +8,57 @@ If the widget is in a gist file, you can use the Dashing command `dashing instal
 
 _Note: These widgets are maintained by third party authors. If you have any issues, please contact them._
 
+## Multi-Purpose widgets
+| Name       | Description |     Author     |
+|------------|-------------|--------------|
+| [Analog Clock Beautiful](https://github.com/jorgemorgado/dashing-analog-clock) | A beautiful and scalable analog clock | [Jorge Morgado](https://github.com/jorgemorgado) |
+| [Analog Clock](https://gist.github.com/YuriKazakov/c85f8cbde7235105dd16)| An analog clock to display the current time| [Jonas Schmidt](https://github.com/YuriKazakov) |
+| [Bar Chart](https://github.com/jorgemorgado/dashing-barchart) | Simple widget to render bar charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
+| [Big Image](https://gist.github.com/jwalton/7916168) | Scale an image to fit in the widget | [Benbria](https://github.com/benbria) |
+| [Chartjs Charts](https://gist.github.com/tywhang/b4a67180da816eb0695f) | Easily add Charts into Dashing with Chartjs (Line, Bar, Radar, Polar Area, Pie, Doughnut) | [Ted Whang](https://github.com/tywhang/) |
+| [Countdown](https://gist.github.com/ruleb/5353056) | Countdown widget | [Ruleb](https://github.com/ruleb) |
+| [Countdown. REVISED EDITION!!!!](https://gist.github.com/ioangogo/7b9208d0ef41c90ec322/) | A revised version of ruleb's countdown widget, that for some reason removed the widget when there was 1 hour left. | [ioangogo](https://github.com/ioangogo). Forked from [Ruleb](https://github.com/ruleb) |
+| [Doughnut Chart](https://github.com/jorgemorgado/dashing-doughnutchart) | Simple widget to render doughnut charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
+| [Dynamic Map](https://gist.github.com/SaMnCo/40619c7df84c873621e2) | Dynamically plots a Google Heatmap | [SaMnCo](https://github.com/SaMnCo) |
+| [FullPie chart](https://gist.github.com/mattia72/8168893) | Show awesome pie charts with ease | [mattia72](https://github.com/mattia72) |
+| [Fullscreen Mode](https://gist.github.com/tylermauthe/75e70a7bc4ae7c237453) | Hotkey for Fullscreen Mode | [tylermauthe](https://github.com/tylermauthe) |
+| [Google Maps](https://github.com/andmcgregor/dashing-map) | Google Map widget with custom colors | [andmcgregor](https://github.com/andmcgregor) |
+| [Google Visualizations Column Chart](https://gist.github.com/machadolab/e12f31bf7e6a602f3229) | Draw nice column charts using Google Visualizations library| [machadolab](https://github.com/machadolab) |
+| [Google Visualizations Gauge](https://gist.github.com/machadolab/cf869c0ceb7ef8e086ff) | Draw nice gauges on the dashboard | [machadolab](https://github.com/machadolab) |
+| [Google Visualizations Line Chart](https://gist.github.com/lizer/bfb71771537e437618c8) | Draw nice line charts on the dashboard | [lizer](https://gist.github.com/lizer) |
+| [Google Visualizations Pie Chart](https://gist.github.com/machadolab/b6929c1b913a9f62b12a) | Draw nice pie charts on the dashboard | [machadolab](https://github.com/machadolab) |
+| [Health](https://github.com/aelse/dashing-health) | A widget to display warning and critical error counts. | [Alexander Else] (https://github.com/aelse) |
+| [Hot Status](https://gist.github.com/yannrouillard/796fe74d4cbf0cf42f47) | Changes the widget's colour depending on the status text displayed (Ok, Warning...) | [Yann Rouillard](https://gist.github.com/yannrouillard/) |
+| [Hot Progress Bars](https://gist.github.com/yannrouillard/48cb4238f2be032c7a98) | Variant of [Progress Bars](https://gist.github.com/mdirienzo/6716905) which changes progress bars and widget's colour depending on the value of each progress bar | [Yann Rouillard](https://gist.github.com/yannrouillard/) |
+| [Hotness](https://gist.github.com/rowanu/6246149) | Changes the widget's colour depending on the value displayed | [DashboardDude](http://dashboarddude.com/) |
+| [Hotfloat](https://github.com/Dufgui/hotfloat) | Changes the widget's colour depending on the float value displayed and see evolution from last value | [Guillaume Dufour](https://github.com/Dufgui) |
+| [IFrame widget](https://gist.github.com/hussfelt/a6fe71ebd7cce327df29) | A widget to display an iframe on the dashboard 
+| [JQPlot Meter for Dashing](https://gist.github.com/ilikenwf/c54cd6709a769dd53b66) | Allows use of the JQPlot meter widget. More JQPlot widgets coming soon. | [ilikenwf](https://github.com/ilikenwf) |
+| [Line Chart](https://github.com/jorgemorgado/dashing-linechart) | Simple widget to render line charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
+| [Music Player](https://gist.github.com/akalyaev/6397587) | Dashing widget to play music. Awesome, right?! | [Anton Kalyaev](https://github.com/akalyaev) |
+| [Ntile](https://gist.github.com/PareidoliaX/6757706) | Takes any timestamped data feed and displays the value for the current day (or defined time period) in statistical context. | [PareidoliaX](https://gist.github.com/PareidoliaX) |
+| [Pie chart](https://gist.github.com/stevenleeg/6273841) | Show awesome pie charts with ease | [stevenleeg](https://github.com/stevenleeg) |
+| [Pie Chart](https://github.com/jorgemorgado/dashing-piechart) | Simple widget to render pie charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
+| [Polar Chart](https://github.com/jorgemorgado/dashing-polarchart) | Simple widget to render polar charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
+| [Radar Chart](https://github.com/jorgemorgado/dashing-radarchart) | Simple widget to render radar charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
+| [Rickshaw Graph](https://gist.github.com/jwalton/6614023) | Drop-in replacement for the built in Graph widget | [Benbria](https://github.com/benbria) |
+| [RSS Feeds](https://gist.github.com/toddq/5422482) | Display multiple RSS news feeds. | [toddq](https://github.com/toddq) |
+| [RSS Feeds (Updated)](https://gist.github.com/rdempsey/8a8c98848f147d6d3a1a) | Display multiple RSS news feeds. | [Robert Dempsey](https://github.com/rdempsey) |
+| [Slide Show](https://gist.github.com/Brunas/124c8ef19f67f4ebcfff) | Slide Show with image resizing | [Brunas](https://github.com/Brunas) |
+| [Sparkline](https://gist.github.com/jorgemorgado/26068a72540619a4d4ec) | Display a sparkline chart together with current value and the percentage difference (from the previous value), pretty much like the Number widget | [Jorge Morgado](https://github.com/jorgemorgado) |
+| [Table] (https://gist.github.com/nick123pig/9c7cb3030f63ad10e517) | HTML table widget | [Nick Stocchero] (https://github.com/nick123pig) |
+| [Timeline](https://github.com/aysark/dashing-timeline) | A stylish vertical/horizontal timeline to display various past/upcoming dates/events | [aysark](https://github.com/aysark) |
+| [Time Since Last](https://gist.github.com/hannesfostie/5420959) | Tracks time past since the last occurrence of an event | [hannesfostie](https://github.com/hannesfostie) |
+| [Twelve Hour Clock](https://gist.github.com/jpo/6e2f80b4812c5b9474f3) | Displays the current time as a 12-hour clock. | [jpo](https://github.com/jpo)|
+| [World Clock](https://gist.github.com/sklise/667cc198fa30d7f7d313) | Displays the time in another time zone | [Steve Klise](https://github.com/sklise)
+| [World Clock](https://gist.github.com/weilu/7688343) | Displays time at multiple locations |  [Wei Lu](https://github.com/weilu) |
+
+## Specialized widgets
 | Name       | Description |     Author     |
 |------------|-------------|--------------|
 | [Aare Temperature](https://github.com/lbischof/dashing-aare-temperatur) | Displays the current temperature of the swiss Aare river | [lbischof](https://github.com/lbischof) |
 | [Advent Calendar](https://github.com/BlackPepperSoftware/dashing-advent) | Displays advent images in December in front of a snowy background | [matthewgerrard](https://github.com/matthewgerrard) @ [Black Pepper](https://github.com/BlackPepperSoftware)|
 | [Airbrake](https://github.com/ParkWhiz/dashing-airbrake) | Count of unresolved errors for Airbrake projects | [mstratman](https://github.com/mstratman) @ [ParkWhiz](https://github.com/ParkWhiz)
-| [Analog Clock](https://gist.github.com/YuriKazakov/c85f8cbde7235105dd16)| An analog clock to display the current time| [Jonas Schmidt](https://github.com/YuriKazakov) |
-| [Analog Clock Beautiful](https://github.com/jorgemorgado/dashing-analog-clock) | A beautiful and scalable analog clock | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [Android Google Play Dashing Widget](https://gist.github.com/x2on/7007757c222aacbd102b) | Dashing Widget for displaying current Google Play Ratings| [Felix Schulze](https://github.com/x2on) @ [AutoScout24](https://github.com/AutoScout24) |
 | [Android Google Play Market](https://gist.github.com/eckolancer/48625c07d1820c875f75) | Android Google Play Market application score and voter count| [Chris Barry](https://github.com/Eckolancer) |
 | [AppFigures Widget](https://github.com/tomvars/dashing-appfigures) | Get information from the AppFigures API into your dashboard| [Thomas Varsavsky](https://github.com/tomvars) |
@@ -35,11 +79,9 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Badge Overflow: Unearned Badges](https://gist.github.com/sharplet/6474970) | Calculates progress towards unearned Stack Overflow badges | [Adam](https://github.com/sharplet) & [Stephanie Sharp](https://github.com/stephsharp) |
 | [Badge Overflow: User Profile](https://gist.github.com/stephsharp/6484136) | Displays user profile info for Stack Exchange sites, including reputation and number of awarded badges | [Adam](https://github.com/sharplet) & [Stephanie Sharp](https://github.com/stephsharp) |
 | [Bamboo Plan Status](https://gist.github.com/gavinbunney/10617832) | Atlassian Bamboo plan build status | [Gavin Bunney](https://github.com/gavinbunney) |
-| [Bar Chart](https://github.com/jorgemorgado/dashing-barchart) | Simple widget to render bar charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [BART Departures](https://gist.github.com/cannuk/589d7d4dcbefc3af024e) | BART Departure information filtered by station | [Sean Neden](https://github.com/cannuk) |
 | [B-Cycle Bikes Available](https://gist.github.com/stephenyeargin/7678371) | Get bikes and docks available for B-cycle (bike sharing service) | [Stephen](https://github.com/stephenyeargin) |
 | [Betaseries](https://github.com/a5e/dashing-betaseries) | tv-shows airing next retrieved from betaseries | [Antoine](https://github.com/a5e) |
-| [Big Image](https://gist.github.com/jwalton/7916168) | Scale an image to fit in the widget | [Benbria](https://github.com/benbria) |
 | [Bitbucket Commit Counter](https://github.com/SocialbitGmbH/DashingBitBucketCommitCountWidget) | Bitbucket commit counter | [SocialbitGmbH](https://github.com/SocialbitGmbH) |
 | [Bitbucket Commit Counter (per year)](https://github.com/SocialbitGmbH/DashingBitBucketCommitYearCountWidget) | Bitbucket commit counter (per year) | [SocialbitGmbH](https://github.com/SocialbitGmbH) |
 | [Bitbucket Repository Counter](https://github.com/SocialbitGmbH/DashingBitBucketRepositoryCountWidget) | Bitbucket Repository Counter| [SocialbitGmbH](https://github.com/SocialbitGmbH) |
@@ -53,7 +95,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Canada Map](https://gist.github.com/jrunge/e69c573adbd571696458) | Displays geo points in Canada |  [Josh Runge](https://github.com/jrunge) |
 | [Capital Bikeshare](https://gist.github.com/dbryant4/7794245) | Get bikes and docks available for Capital Bikeshare (Cabi) | [Derrick Bryant](https://github.com/dbryant4) |
 | [Catchpoint® Systems](https://gist.github.com/jbfarez/f94cc23a6e8c7f1f1328) | Display the response time and availability of your Website based on [Catchpoint monitoring tool](http://www.catchpoint.com/) | [Jean Baptiste Farez](https://github.com/jbfarez) |
-| [Chartjs Charts](https://gist.github.com/tywhang/b4a67180da816eb0695f) | Easily add Charts into Dashing with Chartjs (Line, Bar, Radar, Polar Area, Pie, Doughnut) | [Ted Whang](https://github.com/tywhang/) |
 | [Chuck Norris Facts](https://gist.github.com/windowfinn/f8c35551138babcc3e9e) | Internet Chuck Norris Database Fact Generator Job | [WindowFinn](https://gist.github.com/windowfinn) |
 | [CircleCI](https://gist.github.com/petehamilton/5494978) | Circle CI Project Build Status | [Pete Hamilton](https://github.com/petehamilton) |
 | [CircleCI (List)](https://gist.github.com/petehamilton/5494590) | Circle CI Project Build Statuses | [Pete Hamilton](https://github.com/petehamilton) |
@@ -67,16 +108,12 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Coderwall Rank](https://gist.github.com/mathias/7293278) | Show your team's Coderwall rank | [mathias](https://github.com/mathias) |
 | [Confluence Calendar](https://gist.github.com/rahulsom/350f00cd49c782157ee4) | Show confluence calendar's events | [Rahul Somasunderam](https://github.com/rahulsom) |
 | [Constant Contact](https://gist.github.com/jonasrosland/067d8c80168258013c67) | Show the number of subscribers for your distribution lists | [jonasrosland](https://github.com/jonasrosland) |
-| [Countdown](https://gist.github.com/ruleb/5353056) | Countdown widget | [Ruleb](https://github.com/ruleb) |
-| [Countdown. REVISED EDITION!!!!](https://gist.github.com/ioangogo/7b9208d0ef41c90ec322/) | A revised version of ruleb's countdown widget, that for some reason removed the widget when there was 1 hour left. | [ioangogo](https://github.com/ioangogo). Forked from [Ruleb](https://github.com/ruleb) |
 | [Daily Dilbert](https://gist.github.com/7025094) | Daily Dilbert strip retrieved from http://www.dilbert.com | [Brunas](https://github.com/Brunas) |
 | [Daily XKCD](https://gist.github.com/matt-snider/fd453f2c31a9d0131c52) | Daily XKCD comic retrieved from http://xkcd.com/ | [matt-snider](https://github.com/matt-snider) |
 | [Desk.com Case Count](https://gist.github.com/runar/8927307) | Get the number of cases in your Desk.com account, using their [API](http://dev.desk.com) | [Runar](https://github.com/runar) |
 | [Discovergy](https://github.com/olf/dashing_discovergy) | monitor your home's power consumption when using a Discovergy SmartMeter [API](https://my.discovergy.com/json/Api/help) | [Olf](https://github.com/olf) |
 | [Disqus](http://blog.seanja.com/2012/11/dashing-widget-for-disqus-comment-count/) | Display Comment Count from Disqus | [SeanJA](https://github.com/seanja) |
 | [Docker Hub](https://gist.github.com/jonasrosland/47b71cb4920fb6df1a45) | Metrics such as stars and pulls from the Docker Hub | [jonasrosland](https://github.com/jonasrosland) |
-| [Doughnut Chart](https://github.com/jorgemorgado/dashing-doughnutchart) | Simple widget to render doughnut charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
-| [Dynamic Map](https://gist.github.com/SaMnCo/40619c7df84c873621e2) | Dynamically plots a Google Heatmap | [SaMnCo](https://github.com/SaMnCo) |
 | [EC2 CloudWatch](https://gist.github.com/jwalton/6614087) | CloudWatch stats in Dashing | [Benbria](https://github.com/benbria) |
 | [Errbit](https://github.com/kevintuhumury/dashing-errbit) | Displays the unresolved errors from the projects you've specified on your Errbit server | [kevintuhumury](https://github.com/kevintuhumury) |
 | [Exchange Free/Busy Data](https://gist.github.com/maclennann/b084fa409966f22badaf) | Displays whether a user is free or busy (or soon to be) in their Exchange calendar. | [Norm MacLennan](https://github.com/maclennann) |
@@ -96,8 +133,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [FreeSwitch](https://gist.github.com/mestizo/2b283adcd7542ca90d95a06b928de483) | Display Freeswitch Statistics | [Mestizo](https://github.com/mestizo) |
 | [Freshdesk Dash](https://gist.github.com/kazekent/8684313)| Display a short list of Freshdesk users with the most tickets assigned. | [Kent Dahl](https://github.com/kazekent) |
 | [FridayBeer](https://gist.github.com/mr-deamon/10736460) | Show your need for a friday-afternoon beer | [mr-deamon](https://github.com/mr-deamon)
-| [FullPie chart](https://gist.github.com/mattia72/8168893) | Show awesome pie charts with ease | [mattia72](https://github.com/mattia72) |
-| [Fullscreen Mode](https://gist.github.com/tylermauthe/75e70a7bc4ae7c237453) | Hotkey for Fullscreen Mode | [tylermauthe](https://github.com/tylermauthe) |
 | [GitHub Next Milestone](https://gist.github.com/jwalton/6499159) | Show next GitHub Milestone and due date | [Benbria](https://github.com/benbria) |
 | [GitHub Next Milestone (multiple projects)](https://github.com/DefactoSoftware/dashing-widgets/tree/master/github_milestone) | Show next GitHub Milestone and due date for multiple projects | [Jurre](https://github.com/jurre) |
 | [GitHub Organization News Feed](https://gist.github.com/kimh/8894101) | Display your organization's activities and events | [kimh](https://github.com/kimh) |
@@ -116,7 +151,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Google Calendar] (https://gist.github.com/jmb/33ae3a33d6e8dbffd102) | Google Calendar events widget which uses API v3 to allow access to private calendars | [jmb](https://github.com/jmb) |
 | [Google Calendar] (https://gist.github.com/jsyeo/39d3fde3afbffdd31093) | Google Calendar events widget that fetches events from the calendar's private address | [Jason Yeo](https://github.com/jsyeo) |
 | [Google Calendar Attendees] (https://gist.github.com/blackjid/2f0b6010d6ffab479d61) | Google Calendar event attendees widget | [blackjid](https://github.com/blackjid) @ [platanus](https://github.com/platanus) |
-| [Google Maps](https://github.com/andmcgregor/dashing-map) | Google Map widget with custom colors | [andmcgregor](https://github.com/andmcgregor) |
 | [Google Spreadsheet](https://gist.github.com/a-know/e0ad37c2e137d2da0916) | Get and Show cell's value of Google Spreadsheet | [a-know](https://github.com/a-know) |
 | [Google Spreadsheet Widget](https://github.com/mtempel/spreadsheetDemo) | Shows a complete spreadsheet in your dashboard | [mtempel](https://github.com/mtempel) |
 | [Google Traffic Map](https://github.com/wolfspyre/dashing-trafficmap) | Google Map widget to display traffic for a given lat/long | [wolfspyre](https://github.com/wolfspyre) |
@@ -125,10 +159,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Google Play Advanced](https://gist.github.com/tfohlmeister/5781087) | Google Play market statistics with advanced list support| [tfohlmeister](https://github.com/tfohlmeister) |
 | [Google Play Rating](https://gist.github.com/imartinez/a1c8ba1137465079720588f405c08461) | Google Play  widget showing app's current rating with fancy stars and color changing background; supports multiple apps in the same job | [imartinez](https://github.com/imartinez) |
 | [Google Play Reviews](https://gist.github.com/imartinez/ea33735d7142ef1261a4c858b1d0e487) | Google Play  widget showing app's latest user reviews with fancy stars and color changing background; supports multiple apps an N number of reviews | [imartinez](https://github.com/imartinez) |
-| [Google Visualizations Column Chart](https://gist.github.com/machadolab/e12f31bf7e6a602f3229) | Draw nice column charts using Google Visualizations library| [machadolab](https://github.com/machadolab) |
-| [Google Visualizations Gauge](https://gist.github.com/machadolab/cf869c0ceb7ef8e086ff) | Draw nice gauges on the dashboard | [machadolab](https://github.com/machadolab) |
-| [Google Visualizations Line Chart](https://gist.github.com/lizer/bfb71771537e437618c8) | Draw nice line charts on the dashboard | [lizer](https://gist.github.com/lizer) |
-| [Google Visualizations Pie Chart](https://gist.github.com/machadolab/b6929c1b913a9f62b12a) | Draw nice pie charts on the dashboard | [machadolab](https://github.com/machadolab) |
 | [Graphite Metrics Widget](https://github.com/edasque/graphite-text-widget) | Displays Graphite metric via text, changerate & sparkline widget | [edasque](https://github.com/edasque) |
 | [Graphite Gauge Widget](https://github.com/kassi/dashing-graphite-gauge-widget) | Displays Graphite gauge values with sparkline | [Karsten Silkenbäumer](https://github.com/kassi) |
 | [Graphite Graphs](https://gist.github.com/joerayme/5934555) | Displays Graphite graph images and auto-resizes and refreshes them | [joerayme](https://github.com/joerayme) |
@@ -140,21 +170,16 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Haproxy](https://github.com/rstruber/dashing-haproxy) | Dashboard for haproxy overall status and down hosts. | [Ryan Struber](https://github.com/rstruber) |
 | [Hatena Bookmark Favorites List](https://gist.github.com/a-know/0246e1156b391973cf8f) | Displays [Hatena Bookmark](http://b.hatena.ne.jp/) Favorites List of user you specified. | [a-know](https://github.com/a-know) |
 | [Havag Info](https://gist.github.com/stefan-walluhn/8c617513b6188547a864) | Displays departure times of trams and buses in Halle (Saale), Germany | [Terminal.21](http://www.terminal21.de) |
-| [Health](https://github.com/aelse/dashing-health) | A widget to display warning and critical error counts. | [Alexander Else] (https://github.com/aelse) |
 | [Helpscout](https://gist.github.com/synoptase/1f4802bec625f65bc32f) | Displays the number of open tickets in a mailbox | [synoptase](https://github.com/synoptase) |
 | [Heroku Dynos](https://gist.github.com/robotmay/5999634) | Displays number of active Heroku dynos | [robotmay](https://github.com/robotmay) |
 | [Heroku Status](https://gist.github.com/bhankus/6828887) | Shows Heroku status | [bhankus](https://gist.github.com/bhankus) |
 | [Hipchat User Presence](https://gist.github.com/machadolab/4f67d88ec6e31dbc11ec) | Show hipchat user presence state | [machadolab](https://gist.github.com/machadolab) |
 | [HockeyApp](https://gist.github.com/x2on/eb33c56213db3771cd01) | Dashing Widget for displaying HockeyApp App Crashes. | [x2on](https://github.com/x2on) @ [AutoScout24](https://github.com/AutoScout24) |
 | [Honeybadger Errors](https://gist.github.com/bhankus/6828496) | Displays top Honeybadger errors | [bhankus](https://gist.github.com/bhankus) |
-| [Hot Status](https://gist.github.com/yannrouillard/796fe74d4cbf0cf42f47) | Changes the widget's colour depending on the status text displayed (Ok, Warning...) | [Yann Rouillard](https://gist.github.com/yannrouillard/) |
-| [Hot Progress Bars](https://gist.github.com/yannrouillard/48cb4238f2be032c7a98) | Variant of [Progress Bars](https://gist.github.com/mdirienzo/6716905) which changes progress bars and widget's colour depending on the value of each progress bar | [Yann Rouillard](https://gist.github.com/yannrouillard/) |
-| [Hotness](https://gist.github.com/rowanu/6246149) | Changes the widget's colour depending on the value displayed | [DashboardDude](http://dashboarddude.com/) |
-| [Hotfloat](https://github.com/Dufgui/hotfloat) | Changes the widget's colour depending on the float value displayed and see evolution from last value | [Guillaume Dufour](https://github.com/Dufgui) |
 | [HSL departures](https://gist.github.com/rrudd/0388e754bdc228b15a64ac84243a5019) | A widget to show upcoming departures from desired stops in the Helsinki region | [Raoul Udd](https://github.com/rrudd) |
 | [Icescrum-widget](https://github.com/Flash-Dash/Icescrum-widget) | A widget to extract data from Icescrum and input it into a widget | [Flash-Dash](https://github.com/Flash-Dash) |
 | [Icinga Status Summary](https://gist.github.com/MWilkinson/a99df410ed9060724b24) | A widget to display the summary of Hosts/Services | [Mark Wilkinson](https://github.com/MWilkinson) |
-| [IFrame widget](https://gist.github.com/hussfelt/a6fe71ebd7cce327df29) | A widget to display an iframe on the dashboard | [Henrik Hussfelt](https://github.com/hussfelt) |
+| [Henrik Hussfelt](https://github.com/hussfelt) |
 | [In/Out Board](https://gist.github.com/jpreardon/d84a933bfa6e861bcfe8) | A very, very simple in/out board widget | [JP Reardon](http://jpreardon.com/) |
 | [Inspirational Quotes](https://gist.github.com/mlota/85fe8c76f5fa34b51a76) | Simple widget to display a random inspirational quote | [Mel Lota](https://github.com/mlota) |
 | [Instagram by Location](https://gist.github.com/mjamieson/5278790) | Displays Instagram Photos based on location | [mjamieson](https://github.com/mjamieson) |
@@ -166,14 +191,12 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Jenkins Build Status Traffic Light](https://github.com/servebox/jenkins_traffic_light_dashing_widget) | Displays Jenkins built status as a traffic light.  | [ServeBox](https://github.com/servebox) |
 | [Jenkins Last Commit](https://gist.github.com/kalenwatermeyer/9307200) | Displays information about last SCM commit for a Jenkins job | [kalenwatermeyer](https://gist.github.com/kalenwatermeyer) |
 | [Jenkins Test coverage](https://gist.github.com/akalyaev/6391422) | Displays information about test coverage of your Jenkins build | [Anton Kalyaev](https://github.com/akalyaev) |
-| [JQPlot Meter for Dashing](https://gist.github.com/ilikenwf/c54cd6709a769dd53b66) | Allows use of the JQPlot meter widget. More JQPlot widgets coming soon. | [ilikenwf](https://github.com/ilikenwf) |
 | [KACE K1000 Ticket Counter](https://gist.github.com/pwyliu/9633826) | Shows open ticket count for the KACE K1000 service desk | [Paul Liu](https://github.com/pwyliu) |
 | [Klout Score](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/klout_score.rb) | Klout Score | [ephigenia](https://github.com/Ephigenia) |
 | [KVB next trains](https://gist.github.com/bascht/6081707) | Show the next KVB Trains from a station next to you | [bascht](https://github.com/bascht) |
 | [LastFM](https://github.com/craigcoles/lastfm-widget) | Display the most recently played or currently playing track | [Craig Coles](https://github.com/craigcoles/) |
 | [Libraryh3lp](https://gist.github.com/visibilityspots/ae32dc897e83980e16f6) | Show the state of some libraryh3lp chat group and users | [visibilityspots](https://github.com/visibilityspots/) |
 | [Librato Metrics](https://gist.github.com/mtowers/8324021) | Create a graph based on metrics reported by [Librato](https://metrics.librato.com/) | [Matt Towers](https://github.com/mtowers)
-| [Line Chart](https://github.com/jorgemorgado/dashing-linechart) | Simple widget to render line charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [LiveChat Agents](https://gist.github.com/incarnate/40b38ae3e350f71f88c5) | Displays stats about [LiveChat](http://www.livechatinc.com/) agents | [John C](https://github.com/incarnate) |
 | [LiveChat Visitors](https://gist.github.com/incarnate/219f3386f4d03eb56739) | Displays stats about [LiveChat](http://www.livechatinc.com/) visitors | [John C](https://github.com/incarnate) |
 | [Load Averages](https://gist.github.com/gregology/5196609) | Load Averages for *nix servers | [Gregology](https://github.com/gregology) |
@@ -183,7 +206,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Mandrill Daily Sent Mail Count](https://gist.github.com/VanessaHenderson/58217fcddb82eee2f843) | Compares mail sent today  with mail sent yesterday | [VanessaH](https://github.com/VanessaHenderson) |
 | [Memegenerator](https://gist.github.com/wildekek/f38f6184c9f82fefb200) | Display meme generator images | [wildekek](https://github.com/wildekek) |
 | [MixPanel Event Total](https://gist.github.com/ilyakatz/6175747) | Display total number of events from MixPanel  | [Ilya Katz](https://github.com/ilyakatz) |
-| [Music Player](https://gist.github.com/akalyaev/6397587) | Dashing widget to play music. Awesome, right?! | [Anton Kalyaev](https://github.com/akalyaev) |
 | [MyWind](https://gist.github.com/simoneb/9041024) | Displays information about your Italian Wind mobile contract (SMS, voice minutes, data, ...) | [Simone Busoli] (https://github.com/simoneb) |
 | [MQTT](https://gist.github.com/jmb/ac36d16a5180c3d2032a) | Dashing job to subscribe to [MQTT](http://mqtt.org) data | [jmb](https://github.com/jmb) |
 | [Nagios](https://github.com/aelse/dashing-nagios) | Nagios warning and error counts | [Alexander Else] (https://github.com/aelse) |
@@ -196,7 +218,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [News](https://gist.github.com/iainjmitchell/5271830) | Displays the latest BBC News top stories | [Iain Mitchell](https://github.com/iainjmitchell) |
 | [New York Subway](https://github.com/excepttheweasel/dashing-mta) | Displays the New York subway status from the MTA | [John Barker](https://github.com/excepttheweasel) |
 | [Nike+](https://github.com/danillotuhumury/nikeplus-dashing-widget) | Displays data of your last Nike+ activity | [danillotuhumury](https://github.com/danillotuhumury) |
-| [Ntile](https://gist.github.com/PareidoliaX/6757706) | Takes any timestamped data feed and displays the value for the current day (or defined time period) in statistical context. | [PareidoliaX](https://gist.github.com/PareidoliaX) |
 | [Number Status Service](https://gist.github.com/andrescolodrero/0ce0821fedca00d8a886) | Display Service Status and values | [andrescolodrero](https://gist.github.com/andrescolodrero) |
 | [OctoPrint](https://github.com/wolfspyre/dashing-octoprint) | Display stats from [OctoPrint](http://octoprint.org) | [Wolfspyre](https://github.com/wolfspyre) |
 | [OpsGenie Unacknowledged Alerts](https://gist.github.com/dragonai/83cf1aed44124ce7ac04) | Indicates whether there are any unacknowledged OpsGenie alerts | [Shehmeer Jiwani](https://github.com/dragonai) |
@@ -208,8 +229,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Paris Velib](https://gist.github.com/jbfarez/8fd422d5e4e3d6614c72) | Retrieve the Bikes/Stands availability of Paris Velib service | [Jean Baptiste Farez](https://github.com/jbfarez) |
 | [Performance Monitor](https://github.com/Clevero/dashing-performance-monitor) | Show some stats (RAM, CPU, Network, etc.) of your linux server in a nice looking way | [Clevero](https://github.com/Clevero)
 | [Pianobar](https://gist.github.com/kylejohnson/8789893) | Display song information from Pianobar, a Pandora client | [Kyle Johnson](https://github.com/kylejohnson) |
-| [Pie chart](https://gist.github.com/stevenleeg/6273841) | Show awesome pie charts with ease | [stevenleeg](https://github.com/stevenleeg) |
-| [Pie Chart](https://github.com/jorgemorgado/dashing-piechart) | Simple widget to render pie charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [Pingdom](https://gist.github.com/james/5670035) | Displays a list of Pingdom statuses | [james](https://github.com/james) |
 | [Pingdom bundle](https://github.com/Edools/dashing-pingdom) | Bundle of Pingdom widgets including status and uptime | [Rafael Carvalho](https://github.com/carvalhorafael) |
 | [Pingdom Uptime](https://github.com/pydubreucq/dashing-pingdom-uptime) | Displays the mean of all or part uptime probes | [pydubreucq](https://github.com/pydubreucq) |
@@ -217,12 +236,10 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Pivotal Tracker Burndown](https://gist.github.com/6194375) | Pivotal Tracker current iteration's burndown | [gaelrottier](https://github.com/gaelrottier) |
 | [Pivotal Tracker Iteration](https://gist.github.com/marcus/6015881) | Pivotal Tracker Iteration Stats | [marcus](https://github.com/marcus) |
 | [Pivotal Tracker Velocity](https://github.com/ParkWhiz/dashing-pivotal-velocity) | Velocity graphs for Pivotal Tracker projects. | [mstratman](https://github.com/mstratman) @ [ParkWhiz](https://github.com/ParkWhiz)
-| [Polar Chart](https://github.com/jorgemorgado/dashing-polarchart) | Simple widget to render polar charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [PRTG](https://github.com/sbaerlocher/dashing.prtg) | Shows downs, downs (acknowledgeds) and warnings from [prtg](https://www.paessler.com/prtg). | [sbaerlocher](https://github.com/sbaerlocher) |
 | [Puppet Dashboard](https://gist.github.com/tolleiv/c695b22a12259f0809f8) | Puppet Dashboard port | [tolleiv](https://github.com/tolleiv) |
 | [PuppetDB Stats](https://gist.github.com/bitflingr/a49981b299dff184c04a) | PuppetDB Stats | [bitflingr](https://github.com/bitflingr) |
 | [PuppetDB Stats HTTPS](https://gist.github.com/pszypowicz/bc07528ed7ae79bf49aa) | PuppetDB Stats (HTTPS) | [pszypowicz](https://github.com/pszypowicz) |
-| [Radar Chart](https://github.com/jorgemorgado/dashing-radarchart) | Simple widget to render radar charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [RandomAww](https://gist.github.com/chelsea/5641535) | Display a random cute picture | [chelsea](https://github.com/chelsea) |
 | [Random Reddit](https://gist.github.com/bennycwong/5ee7a3788cf219484880) | Display a random picture from subreddit | [bennycwong](https://github.com/bennycwong) |
 | [Reddit](https://gist.github.com/kevinquillen/5695037) | Display top 5 posts/score/comment count per subreddit(s) of your choosing | [kevinquillen](https://gist.github.com/kevinquillen/5695037)
@@ -233,10 +250,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Remember The Milk](https://gist.github.com/Luzifer/11090980) | A clone of the widget from [kevintuhumury](https://github.com/kevintuhumury) using icalendar instead of milkman to access the tasks | [luzifer](https://github.com/luzifer) |
 | [Remote Reload](https://gist.github.com/jwalton/6616670) | Reload your dashboard when you make changes | [Benbria](https://github.com/benbria) |
 | [RescueTime usage](https://gist.github.com/gregschwartz/25b9f0d5260498e0d69a) | Show daily total time in a RescueTime productivity grade | [Greg Schwartz](https://github.com/gregschwartz) |
-| [Rickshaw Graph](https://gist.github.com/jwalton/6614023) | Drop-in replacement for the built in Graph widget | [Benbria](https://github.com/benbria) |
 | [Rollbar Time of Last Deploy](https://gist.github.com/dragonai/fab612ffc94403b687e5) | Displays how long ago the last deploy was according to Rollbar | [Shehmeer Jiwani](https://github.com/dragonai) |
-| [RSS Feeds](https://gist.github.com/toddq/5422482) | Display multiple RSS news feeds. | [toddq](https://github.com/toddq) |
-| [RSS Feeds (Updated)](https://gist.github.com/rdempsey/8a8c98848f147d6d3a1a) | Display multiple RSS news feeds. | [Robert Dempsey](https://github.com/rdempsey) |
 | [Santander bikes (ex. Barclays bike) live status](https://gist.github.com/alexisrobert/cfdb32371db7a240263c) | Live status for London's Santander bikes (Barclays bike) | [Alexis Robert](https://github.com/alexisrobert) |
 | [Semaphore Branch Status Monitor](https://gist.github.com/dragonai/bfa70e8e85a5f64b44aa) | Displays color-coded build statuses of all branches of a Semaphore repository | [Shehmeer Jiwani](https://github.com/dragonai) |
 | [Semaphore CI](https://github.com/rastasheep/semaphore-dashing) | Display build status of project on [Semaphore CI](https://semaphoreapp.com) | [rastasheep](https://github.com/rastasheep) |
@@ -252,7 +266,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [SirPortly tickets](https://gist.github.com/joren/6318472) | Show open tickets for a SirPortly department | [joren](http://github.com/joren)
 | [Slack User Presence](https://gist.github.com/machadolab/c948672c4a6855c48a596dd4fbbb9646) | Show Slack user presence | [machadolab](https://github.com/machadolab) |
 | [Slideshare User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/slideshare_user.rb) | Slideshare User Info (Followers, Number of Slides)| [ephigenia](https://github.com/Ephigenia) |
-| [Slide Show](https://gist.github.com/Brunas/124c8ef19f67f4ebcfff) | Slide Show with image resizing | [Brunas](https://github.com/Brunas) |
 | [SNMPGraph](https://github.com/wolfspyre/dashing-snmpgraph) | Generate graphs of SNMP datasources configurable via yaml files | [Wolfspyre](https://github.com/wolfspyre) |
 | [SNMP Interface Bandwidth](https://gist.github.com/radzima/5541229) | Display bandwidth utilization over time | [RAdzima](https://github.com/radzima) |
 | [SNMP Interface Percentage](https://gist.github.com/drolfe/c9164655ac94a3d43e35) | Display bandwidth percentage using all ruby | [DRolfe](https://github.com/drolfe) |
@@ -260,7 +273,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Sonar Secured](https://gist.github.com/aaronkaka/8491321) | Display and configure Sonar metrics for a secured or unsecured Sonar repository. | [Aaron Kaka](https://github.com/aaronkaka) |
 | [Sonos Now Playing](https://gist.github.com/crummy/6e3973695d7b8adb672f) | View Now Playing information and album art from a Sonos player | [Malcolm Crum](https://github.com/crummy) |
 | [Soundcloud Listens](https://gist.github.com/pezholio/5460036) | Display Soundcloud listens. | [pezholio](https://github.com/pezholio) |
-| [Sparkline](https://gist.github.com/jorgemorgado/26068a72540619a4d4ec) | Display a sparkline chart together with current value and the percentage difference (from the previous value), pretty much like the Number widget | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [splunk® enterprise query](https://gist.github.com/11221b6ea30a35c7cdc6) | Run blocking queries on a splunk® enterprise server. | [Antony J](https://github.com/antonyj75) |
 | [Spreaker Podcast Plays](https://gist.github.com/imikerussell/e20eb4de6d60457d5899) | Displays the amount of plays on your latest Spreaker podcast episode. | [Mike Russell](https://github.com/imikerussell) |
 | [Squeezebox Now Playing](https://gist.github.com/tobru/9714028) | Display currently playing song of a Squeezebox player. | [tobru](https://github.com/tobru) |
@@ -271,7 +283,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [StockTwits comments](https://gist.github.com/greedo/de40f22025532862fbe7) | Displays recent comments on your favorite stocks from [StockTwits](http://stocktwits.com/) | [greedo](https://github.com/greedo) & [michaelqlarson](https://github.com/michaelqlarson) |
 | [Stripe Stats](https://github.com/willjohnson/dashing-stripe-stats) | Display number of customers and monthly revenue from Stripe. | [Will Johnson](https://github.com/willjohnson) |
 | [Subway Info] (https://gist.github.com/parthibanloganathan/5873710) | Subway information like train arrival time, station, etc. for New York and other cities. | [parthibanloganathan] (https://github.com/parthibanloganathan) |
-| [Table] (https://gist.github.com/nick123pig/9c7cb3030f63ad10e517) | HTML table widget | [Nick Stocchero] (https://github.com/nick123pig) |
 | [TeamCity](https://github.com/DefactoSoftware/dashing-widgets/tree/master/teamcity) | Display TeamCity CI build status | [Jurre Stender](https://github.com/jurre) |
 | [TeamCity Grouped](https://gist.github.com/makepanic/a87e96dfd21583b96eb3) | TeamCity CI build status with grouped output | [makepanic](https://gist.github.com/makepanic) |
 | [TeamCity Grouped Extended](https://gist.github.com/jimmirra/76272c91b70ec8ee372b) | Extended TeamCity CI build status with grouped output to add username and under investigation builds. | [jimmirra](https://gist.github.com/jimmirra) |
@@ -282,14 +293,11 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [TFS Build](https://gist.github.com/Brunas/d5b9352b839b6249e372) | TFS Build monitor | [Brunas](https://github.com/Brunas) |
 | [TFS Build Queue](https://gist.github.com/Brunas/b39380801f38f15254f8) | TFS Build Queue | [Brunas](https://github.com/Brunas) |
 | [Thruk nagios status](https://gist.github.com/exzz/11033725) | Nagios status with thruk front end | [Nicolas Leclercq](https://github.com/exzz) |
-| [Timeline](https://github.com/aysark/dashing-timeline) | A stylish vertical/horizontal timeline to display various past/upcoming dates/events | [aysark](https://github.com/aysark) |
-| [Time Since Last](https://gist.github.com/hannesfostie/5420959) | Tracks time past since the last occurrence of an event | [hannesfostie](https://github.com/hannesfostie) |
 | [Todoist](https://github.com/squeekobenelli/Todoist-Dashing-Widget) | Display completed tasks & karma from Todoist | [squeekobenelli](https://github.com/squeekobenelli) |
 | [Traffic from TomTom](https://gist.github.com/sighmin/5628306) | Ranks drivings times of routes using dynamic traffic data | [sighmin](https://github.com/sighmin) |
 | [Travis CI](https://github.com/zendesk/dashing_travisci) | Display Travis CI build status | [Zendesk](https://github.com/zendesk) |
 | [Trello](https://gist.github.com/mordonez/7091924) | Display Trello boards info | [mordonez](https://github.com/mordonez) |
 | [Tumblr](https://gist.github.com/cmourizard/b4388da77dbb8530631f) | Display quote from Tumblr blog | [Cédric Mourizard](https://github.com/cmourizard) |
-| [Twelve Hour Clock](https://gist.github.com/jpo/6e2f80b4812c5b9474f3) | Displays the current time as a 12-hour clock. | [jpo](https://github.com/jpo)|
 | [Twitch.TV](https://gist.github.com/magicguitarist/10929545) | Add Twitch Stream to Dashboard | [magicguitarist](https://github.com/magicguitarist)|
 | [Twitter Mentions](https://gist.github.com/VanessaHenderson/9aa0823efdfc085f675d) | Scrolls through Twitter Mentions | [VanessaH](https://github.com/VanessaHenderson) |
 | [Twitter Search](https://gist.github.com/jeroenbegyn/5419267) | Twitter Search with v1.1 API | [jeroenbegyn](https://github.com/jeroenbegyn) |
@@ -311,9 +319,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Weather](https://gist.github.com/davefp/4990174) | Displays weather info from Yahoo |  [David Underwood](https://github.com/davefp) |
 | [Weather Widget](https://github.com/hkraji/weather-widget) | Displays weather info in colors from OpenWeatherMap | [Haris Krajina](https://github.com/hkraji) | 
 | [Wordpress Stats](https://gist.github.com/jonasrosland/08b5758eaa9098a81cf8) | Wordpress Stats | [jonasrosland](https://github.com/jonasrosland) |
-| [World Clock](https://gist.github.com/sklise/667cc198fa30d7f7d313) | Displays the time in another time zone | [Steve Klise](https://github.com/sklise)
 | [World Cup Brazil 2014](https://gist.github.com/blackjid/1efd7332c3cf59d3c3f9) | Displays the next matches for the Brazil 2014 World Cup | [blackjid](https://github.com/blackjid) @ [platanus](https://github.com/platanus) |
-| [World Clock](https://gist.github.com/weilu/7688343) | Displays time at multiple locations |  [Wei Lu](https://github.com/weilu) |
 | [Xebia Essentials](https://gist.github.com/amochtar/daf5ef3e437174bd6695) | Displays a random [Xebia Essentials](http://essentials.xebia.com) card| [Adé Mochtar](https://github.com/amochtar) |
 | [Wunderlist](https://github.com/sbaerlocher/dashing.wunderlist) | Shows [Wunderlist](https://wunderlist.com) tasks. | [sbaerlocher](https://github.com/sbaerlocher)
 | [Wunderlist-Stats](https://github.com/bcongdon/dashing-wunderlist-stats) | Displays historic Wunderlist task completion statistics | [Ben Congdon ](https://github.com/bcongdon)
