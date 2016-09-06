@@ -45,6 +45,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [RSS Feeds](https://gist.github.com/toddq/5422482) | Display multiple RSS news feeds. | [toddq](https://github.com/toddq) |
 | [RSS Feeds (Updated)](https://gist.github.com/rdempsey/8a8c98848f147d6d3a1a) | Display multiple RSS news feeds. | [Robert Dempsey](https://github.com/rdempsey) |
 | [Slide Show](https://gist.github.com/Brunas/124c8ef19f67f4ebcfff) | Slide Show with image resizing | [Brunas](https://github.com/Brunas) |
+| [Star Ratings](https://gist.github.com/sjernigan/52d23d6e7270b29be59514688f38ff85) | Similar to bar chart but with stars | [Steve Jernigan](https://gist.github.com/sjernigan) |
 | [Sparkline](https://gist.github.com/jorgemorgado/26068a72540619a4d4ec) | Display a sparkline chart together with current value and the percentage difference (from the previous value), pretty much like the Number widget | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [Table] (https://gist.github.com/nick123pig/9c7cb3030f63ad10e517) | HTML table widget | [Nick Stocchero] (https://github.com/nick123pig) |
 | [Timeline](https://github.com/aysark/dashing-timeline) | A stylish vertical/horizontal timeline to display various past/upcoming dates/events | [aysark](https://github.com/aysark) |
