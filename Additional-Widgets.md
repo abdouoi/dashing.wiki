@@ -15,6 +15,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Analog Clock](https://gist.github.com/YuriKazakov/c85f8cbde7235105dd16)| An analog clock to display the current time| [Jonas Schmidt](https://github.com/YuriKazakov) |
 | [Bar Chart](https://github.com/jorgemorgado/dashing-barchart) | Simple widget to render bar charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [Big Image](https://gist.github.com/jwalton/7916168) | Scale an image to fit in the widget | [Benbria](https://github.com/benbria) |
+| [Bubble Chart](https://github.com/jorgemorgado/dashing-bubblechart) | Simple widget to render bubble charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [Chartjs Charts](https://gist.github.com/tywhang/b4a67180da816eb0695f) | Easily add Charts into Dashing with Chartjs (Line, Bar, Radar, Polar Area, Pie, Doughnut) | [Ted Whang](https://github.com/tywhang/) |
 | [Countdown](https://gist.github.com/ruleb/5353056) | Countdown widget | [Ruleb](https://github.com/ruleb) |
 | [Countdown. REVISED EDITION!!!!](https://gist.github.com/ioangogo/7b9208d0ef41c90ec322/) | A revised version of ruleb's countdown widget, that for some reason removed the widget when there was 1 hour left. | [ioangogo](https://github.com/ioangogo). Forked from [Ruleb](https://github.com/ruleb) |
