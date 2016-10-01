@@ -13,6 +13,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 |------------|-------------|--------------|
 | [Analog Clock Beautiful](https://github.com/jorgemorgado/dashing-analog-clock) | A beautiful and scalable analog clock | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [Analog Clock](https://gist.github.com/YuriKazakov/c85f8cbde7235105dd16)| An analog clock to display the current time| [Jonas Schmidt](https://github.com/YuriKazakov) |
+| [Autolib' Paris](https://gist.github.com/mehdicopter/a2396a5166f831cbba84d2120bc92942) | Displays the number of Bluecars available from an Autolib' station. | [Mehdi Mahfoudi](https://github.com/mehdicopter) |
 | [Bar Chart](https://github.com/jorgemorgado/dashing-barchart) | Simple widget to render bar charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [Big Image](https://gist.github.com/jwalton/7916168) | Scale an image to fit in the widget | [Benbria](https://github.com/benbria) |
 | [Bubble Chart](https://github.com/jorgemorgado/dashing-bubblechart) | Simple widget to render bubble charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
