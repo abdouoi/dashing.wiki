@@ -60,6 +60,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | Name       | Description |     Author     |
 |------------|-------------|--------------|
 | [Aare Temperature](https://github.com/lbischof/dashing-aare-temperatur) | Displays the current temperature of the swiss Aare river | [lbischof](https://github.com/lbischof) |
+| [AdvenTale](https://github.com/lbischof/dashing-adventale) | Displays the newest tweet from @MicroSFF with the #AdvenTale hashtag | [lbischof](https://github.com/lbischof) |
 | [Advent Calendar](https://github.com/BlackPepperSoftware/dashing-advent) | Displays advent images in December in front of a snowy background | [matthewgerrard](https://github.com/matthewgerrard) @ [Black Pepper](https://github.com/BlackPepperSoftware)|
 | [Airbrake](https://github.com/ParkWhiz/dashing-airbrake) | Count of unresolved errors for Airbrake projects | [mstratman](https://github.com/mstratman) @ [ParkWhiz](https://github.com/ParkWhiz)
 | [Android Google Play Dashing Widget](https://gist.github.com/x2on/7007757c222aacbd102b) | Dashing Widget for displaying current Google Play Ratings| [Felix Schulze](https://github.com/x2on) @ [AutoScout24](https://github.com/AutoScout24) |
