@@ -305,6 +305,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Thruk nagios status](https://gist.github.com/exzz/11033725) | Nagios status with thruk front end | [Nicolas Leclercq](https://github.com/exzz) |
 | [Todoist](https://github.com/squeekobenelli/Todoist-Dashing-Widget) | Display completed tasks & karma from Todoist | [squeekobenelli](https://github.com/squeekobenelli) |
 | [Traffic from TomTom](https://gist.github.com/sighmin/5628306) | Ranks drivings times of routes using dynamic traffic data | [sighmin](https://github.com/sighmin) |
+| [Transilien Next Trains](https://framagit.org/tg/transilien_next_trains) | Next train departures and status for a favorite train station of Transilien (Paris main suburban railway network) | [Thomas G](https://framagit.org/tg) |
 | [Travis CI](https://github.com/zendesk/dashing_travisci) | Display Travis CI build status | [Zendesk](https://github.com/zendesk) |
 | [Trello](https://gist.github.com/mordonez/7091924) | Display Trello boards info | [mordonez](https://github.com/mordonez) |
 | [Tumblr](https://gist.github.com/cmourizard/b4388da77dbb8530631f) | Display quote from Tumblr blog | [Cédric Mourizard](https://github.com/cmourizard) |
