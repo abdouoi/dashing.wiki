@@ -18,6 +18,7 @@ Change your directory to `monitorama`, and bundle gems:
 `$ bundle`  
 Note:_If it's complaining, you might not have bundler (the ruby package manager) installed. "gem install bundler" should do the trick_
 
+
 Start the Server:  
 `$ dashing start`
 
