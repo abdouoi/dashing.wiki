@@ -97,6 +97,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Bitbucket Repository Counter](https://github.com/SocialbitGmbH/DashingBitBucketRepositoryCountWidget) | Bitbucket Repository Counter| [SocialbitGmbH](https://github.com/SocialbitGmbH) |
 | [Bitbucket Repository Statistics](https://gist.github.com/jsturdevant/15a542122b198449903d) | Displays Last Activity, Open Issues, Open Pulls, Forks, and Watchers for a given set of Bitbucket repositories. | [Jon Sturdevant](https://github.com/jsturdevant) |
 | [Bitbucket User Followers](https://gist.github.com/jeroenbegyn/5385092) | Users followers from Bitbucket | [jeroenbegyn](https://github.com/jeroenbegyn) |
+| [Bitcoin](https://github.com/Aycn0/dashing-btc-widget) | Displays bitcoin price | [Aycn0](https://github.com/Aycn0) |
 | [Broadsoft Queue Count](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e) | Call center Queue calls waiting | [Alsoongit](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e)
 | [Build Window](https://github.com/rouanw/build-window) | Displays the status of your latest CI builds and the percentage of recent builds that have passed. Supports Jenkins, TeamCity, Travis, Go CD and Bamboo. | [Rouan Wilsenach](https://github.com/rouanw) |
 | [Bugsnag Error Widget](https://gist.github.com/imartinez/f7ed811ea0fcecb5c4ace4c7e029cd9e) | Bugsnag errors count; supports any number of bugsnag projects and error configurations | [imartinez](https://github.com/imartinez) |
@@ -126,6 +127,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Docker Hub](https://gist.github.com/jonasrosland/47b71cb4920fb6df1a45) | Metrics such as stars and pulls from the Docker Hub | [jonasrosland](https://github.com/jonasrosland) |
 | [EC2 CloudWatch](https://gist.github.com/jwalton/6614087) | CloudWatch stats in Dashing | [Benbria](https://github.com/benbria) |
 | [Errbit](https://github.com/kevintuhumury/dashing-errbit) | Displays the unresolved errors from the projects you've specified on your Errbit server | [kevintuhumury](https://github.com/kevintuhumury) |
+| [Ethereum](https://github.com/Aycn0/dashing-eth-widget) | Displays ethereum price | [Aycn0](https://github.com/Aycn0) |
 | [Exchange Free/Busy Data](https://gist.github.com/maclennann/b084fa409966f22badaf) | Displays whether a user is free or busy (or soon to be) in their Exchange calendar. | [Norm MacLennan](https://github.com/maclennann) |
 | [FB link stats](https://gist.github.com/gregology/5196740) | Details of facebook link shares | [Gregology](https://github.com/gregology) |
 | [FB page stats](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/facebook.rb) | Details of facebook page stats | [ephigenia](https://github.com/Ephigenia) |
