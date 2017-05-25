@@ -197,6 +197,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Instagram by Location](https://gist.github.com/mjamieson/5278790) | Displays Instagram Photos based on location | [mjamieson](https://github.com/mjamieson) |
 | [Instagram User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/instagram_user.rb) | Instagram User’s info: followers, following, photos| [ephigenia](https://github.com/Ephigenia) |
 | [Instagram Images by User](https://gist.github.com/dyscribe/1382e3b326310214e436) | Displays recent photos taken by a selected user| [dyscribe](https://gist.github.com/dyscribe) |
+| [Is it Friday?](https://github.com/DidrikLindqvist/Dashing.io-widgets) | Simple widget that shows if it's friday or not!| [Didrik Lindqvist](https://github.com/DidrikLindqvist/) |
 | [Jenkins Build](https://gist.github.com/mavimo/6334816) | Displays Jenkins build progress | [steintore](https://github.com/steintore), [mavimo](https://github.com/mavimo)|
 | [Jenkins Build History](https://gist.github.com/kalenwatermeyer/5355142ba2b09e4320da) | Displays Jenkins build status history for a number of jobs | [kalenwatermeyer](https://gist.github.com/kalenwatermeyer) |
 | [Jenkins Build Status](https://gist.github.com/joepadmiraal/33e0c2a7a7b00cc2e0aa) | Displays Jenkins overall build status | [joepadmiraal](https://gist.github.com/joepadmiraal) |
@@ -296,6 +297,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [StockTwits comments](https://gist.github.com/greedo/de40f22025532862fbe7) | Displays recent comments on your favorite stocks from [StockTwits](http://stocktwits.com/) | [greedo](https://github.com/greedo) & [michaelqlarson](https://github.com/michaelqlarson) |
 | [Stripe Stats](https://github.com/willjohnson/dashing-stripe-stats) | Display number of customers and monthly revenue from Stripe. | [Will Johnson](https://github.com/willjohnson) |
 | [Subway Info] (https://gist.github.com/parthibanloganathan/5873710) | Subway information like train arrival time, station, etc. for New York and other cities. | [parthibanloganathan] (https://github.com/parthibanloganathan) |
+| [Surveillance / Camera widget](https://github.com/DidrikLindqvist/Dashing.io-widgets) | Will take a picture using your webcam every 2 seconds and display it in a widget.| [Didrik Lindqvist](https://github.com/DidrikLindqvist/) |
 | [TeamCity](https://github.com/DefactoSoftware/dashing-widgets/tree/master/teamcity) | Display TeamCity CI build status | [Jurre Stender](https://github.com/jurre) |
 | [TeamCity Grouped](https://gist.github.com/makepanic/a87e96dfd21583b96eb3) | TeamCity CI build status with grouped output | [makepanic](https://gist.github.com/makepanic) |
 | [TeamCity Grouped Extended](https://gist.github.com/jimmirra/76272c91b70ec8ee372b) | Extended TeamCity CI build status with grouped output to add username and under investigation builds. | [jimmirra](https://gist.github.com/jimmirra) |
@@ -333,10 +335,12 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Visitor Count Real Time](https://gist.github.com/robertboloc/9546339) | Google Analytics visitor count (OAuth2) fork to support real time | [Robert Boloc](https://github.com/robertboloc)
 | [VK Group](https://gist.github.com/and7ey/6a834f517791c9aa0cb5) | VK (VKontakte) widget to display group members count  | [Andrey L](https://github.com/and7ey)
 | [Weather](https://gist.github.com/davefp/4990174) | Displays weather info from Yahoo |  [David Underwood](https://github.com/davefp) |
-| [Weather Widget](https://github.com/hkraji/weather-widget) | Displays weather info in colors from OpenWeatherMap | [Haris Krajina](https://github.com/hkraji) | 
+| [Weather Widget](https://github.com/hkraji/weather-widget) | Displays weather info in colors from OpenWeatherMap | [Haris Krajina](https://github.com/hkraji) |
+| [Weather from SMHI Widget](https://github.com/DidrikLindqvist/Dashing.io-widgets) | Will display the weather data from the weather station [Smhi](https://www.smhi.se)| [Didrik Lindqvist](https://github.com/DidrikLindqvist/) | 
 | [Wordpress Stats](https://gist.github.com/jonasrosland/08b5758eaa9098a81cf8) | Wordpress Stats | [jonasrosland](https://github.com/jonasrosland) |
 | [World Cup Brazil 2014](https://gist.github.com/blackjid/1efd7332c3cf59d3c3f9) | Displays the next matches for the Brazil 2014 World Cup | [blackjid](https://github.com/blackjid) @ [platanus](https://github.com/platanus) |
 | [Xebia Essentials](https://gist.github.com/amochtar/daf5ef3e437174bd6695) | Displays a random [Xebia Essentials](http://essentials.xebia.com) card| [Adé Mochtar](https://github.com/amochtar) |
+| [Wunderlist](https://github.com/DidrikLindqvist/Dashing.io-widgets) | Will display a specific list from [Wunderlist](https://www.wunderlist.com).| [Didrik Lindqvist](https://github.com/DidrikLindqvist/) | 
 | [Wunderlist](https://github.com/sbaerlocher/dashing.wunderlist) | Shows [Wunderlist](https://wunderlist.com) tasks. | [sbaerlocher](https://github.com/sbaerlocher)
 | [Wunderlist-Stats](https://github.com/bcongdon/dashing-wunderlist-stats) | Displays historic Wunderlist task completion statistics | [Ben Congdon ](https://github.com/bcongdon)
 | [Xively](https://gist.github.com/jakthom/6e3b9cfdfcdb69f7b9c2) | Displays IOT data from Xively | [jakthom](https://github.com/jakthom) |
