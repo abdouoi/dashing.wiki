@@ -250,6 +250,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Pivotal Tracker Burndown](https://gist.github.com/6194375) | Pivotal Tracker current iteration's burndown | [gaelrottier](https://github.com/gaelrottier) |
 | [Pivotal Tracker Iteration](https://gist.github.com/marcus/6015881) | Pivotal Tracker Iteration Stats | [marcus](https://github.com/marcus) |
 | [Pivotal Tracker Velocity](https://github.com/ParkWhiz/dashing-pivotal-velocity) | Velocity graphs for Pivotal Tracker projects. | [mstratman](https://github.com/mstratman) @ [ParkWhiz](https://github.com/ParkWhiz)
+| [Project Load](https://github.com/ojroques/ProjectLoad-for-Dashing) | Fetch and show the current load and quality of a project from a Google Spreadsheet. | [ojroques](https://github.com/ojroques) |
 | [PRTG](https://github.com/sbaerlocher/dashing.prtg) | Shows downs, downs (acknowledgeds) and warnings from [prtg](https://www.paessler.com/prtg). | [sbaerlocher](https://github.com/sbaerlocher) |
 | [Puppet Dashboard](https://gist.github.com/tolleiv/c695b22a12259f0809f8) | Puppet Dashboard port | [tolleiv](https://github.com/tolleiv) |
 | [PuppetDB Stats](https://gist.github.com/bitflingr/a49981b299dff184c04a) | PuppetDB Stats | [bitflingr](https://github.com/bitflingr) |
